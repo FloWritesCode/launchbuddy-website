@@ -3141,7 +3141,8 @@ backlog:
     cluster: "comparisons"
     intent: "comparison"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/launchbuddy-vs-launchdockx/"
     confidence: "medium"
     overlap: "high"
     related_existing_posts: ["src/content/blog/ios-app-release-management.md", "src/content/blog/app-store-release-notes-generator.md", "src/content/blog/launchbuddy-free-vs-pro.md"]
