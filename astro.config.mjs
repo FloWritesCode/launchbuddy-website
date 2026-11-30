@@ -5,6 +5,7 @@ import sitemap from '@astrojs/sitemap';
 
 import tailwindcss from '@tailwindcss/vite';
 import rehypeGuideCta from './src/plugins/rehype-guide-cta.mjs';
+import rehypeTableScroll from './src/plugins/rehype-table-scroll.mjs';
 import {
   APP_STORE_URL,
   FREE_TIER_APPS,
@@ -49,6 +50,7 @@ export default defineConfig({
 
   markdown: {
     rehypePlugins: [
+      rehypeTableScroll,
       [
         rehypeGuideCta,
         {
