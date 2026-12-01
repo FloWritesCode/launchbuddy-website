@@ -3299,7 +3299,8 @@ backlog:
     cluster: "monetization"
     intent: "how-to"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/set-app-price-app-store-connect/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-price-change-schedule.md", "src/content/blog/app-store-pre-order.md", "src/content/blog/app-store-connect-analytics.md"]
