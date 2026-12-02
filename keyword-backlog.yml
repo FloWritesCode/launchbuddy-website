@@ -3365,7 +3365,8 @@ backlog:
     cluster: "app-compliance"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-china-aigc-declaration/"
     confidence: "high"
     overlap: "low"
     related_existing_posts: ["src/content/blog/app-store-connect-compliance-review.md", "src/content/blog/app-store-dsa-trader-status.md"]
