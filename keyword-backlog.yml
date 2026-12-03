@@ -3379,7 +3379,8 @@ backlog:
     cluster: "app-review"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-user-generated-content-requirements/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-connect-release-checklist.md", "src/content/blog/app-review-notes.md", "src/content/blog/app-store-age-rating-questionnaire.md"]
