@@ -2887,7 +2887,8 @@ backlog:
     cluster: "comparisons"
     intent: "comparison"
     priority: "P2"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/launchbuddy-vs-metarun/"
     confidence: "medium"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-connect-ai-agent.md", "src/content/blog/human-in-the-loop-ai-approval-workflow.md", "src/content/blog/launchbuddy-mcp-server.md", "src/content/blog/launchbuddy-vs-app-store-connect.md"]
