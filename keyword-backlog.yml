@@ -3422,7 +3422,8 @@ backlog:
     cluster: "distribution"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/iphone-ipad-app-apple-vision-pro/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/iphone-app-apple-silicon-mac.md", "src/content/blog/app-store-universal-purchase.md", "src/content/blog/testflight-release-management.md"]
