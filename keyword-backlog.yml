@@ -1,10 +1,10 @@
 version: 1
-researched_at: "2026-11-30"
+researched_at: "2026-12-07"
 market: "English-language web search"
 status: "healthy"
 
 methodology:
-  - "Compared candidate topics against all 156 indexable posts in src/content/blog."
+  - "Compared candidate topics against all 163 indexable posts in src/content/blog."
   - "Used current Google result language, Apple documentation terminology, competitor positioning, and LaunchBuddy product fit."
   - "Priorities are qualitative. They do not claim exact search volume or keyword difficulty."
   - "Before drafting, recheck the live search results and reject topics whose intent is already satisfied by an existing LaunchBuddy article."
@@ -422,6 +422,16 @@ research_sources:
     url: "https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundledisplayname"
   - name: "Apple: Set your developer name"
     url: "https://developer.apple.com/help/app-store-connect/create-an-app-record/set-your-developer-name/"
+  - name: "Apple: App Store Improvements"
+    url: "https://developer.apple.com/help/app-review/safe-and-trusted-store/app-store-improvements/"
+  - name: "Apple: Respond to an app removal"
+    url: "https://developer.apple.com/help/app-review/safe-and-trusted-store/app-removals/"
+  - name: "Apple: Test your app on compatible devices"
+    url: "https://developer.apple.com/help/app-review/before-submitting-for-review/test-compatible-devices/"
+  - name: "Apple: Add watchOS app information"
+    url: "https://developer.apple.com/help/app-store-connect/create-an-app-record/add-watchos-app-information/"
+  - name: "Apple: Create and distribute a watch-only app"
+    url: "https://help.apple.com/xcode/mac/current/en.lproj/devaba4602fd.html"
 
 existing_primary_targets:
   - keyword: "AI release notes for iOS apps"
@@ -892,6 +902,27 @@ existing_primary_targets:
   - keyword: "LaunchBuddy vs LaunchDockx"
     file: "src/content/blog/launchbuddy-vs-launchdockx.md"
     intent: "comparison"
+  - keyword: "App Store availability status meanings"
+    file: "src/content/blog/app-store-availability-status-meanings.md"
+    intent: "troubleshooting"
+  - keyword: "how to set app price in App Store Connect"
+    file: "src/content/blog/set-app-price-app-store-connect.md"
+    intent: "how-to"
+  - keyword: "App Store China AIGC declaration"
+    file: "src/content/blog/app-store-china-aigc-declaration.md"
+    intent: "checklist"
+  - keyword: "App Store user-generated content requirements"
+    file: "src/content/blog/app-store-user-generated-content-requirements.md"
+    intent: "checklist"
+  - keyword: "LaunchBuddy vs MetaRun"
+    file: "src/content/blog/launchbuddy-vs-metarun.md"
+    intent: "comparison"
+  - keyword: "App Store account deletion requirements"
+    file: "src/content/blog/app-store-account-deletion-requirements.md"
+    intent: "checklist"
+  - keyword: "change App Store app name"
+    file: "src/content/blog/change-app-store-app-name.md"
+    intent: "how-to"
 
 excluded_due_to_overlap:
   - keyword: "App Store Sales and Trends"
@@ -1138,6 +1169,14 @@ excluded_due_to_overlap:
     reason: "Current intent is an Apple membership and legal-entity administration procedure. The published app-transfer and roles guides plus the accepted Account Holder transfer candidate cover the useful ownership distinctions, while LaunchBuddy cannot perform or verify the conversion."
   - keyword: "change Apple Developer organization name"
     reason: "The published agreements-status guide already covers legal-entity updates, new agreements, banking or tax follow-up, and release impact. The remaining vendor-name and IDFV details are too narrow and account-specific for a separate LaunchBuddy-led article."
+  - keyword: "App Review demo account requirements"
+    reason: "The published App Review notes guide already owns working credentials, multiple account roles, verification-code instructions, sample data, gated-feature paths, hardware or service dependencies, and final credential checks. Apple's newer complete-review guidance strengthens that existing article rather than creating a distinct intent."
+  - keyword: "App Store privacy policy URL requirements"
+    reason: "The published metadata-management and release-checklist guides already require a live, localized privacy-policy URL and tie it to the selected release. A URL-field article would not add enough original value without drifting into legal advice or the broader App Privacy questionnaire that LaunchBuddy cannot validate."
+  - keyword: "set App Store developer name"
+    reason: "The published app-record guide already explains that an organization can choose a registered trade name only while creating its first app, that individuals use their legal name, and that the developer name cannot later be edited. A separate field-only guide would duplicate that irreversible setup decision."
+  - keyword: "custom product page deep link"
+    reason: "The published custom-product-page guide already distinguishes the generated page URL from the optional in-app deep link, covers universal-link preference, signed-out and older-version fallbacks, App Review, live placement testing, and retirement. A separate deep-link article would be a minor variation."
 
 backlog:
   - id: "kw-005"
@@ -3506,3 +3545,94 @@ backlog:
     related_existing_posts: ["src/content/blog/app-idea-validation-for-indie-developers.md", "src/content/blog/app-review-notes.md", "src/content/blog/app-store-metadata-management.md"]
     product_features: ["App idea chat", "Release planning and taskboards", "App Store submission checklists"]
     angle: "Separate concerns about the app's concept, workflow, interface, name, icon, metadata, rights evidence, and developer identity; use App idea chat only to sharpen audience and positioning, then track concrete redesign, new-build, review-note, and evidence tasks without claiming LaunchBuddy determines infringement or guarantees resubmission."
+
+  - id: "kw-181"
+    keyword: "App Store outdated app removal notice"
+    proposed_slug: "app-store-outdated-app-removal-notice"
+    cluster: "portfolio"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/indie-app-portfolio-management.md", "src/content/blog/ios-app-sunset-checklist.md", "src/content/blog/ios-app-release-management.md"]
+    product_features: ["App portfolio", "App Store Connect analytics dashboard", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Own Apple's 90-day App Store Improvements path rather than voluntary sunset or a guideline-removal incident: verify the notice and deadline, review the affected app's current customer and portfolio evidence, scope the smallest defensible maintenance release, test the live dependencies, and preserve the update-or-retire decision without claiming LaunchBuddy can prevent removal or prove the app meets Apple's threshold."
+
+  - id: "kw-182"
+    keyword: "respond to App Store app removal"
+    proposed_slug: "respond-to-app-store-app-removal"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-connect-help.md", "src/content/blog/ios-hotfix-release-process.md", "src/content/blog/ios-app-sunset-checklist.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Turn an Apple-initiated live-app removal message into an incident record that separates a 14-day resolution window, immediate removal, and a fundamentally incompatible concept; preserve the cited rule and evidence, choose clarification, a compliant update, or one complete appeal, and coordinate urgent build, review-note, customer-support, and verification tasks without promising restoration."
+
+  - id: "kw-183"
+    keyword: "App Store Guideline 4.3 spam rejection"
+    proposed_slug: "app-store-guideline-4-3-spam-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-idea-validation-for-indie-developers.md", "src/content/blog/indie-app-portfolio-management.md", "src/content/blog/app-review-notes.md"]
+    product_features: ["App portfolio", "App idea chat", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Separate Apple's 4.3(a) duplicate-Bundle-ID problem from 4.3(b) category-saturation and differentiation concerns, then inventory sibling apps, template or code provenance, audience and workflow differences, consolidation options, and reviewer evidence; use App idea chat only to sharpen a real product distinction and never imply that cosmetic changes or LaunchBuddy can guarantee approval."
+
+  - id: "kw-184"
+    keyword: "App Store Guideline 4.2 minimum functionality rejection"
+    proposed_slug: "app-store-guideline-4-2-minimum-functionality-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-idea-validation-for-indie-developers.md", "src/content/blog/app-review-notes.md", "src/content/blog/ios-app-launch-checklist.md"]
+    product_features: ["App idea chat", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "First distinguish a reviewer who could not reach existing value because of login, empty data, or stale instructions from an app that is genuinely a thin website, catalog, or link collection; build a user-job-to-native-value matrix, scope only substantive redesign and retest tasks, and provide precise reviewer access and evidence without treating token device features as a guaranteed fix."
+
+  - id: "kw-185"
+    keyword: "App Store Kids Category requirements"
+    proposed_slug: "app-store-kids-category-requirements"
+    cluster: "app-review"
+    intent: "checklist"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-age-rating-questionnaire.md", "src/content/blog/app-store-user-generated-content-requirements.md", "src/content/blog/app-store-account-deletion-requirements.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Start with the irreversible Made for Kids designation and chosen age band, then maintain a release evidence matrix for parental gates, external links and purchases, third-party SDK data, analytics and advertising exceptions, user-generated or social features, privacy review, age-rating consistency, and the visionOS restriction; require qualified child-privacy advice and state that LaunchBuddy neither inspects the binary nor certifies compliance."
+
+  - id: "kw-186"
+    keyword: "Apple Watch app App Store submission checklist"
+    proposed_slug: "apple-watch-app-store-submission-checklist"
+    cluster: "watchos"
+    intent: "checklist"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-connect-app-record.md", "src/content/blog/testflight-release-management.md", "src/content/blog/app-store-connect-release-checklist.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists", "App portfolio"]
+    angle: "Separate companion and watch-only release paths, then coordinate the iOS App Store Connect record, container and Watch target identifiers, version and build alignment, Watch screenshots and icon, permission and privacy review, TestFlight evidence, App Review notes, and live Watch storefront check; state that LaunchBuddy cannot configure Xcode targets, validate archives, upload builds, or test watchOS behavior."
+
+  - id: "kw-187"
+    keyword: "App Store compatible device testing checklist"
+    proposed_slug: "app-store-compatible-device-testing-checklist"
+    cluster: "release-quality"
+    intent: "checklist"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/ios-app-launch-checklist.md", "src/content/blog/testflight-release-management.md", "src/content/blog/iphone-app-apple-silicon-mac.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Build a distribution-first test matrix from every device and compatibility mode where the app can actually be downloaded—including iPhone-on-iPad, Apple-silicon Mac, and Apple Vision Pro where applicable—then record real-device, network, orientation, input, optional-hardware fallback, TestFlight, and reviewer evidence; emphasize that removing a supported destination may not remove availability and that LaunchBuddy does not run or certify tests."
