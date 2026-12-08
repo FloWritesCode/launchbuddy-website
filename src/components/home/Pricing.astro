@@ -3,7 +3,8 @@ import AppStoreBadge from '../AppStoreBadge.astro';
 import FeatureComparisonTable from '../FeatureComparisonTable.astro';
 import ShipCTA from '../ShipCTA.astro';
 import {
-  APP_STORE_URL,
+  appStoreCampaignUrl,
+  campaignForPath,
   FREE_TIER_APPS,
   FREE_TIER_RELEASES,
   PRO_MONTHLY_PRICE,
@@ -61,7 +62,7 @@ const proFeatures = [
         <p class="price-card__name">Free</p>
         <p class="price-card__price"><strong>$0</strong><span>forever</span></p>
         <p class="price-card__lede">Everything you need to plan and ship your first app.</p>
-        <a class="btn-ghost price-card__cta" href={APP_STORE_URL}>Download free</a>
+        <a class="btn-ghost price-card__cta" href={appStoreCampaignUrl(campaignForPath(Astro.url.pathname))}>Download free</a>
         <ul class="price-card__list">
           {
             freeFeatures.map((feature) => (

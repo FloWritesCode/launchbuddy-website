@@ -1,5 +1,5 @@
 ---
-import { APP_STORE_URL, PRIMARY_CTA_LABEL } from '../lib/site';
+import { PRIMARY_CTA_LABEL, appStoreCampaignUrl, campaignForPath } from '../lib/site';
 
 interface Props {
   size?: 'sm' | 'md' | 'lg';
@@ -14,9 +14,10 @@ const sizes = {
   md: 'btn-ship',
   lg: 'btn-ship btn-ship--lg',
 };
+const href = appStoreCampaignUrl(campaignForPath(Astro.url.pathname));
 ---
 
-<a href={APP_STORE_URL} class={`${sizes[size]} shrink-0 ${className}`}>
+<a href={href} class={`${sizes[size]} shrink-0 ${className}`}>
   {
     compact ? (
       <>

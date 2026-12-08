@@ -9,11 +9,11 @@ import {
   APP_STORE_RATING,
   APP_STORE_REVIEW_COUNT,
   APP_STORE_REVIEWS_URL,
-  APP_STORE_URL,
   CHECKLIST_FAQ,
   CHECKLIST_KIT_FORM_UID,
   CHECKLIST_PATH,
   USER_COUNT,
+  appStoreCampaignUrl,
 } from '../lib/site';
 
 const title = 'App Launch Checklist (Free PDF) | LaunchBuddy';
@@ -374,7 +374,7 @@ const jsonLd = [
         field guide and stands on its own. The app is there when you want the checks to follow every
         release.
       </p>
-      <a href={APP_STORE_URL} class="btn-ship btn-ship--sm">
+      <a href={appStoreCampaignUrl('checklist')} class="btn-ship btn-ship--sm">
         Start shipping
         <svg class="btn-ship__arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"

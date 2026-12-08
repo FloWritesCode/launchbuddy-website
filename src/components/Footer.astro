@@ -3,12 +3,13 @@ import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import appIcon from '../assets/app-icon.png';
 import {
-  APP_STORE_URL,
   CHECKLIST_PATH,
   FRAMES_PATH,
   PRIVACY_POLICY_URL,
   SUPPORT_URL,
   TERMS_URL,
+  appStoreCampaignUrl,
+  campaignForPath,
 } from '../lib/site';
 import { featuredPosts, postPath } from '../lib/seo';
 
@@ -25,7 +26,7 @@ const columns = [
       { href: '/#features', label: 'Features' },
       { href: '/#pricing', label: 'Pricing' },
       { href: '/#faq', label: 'FAQ' },
-      { href: APP_STORE_URL, label: 'Download' },
+      { href: appStoreCampaignUrl(campaignForPath(Astro.url.pathname)), label: 'Download' },
     ],
   },
   {

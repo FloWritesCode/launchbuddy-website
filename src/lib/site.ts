@@ -11,6 +11,35 @@ export const APP_STORE_LISTING_URL =
   'https://apps.apple.com/us/app/launchbuddy-app-planner/id1615169630';
 export const APP_STORE_REVIEWS_URL =
   'https://apps.apple.com/us/app/launchbuddy/id1615169630?see-all=reviews';
+
+/**
+ * Provider ID from App Store Connect › Analytics › Acquisition › Campaigns (the `pt` value of a
+ * generated campaign link). While it's empty, App Store links fall back to APP_STORE_URL.
+ */
+export const APP_STORE_PROVIDER_TOKEN = '118352035';
+
+/** App Store link that App Store Connect attributes to `campaign`. Apple caps campaigns at 40 characters. */
+export function appStoreCampaignUrl(campaign: string): string {
+  if (!APP_STORE_PROVIDER_TOKEN) return APP_STORE_URL;
+  const token = campaign
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .slice(0, 40)
+    .replace(/^-+|-+$/g, '');
+  return `https://apps.apple.com/app/apple-store/id${APP_STORE_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct=${token}&mt=8`;
+}
+
+/** Campaign for a page: `home`, `blog-<slug>` for posts, otherwise the first path segment. */
+export function campaignForPath(pathname: string): string {
+  const [section, slug] = pathname.split('/').filter(Boolean);
+  if (!section) return 'home';
+  return section === 'blog' && slug ? `blog-${slug}` : section;
+}
+
+/** Whether `href` opens LaunchBuddy's App Store listing, as opposed to its reviews. */
+export function isAppStoreListingLink(href: string): boolean {
+  return href === APP_STORE_URL || (href.includes(`/id${APP_STORE_ID}`) && !href.includes('see-all='));
+}
 export const PRIVACY_POLICY_URL = 'https://flowritesco.de/launchbuddy/privacy-policy.html';
 export const TERMS_URL = 'https://flowritesco.de/launchbuddy/tos.html';
 export const SUPPORT_URL = 'https://twitter.com/FloWritesCode';

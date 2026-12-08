@@ -128,6 +128,35 @@ for (const file of pages) {
   }
 }
 
+// App Store campaigns: with a provider token set, every link to the LaunchBuddy listing carries a
+// campaign within Apple's 40-character limit, and no two posts share one.
+const providerToken = readFileSync(new URL('../src/lib/site.ts', import.meta.url), 'utf8').match(
+  /APP_STORE_PROVIDER_TOKEN = '([^']*)'/,
+)?.[1];
+if (!providerToken) warnings.push('App Store campaign links are off: APP_STORE_PROVIDER_TOKEN is empty');
+else {
+  const postByCampaign = new Map();
+  for (const file of pages) {
+    const name = '/' + relative(DIST, file).replace(/index\.html$/, '');
+    const html = readFileSync(file, 'utf8');
+    const hrefs = [...html.matchAll(/\shref="([^"]+)"/g)].map((match) => decode(match[1]));
+    for (const href of hrefs.filter((href) => /apple\.co\/3iFcjjW|apps\.apple\.com\/.*id1615169630/.test(href))) {
+      if (href.includes('see-all=')) continue;
+      const params = new URL(href).searchParams;
+      const campaign = params.get('ct');
+      if (params.get('pt') !== providerToken || !campaign) {
+        errors.push(`${name}: App Store link without a campaign (${href})`);
+      } else if (campaign.length > 40) {
+        errors.push(`${name}: App Store campaign ${campaign} is longer than 40 characters`);
+      } else if (/^\/blog\/[^/]+\/$/.test(name)) {
+        const other = postByCampaign.get(campaign);
+        if (other && other !== name) errors.push(`${name}: shares App Store campaign ${campaign} with ${other}`);
+        postByCampaign.set(campaign, name);
+      }
+    }
+  }
+}
+
 // Sitemap
 const sitemapFiles = walk(DIST).filter((file) => /sitemap-\d+\.xml$/.test(file));
 if (sitemapFiles.length === 0) errors.push('no sitemap-N.xml in dist');
