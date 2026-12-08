@@ -3024,7 +3024,8 @@ backlog:
     cluster: "app-setup"
     intent: "how-to"
     priority: "P2"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/advanced-app-clip-experiences/"
     confidence: "medium"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/testflight-app-clip-testing.md", "src/content/blog/app-store-connect-release-checklist.md", "src/content/blog/app-review-notes.md"]
