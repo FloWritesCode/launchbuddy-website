@@ -167,7 +167,7 @@ Change one failed assumption, run the smallest relevant retest, and verify one t
 
 LaunchBuddy's verified feature set doesn't include configuring Xcode Cloud, importing its build state, uploading binaries, managing TestFlight groups, or distributing builds. Keep those actions and statuses in Xcode Cloud and App Store Connect.
 
-LaunchBuddy can keep each lane's distribution contract, version-scoped checks, replacement decision, and final submission tasks with the planned release. Free includes release planning, taskboards, default App Store submission checklists, iCloud sync, and limited project notes for up to two apps and two releases. Pro adds unlimited apps, releases, and project notes plus custom reusable checklists.
+LaunchBuddy can keep each lane's distribution contract, version-scoped checks, replacement decision, and final submission tasks with the planned release. Free includes release planning, taskboards, default App Store submission checklists, iCloud sync, and limited project notes for one app and up to two releases. Pro adds unlimited apps, releases, and project notes plus custom reusable checklists.
 
 Use concrete tasks such as “confirm build 302 is assigned to Internal Sign-off” and “tester Mina installed 302 and completed the upgrade check,” not “TestFlight done.”
 

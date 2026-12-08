@@ -31,7 +31,7 @@ Its write tools don't mutate LaunchBuddy data directly. They create proposals th
 | Which writes are supported? | Proposals for task updates, task completion, release creation, release-status changes, and changelog updates |
 | What requires Pro? | MCP write tools and the creation of write-action proposals |
 
-MCP read tools are available without Pro. MCP write tools require Pro, currently $2.99 per month or $19.99 per year. Separately, the free portfolio is limited to two apps and two releases.
+MCP read tools are available without Pro. MCP write tools require Pro, currently $2.99 per month or $19.99 per year. Separately, the free portfolio is limited to one app and two releases.
 
 ## What kind of MCP server is this?
 
@@ -115,7 +115,7 @@ Quote or paraphrase only review data returned by the tool, and say when the cach
 does not contain enough evidence for a theme.
 ```
 
-Cached review access has an extra dependency: LaunchBuddy's App Store Connect integration requires App Store Connect API credentials and Pro. Local tasks, releases, and checklists don't require those Apple credentials. If a review read is unavailable, don't treat that as proof that the app has no reviews.
+Cached review access has an extra dependency: LaunchBuddy's App Store Connect integration requires App Store Connect API credentials. Local tasks, releases, and checklists don't require those Apple credentials. If a review read is unavailable, don't treat that as proof that the app has no reviews.
 
 ## Add one write proposal at a time
 
@@ -201,7 +201,7 @@ Avoid guessing from a generic connection error. Check the relevant boundary:
 | Authentication fails | If bearer authentication is enabled, the configured value matches the current LaunchBuddy token and isn't being altered by quoting or secret substitution |
 | The client connects but expected tools are absent | Inspect the client's discovered tool list and tool descriptions; don't assume unpublished tool identifiers |
 | A release read is empty | Confirm the requested app exists, has a next release, and contains the expected tasks or checklist progress |
-| Cached reviews are unavailable | Confirm App Store Connect credentials and Pro access; distinguish unavailable data from an empty review set |
+| Cached reviews are unavailable | Confirm App Store Connect credentials; distinguish unavailable data from an empty review set |
 | A write tool isn't offered | Confirm Pro access and that the requested action is one of the documented write proposals |
 | A proposed change hasn't taken effect | Check the automation approval status; a proposal must be approved before application |
 | A remote device can't connect | The server is localhost-only and isn't a remote cloud endpoint |

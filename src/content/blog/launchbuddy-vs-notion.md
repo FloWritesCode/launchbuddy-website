@@ -16,7 +16,7 @@ pubDate: 2026-07-20
 | Initial setup | Ready-made indie iOS workflow | Start from a template or design your own system |
 | Release planning | Tasks belong to app versions | Build releases as projects, database records, or another custom model |
 | Submission process | Reusable App Store submission checklists | Create and maintain your own templates, properties, and views |
-| App Store Connect | Reviews, analytics, release-note uploads, and review-to-task with Pro | No native App Store release model; Apple data needs manual entry or a custom integration |
+| App Store Connect | Reviews on Free; analytics, release-note uploads, and review-to-task with Pro | No native App Store release model; Apple data needs manual entry or a custom integration |
 | AI context | App Chat uses task, release, and cached review context; Idea Chat can propose backlog work | Broad AI across workspace pages and enabled connected sources |
 | ASO work | App-specific experiments for icons, screenshots, and copy | Flexible database you can configure for research and experiment records |
 | Documentation | Project notes and release context | Strong general-purpose documents, wikis, and linked knowledge |
@@ -55,7 +55,7 @@ When the process changes, you may need to update templates, filters, formulas, b
 
 ### Setting up LaunchBuddy
 
-In LaunchBuddy, create an app, capture its backlog, create a release, assign tasks, and apply a submission checklist. The free tier covers two apps and two releases with default checklists and iCloud sync. Pro unlocks custom checklists, unlimited apps and releases, App Store Connect features, ASO experiments, and LaunchBuddy AI.
+In LaunchBuddy, create an app, capture its backlog, create a release, assign tasks, and apply a submission checklist. The free tier covers one app and two releases with default checklists and iCloud sync. Pro unlocks custom checklists, unlimited apps and releases, App Store Connect features, ASO experiments, and LaunchBuddy AI.
 
 Core planning does not require Apple credentials. Connect an App Store Connect API key when you want reviews, analytics, and release-note uploads. You do not recreate the structure for each app or maintain database relations.
 
@@ -87,7 +87,7 @@ Notion can store links, copied metrics, release notes, review excerpts, and stat
 
 LaunchBuddy Pro connects selected Apple-facing work to the project:
 
-- Read and reply to App Store reviews
+- Reply to App Store reviews (reading them is free)
 - View downloads, revenue, and subscription analytics
 - Upload approved release notes to App Store Connect
 - Turn one-star feedback into a backlog task

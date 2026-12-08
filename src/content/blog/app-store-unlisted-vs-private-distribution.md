@@ -164,7 +164,7 @@ Distribution approval
 
 App Store Connect remains the authority for the distribution method, organizations, review, availability, and generated link. LaunchBuddy doesn't configure distribution, request unlisted status, manage organizations, deploy through Mobile Device Management, or move an app between records. The [LaunchBuddy vs App Store Connect comparison](/blog/launchbuddy-vs-app-store-connect/) explains that boundary in the wider release workflow.
 
-LaunchBuddy can keep the decision record, release tasks, and submission checks attached to the app across iPhone, iPad, and Mac. Release planning, taskboards, iCloud sync, and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. Custom reusable checklists require Pro.
+LaunchBuddy can keep the decision record, release tasks, and submission checks attached to the app across iPhone, iPad, and Mac. Release planning, taskboards, iCloud sync, and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. Custom reusable checklists require Pro.
 
 For a private app, create tasks to obtain and verify Organization IDs, prepare reviewer access, and collect deployment acceptance from each organization. For an unlisted app, track the review note, request, generated-link test, authentication test, and audience communication as separate completion conditions.
 

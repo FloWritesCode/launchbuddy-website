@@ -227,7 +227,7 @@ It also isn't a replacement for reading low-volume feedback. An app without enou
 
 The Apple-generated summary remains an App Store and App Store Connect surface. LaunchBuddy doesn't have a documented feature that generates, edits, reports, or controls Apple's review summary.
 
-With LaunchBuddy Pro and App Store Connect API credentials, the reviews inbox can help you read and reply to individual reviews on iPhone, iPad, and Mac. Review-to-task can turn one-star feedback into backlog work, and AI reply drafts remain editable before sending. Those capabilities support the follow-through after a summary points you toward a theme; they don't verify the summary for you.
+With App Store Connect API credentials, the reviews inbox can help you read individual reviews on iPhone, iPad, and Mac. With LaunchBuddy Pro, you can reply to them, review-to-task can turn one-star feedback into backlog work, and AI reply drafts remain editable before sending. Those capabilities support the follow-through after a summary points you toward a theme; they don't verify the summary for you.
 
 A clean boundary is:
 
@@ -243,7 +243,7 @@ LaunchBuddy:
 - Turn one-star feedback into a backlog task
 ```
 
-The integration requires Pro and an App Store Connect API key. LaunchBuddy's core release planning and default submission checklists don't require that connection. If you choose to connect reviews, follow the [App Store Connect API key guide](/blog/app-store-connect-api-key/) and grant only the access the workflow needs.
+The integration requires an App Store Connect API key, and replies and review-to-task require Pro. LaunchBuddy's core release planning and default submission checklists don't require that connection. If you choose to connect reviews, follow the [App Store Connect API key guide](/blog/app-store-connect-api-key/) and grant only the access the workflow needs.
 
 ## Copyable review-summary audit
 

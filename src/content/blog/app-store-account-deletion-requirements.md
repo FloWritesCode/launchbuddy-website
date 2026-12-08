@@ -187,7 +187,7 @@ For a broader handoff format, use the [App Review notes guide](/blog/app-review-
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the account inventory, implementation tasks, device matrix, safe evidence links, reviewer-note preparation, and final sign-off attached to a release. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. A reusable custom account-deletion checklist requires Pro.
+LaunchBuddy can keep the account inventory, implementation tasks, device matrix, safe evidence links, reviewer-note preparation, and final sign-off attached to a release. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. A reusable custom account-deletion checklist requires Pro.
 
 LaunchBuddy doesn't inspect an app's settings, data stores, identity tokens, subscriptions, or binaries. It can't delete accounts, revoke Sign in with Apple credentials, decide what data must legally be retained, or guarantee App Review approval. The shipped app and its services perform the deletion; Apple's guidance and App Store Connect remain authoritative.
 

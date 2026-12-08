@@ -296,7 +296,7 @@ LaunchBuddy can keep the nomination's preparation work with the app release:
 - Keep the same plan current across iPhone, iPad, and Mac through private iCloud sync
 - Separate unfinished nomination work from later follow-up tasks
 
-Release planning and taskboards are available on LaunchBuddy's free plan, which supports up to two apps and two releases. A custom reusable checklist requires Pro; default App Store submission checklists are free.
+Release planning and taskboards are available on LaunchBuddy's free plan, which supports one app and up to two releases. A custom reusable checklist requires Pro; default App Store submission checklists are free.
 
 LaunchBuddy doesn't submit Featuring Nominations, choose editorial placements, prepare App Store promotional artwork, or guarantee selection. App Store Connect remains the place to create and submit the nomination. LaunchBuddy's useful role is narrower: tracking the release tasks that keep the pitch, evidence, and deadline aligned.
 

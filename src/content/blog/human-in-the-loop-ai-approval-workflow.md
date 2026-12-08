@@ -211,13 +211,13 @@ LaunchBuddy separates read access from write proposals across its supported auto
 - The local MCP server is macOS-only. Its read tools do not require Pro; its write tools require Pro and create proposals before changes are applied.
 - Pending AI, Shortcut, and MCP changes share an automation approval queue. Viewing approval status is free; creating write-action proposals requires Pro.
 
-The Free portfolio is limited to two apps, two releases, and limited project notes, so “read without Pro” does not mean unlimited underlying data. Cached App Store review reads also depend on Pro and App Store Connect API credentials because the reviews integration has those requirements.
+The Free portfolio is limited to one app, two releases, and limited project notes, so “read without Pro” does not mean unlimited underlying data. Cached App Store review reads also depend on App Store Connect API credentials because the reviews integration requires them.
 
 Supported AI actions include creating a release, creating or updating tasks, changing release status, drafting or updating a changelog, pushing approved release notes, sending an approved review reply, and creating ideas, experiments, or feedback. These are defined capabilities, not permission for autonomous writes.
 
 Pro users choose whether private app notes, local project metadata, and project-note content may be included when relevant to an AI request. LaunchBuddy project data is stored in the user's private iCloud account, but any context selected for an AI request is still disclosed to that AI workflow.
 
-The App Store Connect features involved in reviews, analytics, release-note uploads, and AI review replies require LaunchBuddy Pro and App Store Connect API credentials. LaunchBuddy doesn't build, sign, upload, or submit app binaries. Use Xcode, Transporter, Fastlane, or CI for that work, and treat App Store Connect as the authoritative Apple record. For the factual writing stage before an approved upload, use the [AI release-notes workflow](/blog/ai-release-notes-for-ios-apps/).
+Reading reviews requires App Store Connect API credentials; full analytics, review replies, release-note uploads, and AI review replies require LaunchBuddy Pro and those credentials. LaunchBuddy doesn't build, sign, upload, or submit app binaries. Use Xcode, Transporter, Fastlane, or CI for that work, and treat App Store Connect as the authoritative Apple record. For the factual writing stage before an approved upload, use the [AI release-notes workflow](/blog/ai-release-notes-for-ios-apps/).
 
 The [LaunchBuddy MCP server guide](/blog/launchbuddy-mcp-server/) covers its localhost and bearer-token boundaries. The [iOS Shortcuts guide](/blog/ios-shortcuts-for-app-developers/) shows the equivalent read-first pattern on Apple devices.
 

@@ -207,7 +207,7 @@ LaunchBuddy doesn't edit App Store names, change `CFBundleDisplayName`, check tr
 LaunchBuddy can hold the release plan around the rename:
 
 - attach locale, build, metadata, review, and live-verification tasks to the renamed version;
-- use a default App Store submission checklist on Free, within the two-app and two-release limits;
+- use a default App Store submission checklist on Free, within the one-app and two-release limits;
 - build a reusable rename checklist with Pro;
 - keep a Pro ASO experiment record for the before-and-after hypothesis without treating it as proof that the name caused a metric change;
 - sync the planning record across iPhone, iPad, and Mac through the user's private iCloud account.

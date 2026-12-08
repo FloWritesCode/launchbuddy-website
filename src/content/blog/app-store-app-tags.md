@@ -125,7 +125,7 @@ App tags don't need attention every time you open App Store Connect. Review them
 
 Connect the review to the broader [App Store metadata management workflow](/blog/app-store-metadata-management/). This keeps the tag decision beside the copy and product evidence that support it.
 
-In LaunchBuddy, the verified use is release planning: add an “Audit App Store tags” task to the relevant version and keep the rationale in a project note. LaunchBuddy doesn't have a documented App Store tag editor, so the actual selection remains in App Store Connect. Release planning and default submission checklists are available on the free plan for up to two apps and two releases; custom reusable checklists require Pro.
+In LaunchBuddy, the verified use is release planning: add an “Audit App Store tags” task to the relevant version and keep the rationale in a project note. LaunchBuddy doesn't have a documented App Store tag editor, so the actual selection remains in App Store Connect. Release planning and default submission checklists are available on the free plan for one app and up to two releases; custom reusable checklists require Pro.
 
 ## Measure carefully after changing a tag selection
 

@@ -173,7 +173,7 @@ This receipt separates three facts that are easy to blur: App Review approved a 
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the app, planned releases, tasks, project notes, and submission checks together across iPhone, iPad, and Mac. Within the Free plan's two-app and two-release limits, release planning, taskboards, iCloud sync, and default submission checklists are included. Pro adds unlimited apps and releases, unlimited notes, and custom checklists.
+LaunchBuddy can keep the app, planned releases, tasks, project notes, and submission checks together across iPhone, iPad, and Mac. Within the Free plan's one-app and two-release limits, release planning, taskboards, iCloud sync, and default submission checklists are included. Pro adds unlimited apps and releases, unlimited notes, and custom checklists.
 
 For this workflow, keep one universal-purchase decision record and prefix operational tasks by platform:
 

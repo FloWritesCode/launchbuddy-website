@@ -41,7 +41,7 @@ Once development starts, LaunchBuddy connects the operational pieces that generi
 - ASO experiments for icon, screenshot, and copy changes
 - Post-release reviews and metrics beside the release that may have affected them
 
-LaunchBuddy Pro can connect to App Store Connect to read and reply to reviews, show key downloads, revenue, and subscription metrics, and upload approved release notes. A one-star review can become a structured product task through review-to-task instead of disappearing after a reply.
+LaunchBuddy can connect to App Store Connect to read reviews; Pro can also reply to them, show key downloads, revenue, and subscription metrics, and upload approved release notes. A one-star review can become a structured product task through review-to-task instead of disappearing after a reply.
 
 Its AI is most useful because it can work from app context such as tasks, releases, and cached reviews. That grounding does not make every draft correct; public responses and release notes still need human verification. It does make the starting point more relevant than prompting a general chatbot with no knowledge of what actually changed.
 

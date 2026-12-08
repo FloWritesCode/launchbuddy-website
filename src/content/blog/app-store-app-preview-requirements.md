@@ -239,7 +239,7 @@ App Store Connect remains authoritative for preview files, device compatibility,
 LaunchBuddy can organize the surrounding work on iPhone, iPad, and Mac:
 
 - Add story, rights, export, localization, upload, poster, and rendered-placement tasks to the release the preview describes.
-- Use the default App Store submission checklist on Free. The plan is limited to two apps, two releases, and limited project notes.
+- Use the default App Store submission checklist on Free. The plan is limited to one app, two releases, and limited project notes.
 - Build a reusable custom preview checklist with Pro.
 - Track a separate screenshot or copy experiment with Pro's ASO experiments, without treating that record as an Apple Product Page Optimization test.
 

@@ -17,13 +17,13 @@ This comparison was checked against both products' first-party pages on November
 | Best fit | Planning app scope, version work, recurring release process, and evidence-backed follow-up | Watching App Store Connect state, reviews, and subscription signals from an iPhone |
 | Release record | App backlog, version-scoped taskboard, release status, due date, changelog, and checklist progress | App Store state, version history, attached build, and pending submission details read from App Store Connect |
 | Checklist | Default reusable submission checklists are free; custom checklists require Pro | A documented 17-rule pre-submit check for mechanical App Store Connect issues; Free allows three runs per week |
-| Reviews | Pro inbox, replies, AI drafts, and review-to-task conversion | Reviews across tracked apps, phone replies, and reusable reply templates; Free allows two replies per month |
+| Reviews | Free inbox; Pro replies, AI drafts, and review-to-task conversion | Reviews across tracked apps, phone replies, and reusable reply templates; Free allows two replies per month |
 | Metrics | Pro shows selected App Store Connect download, revenue, and subscription metrics | Pro shows RevenueCat MRR, 28-day revenue, active subscribers, and customer counts |
 | At-a-glance view | Release Status widgets show progress, due date, task counts, and checklist completion | Home and Lock Screen widgets prioritize app status; Pro adds review-wait Live Activities |
 | Notifications | No verified live App Store Connect status-notification feature | Pro push notifications for documented app-state changes, with quiet hours and per-app controls |
 | Devices | Native iPhone, iPad, and Mac workflow | Designed for iPhone; the listing requires iOS 17 or later |
 | Project storage | Tasks, releases, and notes live in the user's private iCloud account | Responses are cached in local SQLite; published credential claims conflict with the official source, so verify the push setup before connecting a key |
-| Free boundary | Two apps, two releases, limited notes, default checklists, iCloud sync, and read actions | One App Store Connect account, one tracked app, three checklist runs weekly, two review replies monthly, and no revenue data |
+| Free boundary | One app, two releases, limited notes, default checklists, iCloud sync, and read actions | One App Store Connect account, one tracked app, three checklist runs weekly, two review replies monthly, and no revenue data |
 | Paid plan | $2.99/month or $19.99/year | $4.99/month or $39.99/year; the current listing and terms document a 7-day trial |
 
 This table isn't a feature score. A live status card cannot explain why a feature belongs in version 2.4. A complete taskboard cannot prove which build Apple has in review. The better tool is the one that owns the record you keep losing.
@@ -98,7 +98,7 @@ Both products can read and reply to App Store reviews with configured App Store 
 
 Release Pilot focuses on response speed from an iPhone. It collects recent reviews across tracked apps, supports direct replies, and offers reusable response templates. Free includes two replies per month; Pro makes replies and templates unlimited.
 
-LaunchBuddy Pro supports a reviews inbox and replies on iPhone, iPad, and Mac. It also adds editable AI reply drafts and review-to-task conversion. Sending an AI-drafted reply is an approval-gated action, and a review can become a structured backlog item with details, type, estimate, and priority.
+LaunchBuddy Free includes a reviews inbox on iPhone, iPad, and Mac, and Pro adds replies. Pro also adds editable AI reply drafts and review-to-task conversion. Sending an AI-drafted reply is an approval-gated action, and a review can become a structured backlog item with details, type, estimate, and priority.
 
 The dividing question is what happens after the reply:
 
@@ -150,7 +150,7 @@ For either product:
 
 LaunchBuddy Free and Release Pilot Free both support a meaningful trial, but their limits measure different things.
 
-Choose **LaunchBuddy Free** to test two app projects and two releases with taskboards, default submission checklists, iCloud sync, widgets, and read-only Shortcuts or macOS MCP actions. Choose **Release Pilot Free** to track one app and one App Store Connect account, run up to three pre-submit checks per week, send up to two review replies per month, and use its Today view without RevenueCat data.
+Choose **LaunchBuddy Free** to test one app project and two releases with taskboards, default submission checklists, iCloud sync, widgets, and read-only Shortcuts or macOS MCP actions. Choose **Release Pilot Free** to track one app and one App Store Connect account, run up to three pre-submit checks per week, send up to two review replies per month, and use its Today view without RevenueCat data.
 
 LaunchBuddy Pro costs $2.99 monthly or $19.99 yearly. It removes app and release limits and adds custom checklists, connected App Store features, AI, ASO experiments, and supported approval-gated writes. Release Pilot Pro costs $4.99 monthly or $39.99 yearly. It documents unlimited apps and App Store Connect accounts, push notifications, Live Activities, RevenueCat data, and unlimited preflight checks and review replies.
 

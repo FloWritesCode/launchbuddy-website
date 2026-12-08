@@ -181,7 +181,7 @@ Changing the base later takes effect immediately and permanently deletes schedul
 
 LaunchBuddy can keep the pricing receipt, prerequisite checks, storefront owners, and post-launch review with the app's planning work. If a release prompted the decision, add the follow-up tasks there without treating price as version metadata.
 
-Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. Pro adds custom checklists, unlimited apps and releases, and an App Store Connect analytics dashboard when a valid API key is connected.
+Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. Pro adds custom checklists, unlimited apps and releases, and an App Store Connect analytics dashboard when a valid API key is connected.
 
 LaunchBuddy doesn't set, recommend, approve, or verify an App Store price. It doesn't read the Paid Apps Agreement, banking or tax status, choose a tax category, maintain local prices, or replace Sales and Trends or financial reports. App Store Connect remains the source of truth for the price and account state; LaunchBuddy's role is to organize the decision, evidence, and follow-up work.
 

@@ -172,7 +172,7 @@ This category is useful when you need to connect:
 - Customer reviews that should become backlog tasks
 - Post-launch analytics and experiments
 
-LaunchBuddy belongs primarily in this category. It combines app projects, release planning, taskboards, and checklists with selected App Store Connect features. LaunchBuddy Pro adds a reviews inbox, analytics, release-note uploads, review-to-task actions, and AI features that use app context.
+LaunchBuddy belongs primarily in this category. It combines app projects, release planning, taskboards, and checklists with selected App Store Connect features. Its reviews inbox is free with App Store Connect credentials; LaunchBuddy Pro adds review replies, analytics, release-note uploads, review-to-task actions, and AI features that use app context.
 
 It does not pretend that Xcode, TestFlight, or App Store Connect no longer exist. Its job is to keep the work around those systems connected to the version you are shipping.
 
@@ -290,13 +290,13 @@ Add Fastlane or CI when repeated build and upload work justifies it. Add a speci
 
 LaunchBuddy is an App Store Connect companion for indie iOS developers who need project and release management around Apple's submission system.
 
-The free tier supports up to two apps and two releases, with taskboards, default submission checklists, and iCloud sync across iPhone, iPad, and Mac. That is enough to build a repeatable workflow for a side project without connecting App Store Connect.
+The free tier supports one app and up to two releases, with taskboards, default submission checklists, and iCloud sync across iPhone, iPad, and Mac. That is enough to build a repeatable workflow for a side project without connecting App Store Connect.
 
 LaunchBuddy Pro adds:
 
 - Unlimited apps and releases
 - Custom submission checklists
-- An App Store Connect reviews inbox
+- Replies from the App Store Connect reviews inbox
 - App Store analytics for downloads, revenue, and subscriptions
 - Release-note uploads to App Store Connect
 - One-tap conversion of one-star feedback into backlog tasks
@@ -359,7 +359,7 @@ It depends on the missing workflow. Choose a native App Store Connect client if 
 
 ### Is there a free App Store Connect alternative?
 
-Apple's App Store Connect app, Xcode, and Transporter cover several first-party workflows. Fastlane is open source. Some third-party clients offer free tiers. LaunchBuddy is free for two apps and two releases; App Store Connect integration and AI features are part of Pro.
+Apple's App Store Connect app, Xcode, and Transporter cover several first-party workflows. Fastlane is open source. Some third-party clients offer free tiers. LaunchBuddy is free for one app and two releases; App Store Connect integration and AI features are part of Pro.
 
 ### Can I submit an iOS app without App Store Connect?
 

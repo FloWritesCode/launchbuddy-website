@@ -304,7 +304,7 @@ Apple supports screenshot, crash, and written feedback in TestFlight; its [TestF
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the beta question, version-scoped tasks, and submission checklist together on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are available within the Free plan's two-app and two-release limits. Reusable custom checklists require Pro.
+LaunchBuddy can keep the beta question, version-scoped tasks, and submission checklist together on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are available within the Free plan's one-app and two-release limits. Reusable custom checklists require Pro.
 
 LaunchBuddy doesn't write What to Test in App Store Connect, assign TestFlight groups, distribute builds, display TestFlight feedback, or upload binaries. Keep Apple's build and tester records in App Store Connect. Use LaunchBuddy for tasks such as “draft build 118 test brief,” “verify restore on iPad,” “triage build 118 feedback,” and “decide whether build 119 is required.” The broader [TestFlight release management guide](/blog/testflight-release-management/) connects those tasks to submission work.
 

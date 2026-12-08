@@ -19,10 +19,10 @@ This comparison was checked against both products' first-party information on Oc
 | Release workflow | Version-scoped tasks, status, changelog, notes, and default or custom reusable checklists | Version creation, localized release notes, build selection, pre-flight checks, submission, and release controls |
 | Metadata | Plans metadata work; Pro can upload approved release notes | Edits localized name, subtitle, description, keywords, promotional text, URLs, and What's New |
 | Screenshots | Tracks screenshot work as tasks or ASO experiments; no verified screenshot upload | Imports, captures from Simulator, reorders, replaces, and uploads screenshot sets |
-| App Store data | Pro reviews, replies, review-to-task, and selected download, revenue, and subscription metrics | Public feature table lists an analytics dashboard; detailed public metric coverage is not specified |
+| App Store data | Free reviews; Pro replies, review-to-task, and selected download, revenue, and subscription metrics | Public feature table lists an analytics dashboard; detailed public metric coverage is not specified |
 | Automation | Shortcuts and Siri on supported devices; local MCP server on Mac with approval-gated Pro writes | Pro feature table lists release automation, but the public page does not define its triggers or authority |
 | Devices | iPhone, iPad, and Mac | Native macOS app |
-| Current free boundary | Two apps, two releases, limited project notes, default checklists, iCloud sync, and read actions | One app with the documented core metadata, screenshot, version, analytics, and publish workflow |
+| Current free boundary | One app, two releases, limited project notes, default checklists, iCloud sync, and read actions | One app with the documented core metadata, screenshot, version, analytics, and publish workflow |
 | Paid boundary | $2.99/month or $19.99/year; one subscription covers iPhone, iPad, and Mac | Site lists $12.99/month or $99/year for Pro; linked source and release pages were unavailable during this review |
 
 The quick test is simple: if a release fails because its scope and checks are scattered, start with LaunchBuddy. If the plan is clear but App Store Connect editing creates repeated browser work, start with AppConsul.
@@ -82,7 +82,7 @@ For submission, AppConsul documents version pre-flight checks and submitting a s
 
 ## Reviews, analytics, and automation are not feature-name matches
 
-LaunchBuddy Pro and App Store Connect API credentials enable its customer-review inbox, replies, review-to-task flow, and a focused analytics dashboard for downloads, revenue, and subscription metrics. Supported AI changes pause for approval. The Mac-only local MCP server offers free reads; Pro write tools create proposals that a person must approve in LaunchBuddy before they apply.
+App Store Connect API credentials enable LaunchBuddy's customer-review inbox, and Pro adds replies, review-to-task flow, and a focused analytics dashboard for downloads, revenue, and subscription metrics. Supported AI changes pause for approval. The Mac-only local MCP server offers free reads; Pro write tools create proposals that a person must approve in LaunchBuddy before they apply.
 
 AppConsul's public comparison table lists an analytics dashboard on Free and Pro but doesn't define the available metrics or segmentation. Its homepage also doesn't document a public-review inbox, review-to-task flow, MCP server, Shortcuts actions, or an approval queue. Pro “release automation” is listed without enough public detail to compare triggers, actions, or confirmation behavior.
 
@@ -107,7 +107,7 @@ Use least privilege with either product. Apple's [API access documentation](http
 
 ## Compare the free and paid boundaries, not just the labels
 
-LaunchBuddy Free supports two apps and two releases, limited project notes, default checklists, iCloud sync, widgets, and supported read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited apps, releases, and notes; custom checklists; selected App Store Connect features; AI; ASO experiments; and supported approval-gated writes. AI usage limits apply.
+LaunchBuddy Free supports one app and two releases, limited project notes, default checklists, iCloud sync, widgets, and supported read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited apps, releases, and notes; custom checklists; selected App Store Connect features; AI; ASO experiments; and supported approval-gated writes. AI usage limits apply.
 
 AppConsul's current public table says Free supports one app and includes its core metadata, screenshot, version, app-details, analytics, publish, Guided Flows, and command-palette features. Its site lists Pro at **$12.99 per month or $99 per year**, adding unlimited apps, store-asset generation, AI captions and translation, custom product pages, in-app purchase management, territories and pricing, release automation, and priority support.
 

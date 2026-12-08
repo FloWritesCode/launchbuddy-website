@@ -192,7 +192,7 @@ For an upcoming version, attach those triggers to the [App Store Connect release
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can hold the non-sensitive planning record: one task per declaration, an owner, a deadline, safe references to controlled evidence, the next release dependency, and a final storefront check. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. Pro adds reusable custom checklists.
+LaunchBuddy can hold the non-sensitive planning record: one task per declaration, an owner, a deadline, safe references to controlled evidence, the next release dependency, and a final storefront check. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. Pro adds reusable custom checklists.
 
 LaunchBuddy doesn’t determine whether the declaration applies, inspect the app, validate filings, upload compliance documents, read these compliance statuses, change China mainland availability, or guarantee acceptance. Its documented App Store Connect features cover reviews, selected analytics, review-to-task, and approved release-note uploads with API credentials—not this regulatory workflow. App Store Connect and the relevant authorities remain the sources of truth.
 

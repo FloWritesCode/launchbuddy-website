@@ -190,7 +190,7 @@ App Store Connect remains the authority for the official record, identifiers, bu
 
 Its useful role starts after the identity decision: create the corresponding app and first release, keep the creation receipt in project context, and turn the remaining launch checks into release tasks. The LaunchBuddy overview can keep the bundle identifier and App Store Connect app ID visible beside the app's planning information.
 
-LaunchBuddy's Free plan supports up to two apps and two releases, with default App Store submission checklists and iCloud sync. Pro adds unlimited apps and releases plus custom reusable checklists. These planning features don't require App Store Connect API credentials; credentials are for connected features such as reviews, selected analytics, and release-note uploads.
+LaunchBuddy's Free plan supports one app and up to two releases, with default App Store submission checklists and iCloud sync. Pro adds unlimited apps and releases plus custom reusable checklists. These planning features don't require App Store Connect API credentials; credentials are for connected features such as reviews, selected analytics, and release-note uploads.
 
 ## Create once, verify twice
 

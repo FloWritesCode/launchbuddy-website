@@ -258,7 +258,7 @@ Keep local StoreKit tests for fast, repeatable development checks. Use TestFligh
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can represent each matrix row as a version-scoped task or checklist item attached to the release. Release planning, taskboards, default App Store submission checklists, and iCloud sync are available on the Free plan within its two-app and two-release limits. Pro adds custom reusable checklists and unlimited apps and releases.
+LaunchBuddy can represent each matrix row as a version-scoped task or checklist item attached to the release. Release planning, taskboards, default App Store submission checklists, and iCloud sync are available on the Free plan within its one-app and two-release limits. Pro adds custom reusable checklists and unlimited apps and releases.
 
 LaunchBuddy doesn't run StoreKit tests, create or configure products, manage Sandbox Apple Accounts, inspect transactions, validate entitlements, distribute TestFlight builds, or prove a purchase passed. App Store Connect, TestFlight, StoreKit, and your app or server remain authoritative for those facts.
 

@@ -244,7 +244,7 @@ Release
 
 ## Keep LaunchBuddy on the planning side
 
-LaunchBuddy can hold the version-scoped manifest, Game Center tasks, test evidence, reviewer handoff, and live checks. Default App Store submission checklists are available on the Free plan within its two-app and two-release limits; reusable custom checklists require Pro.
+LaunchBuddy can hold the version-scoped manifest, Game Center tasks, test evidence, reviewer handoff, and live checks. Default App Store submission checklists are available on the Free plan within its one-app and two-release limits; reusable custom checklists require Pro.
 
 LaunchBuddy doesn't create Game Center components, inspect entitlements or binaries, validate gameplay, clear test data, configure compatibility, upload builds, or submit Game Center items to App Review. Xcode, the tested build, Game Center, and App Store Connect remain authoritative.
 

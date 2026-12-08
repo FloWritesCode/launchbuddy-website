@@ -248,7 +248,7 @@ After distribution, route reports by build and turn each useful signal into a bl
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the build fact sheet, version-scoped verification tasks, and submission checklist together on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are available within the Free plan's limits of two apps and two releases. Custom reusable checklists require Pro.
+LaunchBuddy can keep the build fact sheet, version-scoped verification tasks, and submission checklist together on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are available within the Free plan's limits of one app and two releases. Custom reusable checklists require Pro.
 
 LaunchBuddy doesn't write TestFlight test information, manage tester groups, display TestFlight build status or feedback, perform Beta App Review submission, or upload binaries. App Store Connect remains the source of truth for those operations. Use LaunchBuddy for work such as “verify beta description against build 118,” “test the review account,” and “update the test packet after build 119.”
 

@@ -32,7 +32,7 @@ LaunchBuddy covers a different mobile layer:
 | Check Apple's app or submission status | App Store Connect | Keep the next task and release decision beside the version |
 | Manage TestFlight builds, testers, and feedback | App Store Connect | Track the testing work that blocks or follows the release |
 | Review sales and app performance | App Store Connect | Pro shows selected downloads, revenue, and subscription metrics near the release plan |
-| Read and respond to reviews | App Store Connect | Pro provides a reviews inbox, reply workflow, and review-to-task path |
+| Read and respond to reviews | App Store Connect | Free provides a reviews inbox; Pro adds the reply workflow and review-to-task path |
 | Upload an approved “What's New” draft | App Store Connect record | Pro can upload approved release notes with configured API credentials |
 | Build, sign, or upload the binary | An Apple-supported upload workflow | No verified build, signing, or binary-upload capability |
 | Define scope, tasks, and submission checks | LaunchBuddy | Organize version-scoped work and default or custom checklists |
@@ -74,7 +74,7 @@ Release blockers:
 - Approve customer-facing release notes
 ```
 
-Release planning, taskboards, default submission checklists, and iCloud sync are available in the core workflow on iPhone, iPad, and Mac. The free plan is limited to two apps and two releases. Custom checklists and App Store Connect features require Pro.
+Release planning, taskboards, default submission checklists, and iCloud sync are available in the core workflow on iPhone, iPad, and Mac. The free plan is limited to one app and two releases. Custom checklists and App Store Connect features require Pro.
 
 LaunchBuddy's connected App Store workflows also require App Store Connect API credentials. Use a dedicated key with suitable permissions, protect its private key, and test reads before writes. The [App Store Connect API key guide](/blog/app-store-connect-api-key/) covers the setup and security boundary.
 
@@ -162,7 +162,7 @@ After the version becomes available, use the iPhone for short, decision-led chec
 - Separate urgent regressions from ordinary variation
 - Create a follow-up task only when there is evidence and a next action
 
-LaunchBuddy Pro can bring reviews and selected downloads, revenue, and subscription metrics closer to the release. Apple's dashboards remain the place for official definitions, deeper segmentation, and financial reconciliation.
+LaunchBuddy can bring reviews closer to the release, and Pro adds selected downloads, revenue, and subscription metrics. Apple's dashboards remain the place for official definitions, deeper segmentation, and financial reconciliation.
 
 For customer feedback, use a repeatable [App Store review management workflow](/blog/app-store-review-management/) rather than turning every low rating into a bug. For metric interpretation, the [App Store Connect analytics guide](/blog/app-store-connect-analytics/) explains why downloads, installations, proceeds, and subscription measures should not be treated as interchangeable.
 
@@ -209,7 +209,7 @@ Keep these limits explicit:
 - LaunchBuddy does not build, sign, or upload app binaries.
 - LaunchBuddy does not autonomously submit an app.
 - App Store Connect owns the official build, TestFlight, App Review, pricing, availability, agreement, and financial records.
-- LaunchBuddy's reviews, selected analytics, review-to-task, and release-note upload require Pro and App Store Connect credentials.
+- LaunchBuddy's reviews require App Store Connect credentials; review replies, selected analytics, review-to-task, and release-note upload also require Pro.
 - LaunchBuddy's selected analytics do not replace Apple's full dashboard or financial reports.
 - iCloud sync keeps LaunchBuddy project data current across supported devices; it does not change Apple's records by itself.
 

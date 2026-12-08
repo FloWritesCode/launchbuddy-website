@@ -23,7 +23,7 @@ App Chat and playbooks serve different jobs:
 
 LaunchBuddy's app-aware AI can use relevant context from the selected app, including releases, tasks, feedback, experiments, reviews, analytics, and other LaunchBuddy data. You choose whether private app notes, local project metadata, and project-note content may be included when relevant.
 
-That does not mean every playbook reads every source. Available context depends on what the selected app contains and which connected features you have configured. Reviews, selected analytics, release-note uploads, and AI review replies require both Pro and App Store Connect API credentials.
+That does not mean every playbook reads every source. Available context depends on what the selected app contains and which connected features you have configured. Reviews require App Store Connect API credentials; selected analytics, release-note uploads, and AI review replies require both Pro and those credentials.
 
 ## Use a five-step control loop
 
@@ -167,7 +167,7 @@ For TestFlight feedback, Apple's [tester-feedback documentation](https://develop
 
 Don't treat LaunchBuddy as a mirror of TestFlight: direct TestFlight feedback import isn't a documented LaunchBuddy capability. Do not assume the playbook has seen Apple's complete feedback record. Use the relevant feedback available in the selected LaunchBuddy context, then compare its result with App Store Connect and Xcode where necessary.
 
-App Store customer reviews are a different path. With Pro and App Store Connect API credentials, LaunchBuddy can read and reply to reviews, draft an editable AI reply, and turn a review into a structured backlog task. Sending a reply or creating work still requires review and approval.
+App Store customer reviews are a different path. With App Store Connect API credentials, LaunchBuddy can read reviews; with Pro, it can also reply to them, draft an editable AI reply, and turn a review into a structured backlog task. Sending a reply or creating work still requires review and approval.
 
 A strong triage result might propose two tasks and one reply draft. Approve them separately. A polite reply does not prove the reported defect is fixed, and a backlog task should not imply that every reviewer request belongs in the product.
 

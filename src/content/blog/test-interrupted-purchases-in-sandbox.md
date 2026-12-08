@@ -192,7 +192,7 @@ Relaunch and verify durable access
 Reset tester and record the evidence result
 ```
 
-Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. A reusable custom checklist requires Pro.
+Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. A reusable custom checklist requires Pro.
 
 LaunchBuddy doesn’t manage Sandbox Apple Accounts, run StoreKit transactions, inspect receipts, validate entitlements, or decide whether the test passed. App Store Connect, StoreKit, the tested app, and its server remain authoritative. Use LaunchBuddy to track the scenario as version-scoped release tasks, while keeping transaction and entitlement evidence in the tested app or server diagnostics.
 

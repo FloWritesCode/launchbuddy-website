@@ -24,7 +24,7 @@ LaunchBuddy does not replace App Store Connect, Xcode, TestFlight, or required A
 | App records and builds | Creates the official app record; receives and manages uploaded builds | Keeps planning context around the app and its releases |
 | TestFlight and App Review | Configures beta testing, selects builds, submits to review, and records status | Tracks the tasks and checklist work that make a release ready |
 | Release planning | Stores version and submission fields, but is not a task planner | Groups features, fixes, notes, and checklist items by release |
-| Reviews | Official review inbox and public response channel | Pro reviews inbox, AI-assisted drafts, and review-to-task workflow |
+| Reviews | Official review inbox and public response channel | Free reviews inbox; Pro replies, AI-assisted drafts, and review-to-task workflow |
 | Analytics | Full Apple dashboards, definitions, segmentation, sales, and financial reports | Pro dashboard for downloads, revenue, and subscription metrics near release context |
 | Release notes | Official App Store version metadata | Drafts from app/release context and can upload approved release notes with Pro |
 | ASO | Official metadata, product pages, and supported optimization features | Tracks icon, screenshot, and copy experiments with baselines and results |
@@ -78,7 +78,7 @@ A checklist can include app-specific steps such as testing sync, checking a subs
 
 ### Reviews connect to product work
 
-App Store Connect remains the official review and response channel. LaunchBuddy Pro brings reviews into an inbox alongside the app, supports reply workflows, and can turn one-star feedback into a backlog task.
+App Store Connect remains the official review and response channel. LaunchBuddy brings reviews into an inbox alongside the app, and Pro supports reply workflows and can turn one-star feedback into a backlog task.
 
 Replying and fixing are separate decisions. A review may need a response, an investigation task, both, or neither. Review-to-task keeps the evidence with the affected app instead of losing it in a cleared inbox.
 
@@ -184,7 +184,7 @@ App Store Connect provides full analytics, definitions, segmentation, sales tren
 
 ### Can LaunchBuddy reply to App Store reviews?
 
-LaunchBuddy Pro includes a reviews inbox and reply workflow through its App Store Connect integration. App Store Connect remains the official channel and source of review state. Review AI drafts before sending them.
+LaunchBuddy includes a reviews inbox through its App Store Connect integration, and Pro adds the reply workflow. App Store Connect remains the official channel and source of review state. Review AI drafts before sending them.
 
 ### What is the simplest setup for an indie developer?
 

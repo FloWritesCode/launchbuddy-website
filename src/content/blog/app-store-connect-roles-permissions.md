@@ -180,7 +180,7 @@ Apple says deleting a user can take up to ten minutes to fully revoke access bec
 
 LaunchBuddy doesn't create Apple users, assign Apple roles, or override App Store Connect permissions. It is a companion for project and release management; Apple remains the source of truth for account access, builds, metadata, and submissions.
 
-LaunchBuddy's App Store Connect features require **LaunchBuddy Pro** and **App Store Connect API credentials**. The verified feature set includes:
+LaunchBuddy's App Store Connect features require **App Store Connect API credentials**; all except reading reviews also require **LaunchBuddy Pro**. The verified feature set includes:
 
 - Reading and replying to customer reviews
 - Viewing selected download, revenue, and subscription analytics
@@ -200,7 +200,7 @@ Before connecting a key, use this permission preflight:
 
 LaunchBuddy's documented requirements don't specify one universal minimum Apple role for every App Store Connect feature, so this guide won't invent one. Confirm the role during setup against the operations you enable and Apple's current matrix. The [App Store Connect API key guide](/blog/app-store-connect-api-key/) explains team and individual keys, one-time `.p8` downloads, and common authorization failures.
 
-Core LaunchBuddy release tasks and default submission checklists don't require an App Store Connect connection. App Store Connect features do require Pro; the free plan still supports two apps, two releases, iCloud sync, and default checklists.
+Core LaunchBuddy release tasks and default submission checklists don't require an App Store Connect connection. Most App Store Connect features do require Pro; the free plan still supports one app, two releases, iCloud sync, and default checklists.
 
 ## Audit permissions before the next release
 
