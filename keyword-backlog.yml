@@ -3516,7 +3516,8 @@ backlog:
     cluster: "account-management"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/apple-developer-program-membership-renewal/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-agreements-status-meanings.md", "src/content/blog/app-store-connect-roles-permissions.md", "src/content/blog/indie-app-portfolio-management.md"]
