@@ -4,7 +4,7 @@ description: "Plan subscription offer conversions in Korea with the right consen
 pubDate: 2026-12-11
 ---
 
-**For customers in the Republic of Korea, Apple may request consent before a discounted subscription offer converts to the standard paid subscription. Apple handles the request through email, an in-app sheet, or push notification. The consent path does not apply when an active subscriber redeems the offer or when the offer price is equal to or higher than the standard subscription price.**
+**For customers in the Republic of Korea, Apple may request consent before a free or discounted introductory or subscription offer converts to the standard paid subscription. Apple handles the request through email, an in-app sheet, or push notification. The consent path does not apply when an active subscriber redeems the offer or when the offer price is equal to or higher than the standard subscription price.**
 
 This is a conversion rule, not a general requirement to add your own consent screen. For developers, the practical work is to identify which offers can enter Apple's flow, record when that flow starts, make the standard terms clear, and verify the outcome instead of assuming every redemption becomes a paid renewal.
 
@@ -12,7 +12,7 @@ Apple's current reference documents the Republic of Korea specifically. Recheck 
 
 ## Separate offer conversion from a price increase
 
-An offer conversion occurs when a free or discounted offer reaches its end and the subscription is due to continue at the standard price. Examples include an introductory free trial moving to its normal monthly price or an offer code ending before standard renewal.
+An offer conversion occurs when a free or discounted offer reaches its end and the subscription is due to continue at the standard price. Examples include an introductory free trial moving to its normal monthly price or a renewing offer code reaching the end of its offer period.
 
 A subscription price increase is different. It changes the price of an existing standard subscription. Apple has a separate notice-and-consent policy for that event, which is covered in the [subscription price increase guide](/blog/app-store-subscription-price-increase/).
 
@@ -62,7 +62,7 @@ Apple's schedule is based on the offer duration, not the standard subscription's
 | 1 month | 24 hours after redemption | Every 7 days by push notification, email, and in-app sheet |
 | Longer than 1 month | 30 days before renewal | Every 7 days by push notification, email, and in-app sheet |
 
-For the seven-day row, that wording follows Apple's current table. Check the live reference before turning it into a dated support promise rather than interpreting an ambiguous relative date yourself.
+Apple's seven-day row says “3 days from renewal date,” which is ambiguous about direction. Preserve that wording in support planning; do not calculate a dated promise without rechecking the live page.
 
 Build a conversion record for each materially different Korean offer:
 
@@ -95,11 +95,11 @@ Skip a home-grown effective-monthly-price formula for the exception. Save the co
 
 ## Step 3: Test the terms and entitlement path, not Apple's production message
 
-StoreKit Testing and Sandbox can exercise much of your implementation: whether the correct product appears, the test account is eligible, the offer can be redeemed, the transaction is verified, and the entitlement changes correctly as the test subscription advances. They cannot prove that a production customer in Korea received Apple's email, push notification, or in-app consent sheet on a particular date.
+[StoreKit Testing in Xcode](https://developer.apple.com/documentation/xcode/setting-up-storekit-testing-in-xcode) is a local environment, while Apple's [Sandbox](https://developer.apple.com/help/app-store-connect/test-in-app-purchases/overview-of-testing-in-sandbox/) uses App Store infrastructure. Together they can exercise product presentation, offer redemption, transactions, and accelerated subscription events. Neither environment proves that a production customer in Korea received Apple's production email, push notification, or in-app consent sheet on a particular date.
 
 Use a bounded test plan:
 
-1. Use a test account set to the Republic of Korea storefront.
+1. In Sandbox, use an account associated with the Republic of Korea storefront; Apple documents the storefront setting in [Sandbox Apple Account settings](https://developer.apple.com/help/app-store-connect/test-in-app-purchases/manage-sandbox-apple-account-settings/).
 2. Confirm the intended subscriber state before redemption.
 3. Verify the product, offer type, duration, local price, and standard renewal terms.
 4. Redeem the offer through the supported path.
@@ -145,7 +145,7 @@ A useful response stays within observable facts: identify the configured offer, 
 
 Separate a configuration check from an outcome check.
 
-**Before promotion**
+**Before launch or distribution**
 
 1. Reopen the offer and compare it with the conversion record.
 2. Confirm that the Republic of Korea is included where the offer supports storefront selection.
@@ -190,10 +190,10 @@ Now the support brief, expected dates, and analytics interpretation match the cu
 
 ## Where LaunchBuddy fits
 
-App Store Connect owns offer configuration and Apple's Offers analytics. StoreKit and verified transaction state own purchase and entitlement behavior. Apple owns the Korean consent request and its delivery channels.
+App Store Connect is authoritative for offer configuration and Apple's Offers analytics. StoreKit supplies transaction state; your app or server must verify that state and enforce entitlements. Apple owns the Korean consent request and its delivery channels.
 
 LaunchBuddy does not determine whether a customer must consent, show their consent state, send Apple's messages, configure subscription offers, or replace offer-level reporting. Use it for the surrounding release work: keep the conversion record, test cases, copy review, support handoff, and dated cohort review with the relevant app and release.
 
-Release planning, taskboards, default submission checklists, and iCloud sync are available on LaunchBuddy's Free plan within the two-app and two-release limits. With App Store Connect API credentials, Pro adds selected subscription metrics, but the Apple Offers dashboard remains the authority for offer conversion and churn.
+Release planning, taskboards, default submission checklists, limited project notes, and iCloud sync are available on LaunchBuddy's Free plan for up to two apps and two releases. With App Store Connect API credentials, Pro adds selected subscription metrics, but the Apple Offers dashboard remains the authority for offer conversion and churn.
 
 <a href="https://apple.co/3iFcjjW">Download LaunchBuddy and keep your Korean offer-conversion checks with the release plan</a>.
