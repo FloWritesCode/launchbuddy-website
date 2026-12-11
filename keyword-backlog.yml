@@ -3094,7 +3094,8 @@ backlog:
     cluster: "monetization"
     intent: "guide"
     priority: "P2"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/consent-for-subscription-offer-conversions/"
     confidence: "medium"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-introductory-offers.md", "src/content/blog/app-store-promotional-offers.md", "src/content/blog/app-store-subscription-price-increase.md"]
