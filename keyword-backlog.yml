@@ -3557,7 +3557,8 @@ backlog:
     cluster: "portfolio"
     intent: "troubleshooting"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-outdated-app-removal-notice/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/indie-app-portfolio-management.md", "src/content/blog/ios-app-sunset-checklist.md", "src/content/blog/ios-app-release-management.md"]
