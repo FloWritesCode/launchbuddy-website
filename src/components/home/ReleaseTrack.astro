@@ -6,7 +6,7 @@ import ChecklistScene from './scenes/ChecklistScene.astro';
 import AscScene from './scenes/AscScene.astro';
 import AiScene from './scenes/AiScene.astro';
 import AgentScene from './scenes/AgentScene.astro';
-import { CHECKLIST_PATH, FREE_TIER_APPS, FREE_TIER_RELEASES } from '../../lib/site';
+import { CHECKLIST_PATH, FREE_TIER_APPS_LABEL, FREE_TIER_RELEASES_LABEL } from '../../lib/site';
 
 const chapters = [
   {
@@ -16,7 +16,7 @@ const chapters = [
     color: 'var(--color-accent-blue)',
     title: 'Plan releases, not to-do lists.',
     body: 'Every fix and feature is tied to the version it ships in, with a status and a date. Always know what ships next, and what’s still in the way.',
-    points: ['Taskboards for every version', 'Release status & due dates', `Free for ${FREE_TIER_APPS} apps & ${FREE_TIER_RELEASES} releases`],
+    points: ['Taskboards for every version', 'Release status & due dates', `Free for ${FREE_TIER_APPS_LABEL} & ${FREE_TIER_RELEASES_LABEL}`],
     Scene: PlanScene,
   },
   {

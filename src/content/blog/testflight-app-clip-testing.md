@@ -214,7 +214,7 @@ Scope
 
 ## Where LaunchBuddy fits
 
-In LaunchBuddy, you can turn the matrix into release tasks, preserve its assumptions in project notes, and run submission checks on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app and two-release limits; custom reusable checklists require Pro.
+In LaunchBuddy, you can turn the matrix into release tasks, preserve its assumptions in project notes, and run submission checks on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app and two-release limits; custom reusable checklists require Pro.
 
 LaunchBuddy doesn't build or upload an App Clip, configure invocation URLs, launch or switch beta experiences, or inspect App Clip behavior and feedback. Keep those operations and records authoritative in Xcode, TestFlight, and App Store Connect. Use LaunchBuddy for surrounding work such as “verify invocation B on build 241,” “repeat the full-app switch,” and “recheck all URLs on build 242.”
 

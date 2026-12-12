@@ -228,7 +228,7 @@ Use complete and equally mature cohorts. The broader [App Store Connect analytic
 
 App Store Connect configures the offer, determines eligibility, creates its redemption URL, controls promotion, and provides offer-level reporting. StoreKit and your app's implementation own purchase and entitlement behavior, with your server involved when your architecture uses one. LaunchBuddy doesn't create win-back offers, identify eligible customers, send redemption links, validate StoreKit, or replace Apple's subscription records.
 
-LaunchBuddy can organize the surrounding release work: the hypothesis, StoreKit tests, storefront QA, launch checks, support review, and decision date can stay with the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app, two-release, and project-note limits.
+LaunchBuddy can organize the surrounding release work: the hypothesis, StoreKit tests, storefront QA, launch checks, support review, and decision date can stay with the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app, two-release, and project-note limits.
 
 With App Store Connect API credentials, LaunchBuddy Pro adds selected downloads, revenue, and subscription metrics. It doesn't reproduce Apple's Win-Back Offers dashboard, so use App Store Connect for offer-level eligibility and analysis. Pro is $2.99 per month or $19.99 per year, and one subscription covers iPhone, iPad, and Mac with feature availability varying by platform.
 

@@ -20,10 +20,10 @@ This comparison was checked against both products' first-party information on Oc
 | Metadata and screenshots | Tracks the work; Pro can upload approved release notes and record ASO experiments | Edits and translates localized metadata, creates localized screenshot sets, and uploads supported assets |
 | Build and submission | Does not build, sign, upload, or submit binaries | Runs an `xcodebuild` archive and export, uploads, attaches the build, and supports submission |
 | ASO | Records icon, screenshot, and copy hypotheses with baseline and result metrics | Discovers and tracks keywords, compares competitors, and overlays store changes on analytics |
-| Analytics and reviews | Pro provides selected downloads, revenue, subscription metrics, reviews, replies, and review-to-task | Pulls Sales and Trends plus an Apple Analytics funnel; reads reviews and supports responses |
+| Analytics and reviews | Free reads reviews; Pro provides selected downloads, revenue, subscription metrics, replies, and review-to-task | Pulls Sales and Trends plus an Apple Analytics funnel; reads reviews and supports responses |
 | Agent access | Mac-only localhost MCP; reads are free, while Pro writes become proposals requiring approval in LaunchBuddy | Local stdio MCP with 42 documented tools spanning metadata, ASO, builds, TestFlight, reviews, and analytics |
 | Apps run on | iPhone, iPad, and Mac, with private iCloud sync | Mac only; macOS 15 or later is required |
-| Current price | Free for two apps and two releases; Pro is $2.99/month or $19.99/year | €14.99/month or €119.99/year; the homepage advertises a 14-day no-card trial, although the MCP page currently says 3 days |
+| Current price | Free for one app and two releases; Pro is $2.99/month or $19.99/year | €14.99/month or €119.99/year; the homepage advertises a 14-day no-card trial, although the MCP page currently says 3 days |
 
 The deciding question is not which product has more features. It is whether your recurring failure happens **before the App Store operation is clear** or **while carrying out that operation**.
 
@@ -108,7 +108,7 @@ Asomium provides the broader set of agent-accessible actions for direct App Stor
 
 ## Credentials and data have different boundaries
 
-LaunchBuddy stores tasks, releases, notes, and other project data in the user's private iCloud account rather than on LaunchBuddy-hosted project servers. Its App Store Connect reviews, analytics, and release-note upload require Pro plus App Store Connect API credentials. Core planning does not require an Apple connection.
+LaunchBuddy stores tasks, releases, notes, and other project data in the user's private iCloud account rather than on LaunchBuddy-hosted project servers. Its App Store Connect reviews require App Store Connect API credentials; review replies, full analytics, and release-note upload also require Pro. Core planning does not require an Apple connection.
 
 Asomium requires an App Store Connect API key with the App Manager role, according to its current setup documentation. Its product page says the key is stored in macOS Keychain and App Store Connect requests go directly from the Mac to Apple. It identifies AsoAI translation, audit, and analysis as an exception that uses its Cloudflare Worker.
 
@@ -116,7 +116,7 @@ Neither description evaluates what a connected AI client may receive. MCP result
 
 ## Device and price differences may decide the choice early
 
-LaunchBuddy runs on iPhone, iPad, and Mac. Free supports two apps and two releases, limited project notes, default checklists, iCloud sync, widgets, and supported read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, ASO experiments, and approval-gated writes. AI usage limits apply. The [LaunchBuddy Free vs Pro guide](/blog/launchbuddy-free-vs-pro/) lists the prerequisites.
+LaunchBuddy runs on iPhone, iPad, and Mac. Free supports one app and two releases, limited project notes, default checklists, iCloud sync, widgets, and supported read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, ASO experiments, and approval-gated writes. AI usage limits apply. The [LaunchBuddy Free vs Pro guide](/blog/launchbuddy-free-vs-pro/) lists the prerequisites.
 
 Asomium is a Mac app requiring macOS 15 or later. Its current site lists **€14.99 per month or €119.99 per year** for the same Pro feature surface. The homepage advertises 14 days of no-card access, while the MCP page says 3 days; verify the offer shown in the app before relying on either duration. Asomium says pulled data stays visible after the trial, but pushing, translating, building, and submitting require a license. One active Mac is currently allowed per license.
 

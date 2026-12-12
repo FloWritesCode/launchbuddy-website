@@ -187,7 +187,7 @@ Record the decision, affected regions, customer communication, and whether a rep
 
 ## Track the LaunchBuddy work without confusing it with Apple state
 
-LaunchBuddy can organize the release tasks, default submission checklist, regional decision record, promise ledger, and launch-day handoff across iPhone, iPad, and Mac with iCloud sync. Those planning features are available on the free plan, subject to its limit of two apps and two releases. Custom reusable checklists require Pro.
+LaunchBuddy can organize the release tasks, default submission checklist, regional decision record, promise ledger, and launch-day handoff across iPhone, iPad, and Mac with iCloud sync. Those planning features are available on the free plan, subject to its limit of one app and two releases. Custom reusable checklists require Pro.
 
 LaunchBuddy does **not** configure or publish an App Store pre-order, submit the app to review, build or upload the binary, change regional availability, or prove that an Apple status changed. App Store Connect remains the source of truth for those actions.
 

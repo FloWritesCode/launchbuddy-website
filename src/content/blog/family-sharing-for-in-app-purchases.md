@@ -208,7 +208,7 @@ Attach this work to the same version that contains the entitlement and customer-
 
 LaunchBuddy doesn't enable Family Sharing, manage Sandbox accounts, validate StoreKit transactions, or decide whether a customer is entitled. App Store Connect and your StoreKit implementation remain authoritative.
 
-LaunchBuddy can organize the rollout around those systems: keep the irreversible decision with the app, assign implementation and support-copy tasks to a release, and add the Sandbox matrix to an App Store submission checklist. Release planning, taskboards, default checklists, and iCloud sync are available on the Free plan within its two-app, two-release, and limited-notes limits. Custom reusable checklists and unlimited apps, releases, and project notes require Pro.
+LaunchBuddy can organize the rollout around those systems: keep the irreversible decision with the app, assign implementation and support-copy tasks to a release, and add the Sandbox matrix to an App Store submission checklist. Release planning, taskboards, default checklists, and iCloud sync are available on the Free plan within its one-app, two-release, and limited-notes limits. Custom reusable checklists and unlimited apps, releases, and project notes require Pro.
 
 The useful artifact isn't a checked task named “enable Family Sharing.” It's a chain from product decision to verified family-member grant, tested revocation, and production support plan.
 

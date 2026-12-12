@@ -1,5 +1,5 @@
 version: 1
-verified_at: "2026-07-13"
+verified_at: "RELEASE_DAY"
 
 claim_policy:
   - "Only describe a capability as available when it appears under supported_features."
@@ -29,16 +29,33 @@ plans:
   free:
     price: "$0"
     limits:
-      apps: 2
-      releases: 2
+      apps: 1
+      releases_per_app: 2
       project_notes: "Limited"
     includes:
       - "Release planning and taskboards"
       - "Default App Store submission checklists"
       - "iCloud sync"
+      - "Connecting App Store Connect and reading App Store reviews"
+      - "A 7-day headline preview of App Store analytics"
       - "Viewing automation approval status"
       - "Shortcuts and Siri read actions"
       - "MCP read tools on macOS"
+    notes:
+      - "Every release counts toward the per-app limit, including published and cancelled ones."
+      - "If Pro ends, the user picks which apps stay active. Other apps pause: they stay listed with a lock and keep syncing. Active apps can be switched once every 30 days."
+  legacy_free:
+    description: "Users who installed LaunchBuddy before version 7.5.0 keep the previous free plan."
+    limits:
+      apps: 2
+      releases_per_app: 2
+    includes:
+      - "Everything in Free"
+      - "Full App Store analytics"
+      - "Replying to App Store reviews"
+      - "Pushing release notes to App Store Connect"
+    notes:
+      - "Describe the Free plan to new readers. Mention the legacy plan only when a post is about plans or pricing."
   pro:
     monthly_price: "$2.99"
     yearly_price: "$19.99"
@@ -86,27 +103,35 @@ supported_features:
         description: "Manage apps, releases, and project notes."
         platforms: ["macOS", "iPhone", "iPad"]
         requires_pro: false
-        access: "Free is limited to 2 apps, 2 releases, and limited project notes; Pro is unlimited."
+        access: "Free is limited to 1 app, 2 releases per app, and limited project notes; Pro is unlimited."
 
   app_store_connect:
     name: "App Store Connect integration"
-    requirements: ["App Store Connect API credentials", "LaunchBuddy Pro"]
+    requirements: ["App Store Connect API credentials"]
     features:
       - id: "reviews-inbox"
         name: "App Store reviews inbox"
-        description: "Read and reply to App Store reviews without opening App Store Connect in a browser."
+        description: "Read App Store reviews without opening App Store Connect in a browser."
+        platforms: ["macOS", "iPhone", "iPad"]
+        requires_pro: false
+      - id: "review-replies"
+        name: "App Store review replies"
+        description: "Write, send, and update replies to App Store reviews from LaunchBuddy."
         platforms: ["macOS", "iPhone", "iPad"]
         requires_pro: true
+        access: "Pro; free on the legacy plan."
       - id: "analytics-dashboard"
         name: "App Store Connect analytics dashboard"
         description: "View downloads, revenue, and subscription metrics from App Store Connect."
         platforms: ["macOS", "iPhone", "iPad"]
         requires_pro: true
+        access: "Free shows a 7-day headline preview; every time range, the conversion funnel, charts, and RevenueCat revenue need Pro. Full analytics are free on the legacy plan."
       - id: "release-notes-upload"
         name: "Release notes upload"
         description: "Push approved release notes to App Store Connect from LaunchBuddy."
         platforms: ["macOS", "iPhone", "iPad"]
         requires_pro: true
+        access: "Pro; free on the legacy plan."
       - id: "review-to-task"
         name: "Review-to-task"
         description: "Turn App Store review feedback into a structured backlog task."

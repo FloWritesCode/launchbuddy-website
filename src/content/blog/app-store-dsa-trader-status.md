@@ -162,7 +162,7 @@ Set the trigger when you close the task. “Check later” isn't useful unless i
 
 ## Where LaunchBuddy fits
 
-In LaunchBuddy, represent this work as release tasks or checklist items next to the affected app and version. Its portfolio, release planning, taskboards, and default App Store submission checklists work on iPhone, iPad, and Mac. The Free plan supports two apps and two releases; custom reusable checklists require Pro.
+In LaunchBuddy, represent this work as release tasks or checklist items next to the affected app and version. Its portfolio, release planning, taskboards, and default App Store submission checklists work on iPhone, iPad, and Mac. The Free plan supports one app and two releases; custom reusable checklists require Pro.
 
 Project tasks, releases, and notes sync through the user's private iCloud account. Even so, a task manager isn't the right place for identity documents, bank details, or a full legal file. Store a safe reference to the controlled evidence instead.
 

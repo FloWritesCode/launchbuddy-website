@@ -246,7 +246,7 @@ Future changes
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep icon design, review, archive, upload, and live-verification tasks attached to the app version they belong to. The Free plan includes default App Store submission checklists within its two-app and two-release limits. Pro adds reusable custom checklists and ASO experiment records.
+LaunchBuddy can keep icon design, review, archive, upload, and live-verification tasks attached to the app version they belong to. The Free plan includes default App Store submission checklists within its one-app and two-release limits. Pro adds reusable custom checklists and ASO experiment records.
 
 LaunchBuddy doesn't create or inspect icon files, select an Xcode asset set, validate a binary, upload a build, or approve an App Store icon. Xcode and App Store Connect remain authoritative for the build and its processed icon.
 

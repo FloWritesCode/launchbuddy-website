@@ -19,7 +19,7 @@ LaunchBuddy provides two action groups:
 | Read | List apps, app ideas, releases, release tasks, experiments, and feedback | The read action does not require Pro; underlying feature and Free portfolio limits apply | Returns LaunchBuddy data without proposing a change |
 | Write | Create app ideas, experiments, feedback, backlog tasks, and release tasks; complete tasks; update releases | Pro | Enters LaunchBuddy's approval flow |
 
-Read and write actions are available on iPhone, iPad, and Mac. The Free plan supports two apps and two releases, while ASO experiments require Pro. Anyone can view automation approval status, but creating a write proposal requires Pro. Pending Shortcut, AI, and MCP changes share the same approval queue.
+Read and write actions are available on iPhone, iPad, and Mac. The Free plan supports one app and two releases, while ASO experiments require Pro. Anyone can view automation approval status, but creating a write proposal requires Pro. Pending Shortcut, AI, and MCP changes share the same approval queue.
 
 Shortcuts do not build, sign, or upload an app binary. They also do not replace App Store Connect or TestFlight. Use Xcode, Transporter, Fastlane, or CI for binary work; use LaunchBuddy actions for its project and release data. The broader [App Store Connect automation guide](/blog/app-store-connect-automation/) explains where those tools fit.
 

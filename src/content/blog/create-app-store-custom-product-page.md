@@ -307,7 +307,7 @@ LaunchBuddy can hold the operational work around the page:
 
 Use Apple's Product Pages view for official page-level evidence. LaunchBuddy's role is to keep the work, decision, and follow-up connected to the app and release.
 
-The free plan includes release planning and default submission checklists for up to two apps and two releases. Custom checklists, unlimited apps and releases, ASO experiments, and App Store Connect analytics require Pro.
+The free plan includes release planning and default submission checklists for one app and up to two releases. Custom checklists, unlimited apps and releases, ASO experiments, and App Store Connect analytics require Pro.
 
 ## Create one page you can explain later
 

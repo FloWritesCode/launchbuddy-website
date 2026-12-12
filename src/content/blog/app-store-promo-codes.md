@@ -197,7 +197,7 @@ Close the campaign by comparing generated, allocated, recipient-confirmed, and o
 
 ## How LaunchBuddy fits the workflow
 
-LaunchBuddy can organize the version, promo-code preparation tasks, recipient follow-ups, and campaign closeout beside the rest of an iOS release. Release planning, taskboards, default submission checklists, and iCloud sync are available on iPhone, iPad, and Mac. The Free plan is limited to two apps and two releases, while custom checklists require Pro.
+LaunchBuddy can organize the version, promo-code preparation tasks, recipient follow-ups, and campaign closeout beside the rest of an iOS release. Release planning, taskboards, default submission checklists, and iCloud sync are available on iPhone, iPad, and Mac. The Free plan is limited to one app and two releases, while custom checklists require Pro.
 
 LaunchBuddy doesn't request, generate, distribute, redeem, or verify App Store promo codes. Keep the actual codes in a restricted file, use App Store Connect for generation and Apple reporting, and use ordinary LaunchBuddy release tasks or project notes only when they omit code values.
 

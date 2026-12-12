@@ -1,5 +1,5 @@
 ---
-import { PRO_MONTHLY_PRICE } from '../lib/site';
+import { FREE_TIER_APPS_LABEL, PRO_MONTHLY_PRICE } from '../lib/site';
 
 interface Props {
   class?: string;
@@ -19,7 +19,7 @@ const alignClass = align === 'start' ? 'items-start text-left' : 'items-center t
   {
     showProTeaser && (
       <p class="text-xs text-text-muted max-w-md">
-        Free for 2 apps · Pro unlocks App Store Connect, AI, and unlimited projects
+        Free for {FREE_TIER_APPS_LABEL} · Pro unlocks App Store Connect, AI, and unlimited projects
       </p>
     )
   }

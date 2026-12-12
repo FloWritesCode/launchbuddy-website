@@ -223,7 +223,7 @@ Don't advertise the combined offer from one app until all included production bu
 
 Apple owns eligibility, approval, configuration, pricing, purchase state, and the official go-live date. StoreKit and your app or server own merchandising and entitlement behavior. LaunchBuddy doesn't request access, configure a Bundle or Suite, inspect customer transactions, or validate subscription access.
 
-LaunchBuddy can keep the ownership record, per-app implementation work, entitlement matrix, support copy, and coordinated release gate beside the affected releases. Free includes release planning, taskboards, default submission checklists, and iCloud sync within the two-app and two-release limits. Pro adds unlimited apps and releases plus custom reusable checklists.
+LaunchBuddy can keep the ownership record, per-app implementation work, entitlement matrix, support copy, and coordinated release gate beside the affected releases. Free includes release planning, taskboards, default submission checklists, and iCloud sync within the one-app and two-release limits. Pro adds unlimited apps and releases plus custom reusable checklists.
 
 For a multi-app offer, use one portfolio-level decision record and separate release tasks for each app. That preserves a single product decision without pretending every build has the same implementation status.
 

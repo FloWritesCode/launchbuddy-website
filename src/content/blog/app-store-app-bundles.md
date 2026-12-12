@@ -225,7 +225,7 @@ The last step is easy to miss. If SourceShelf later leaves a country or its pric
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can organize each app, its releases, version-scoped tasks, and submission checks across iPhone, iPad, and Mac. Default App Store submission checklists are available on the Free plan. The Free plan is limited to two apps and two releases; Pro adds unlimited apps and releases plus custom checklists.
+LaunchBuddy can organize each app, its releases, version-scoped tasks, and submission checks across iPhone, iPad, and Mac. Default App Store submission checklists are available on the Free plan. The Free plan is limited to one app and two releases; Pro adds unlimited apps and releases plus custom checklists.
 
 For a bundle, use one project note or release record to preserve the member-app table, primary-app choice, price and availability intersection, metadata owner, and review evidence. Put member-app changes in their own releases, with a bundle-impact task where needed.
 

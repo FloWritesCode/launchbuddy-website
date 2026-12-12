@@ -188,7 +188,7 @@ Deactivate a batch when its terms, audience, or placement are wrong. Apple says 
 
 App Store Connect remains authoritative for offers, eligibility, prices, codes, approval state, and reports. StoreKit remains responsible for the redemption flow and transaction delivery. LaunchBuddy doesn't create offer codes, store code batches, test StoreKit, or verify entitlements.
 
-LaunchBuddy can organize the surrounding release work: offer configuration, sandbox cases, production gates, distribution handoff, support review, and campaign closeout. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app and two-release limits. Custom reusable checklists and unlimited apps and releases require Pro.
+LaunchBuddy can organize the surrounding release work: offer configuration, sandbox cases, production gates, distribution handoff, support review, and campaign closeout. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app and two-release limits. Custom reusable checklists and unlimited apps and releases require Pro.
 
 Keep redeemable codes out of LaunchBuddy notes. Record only non-secret campaign references, batch counts, owners, evidence links, and decisions beside the relevant app and release.
 

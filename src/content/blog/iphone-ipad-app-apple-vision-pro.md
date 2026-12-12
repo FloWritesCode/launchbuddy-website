@@ -245,7 +245,7 @@ Native visionOS future
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the compatibility audit, exact-build test tasks, decision owner, and future retest attached to the iOS release. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. Pro adds reusable custom checklists.
+LaunchBuddy can keep the compatibility audit, exact-build test tasks, decision owner, and future retest attached to the iOS release. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. Pro adds reusable custom checklists.
 
 LaunchBuddy doesn't inspect an iOS binary, run the app in Simulator, enable a TestFlight group, test on Apple Vision Pro, change App Store availability, or add a native visionOS platform. Xcode, App Store Connect, TestFlight, and the result on physical hardware remain authoritative.
 

@@ -18,11 +18,11 @@ This comparison was checked against LaunchBuddy's product facts and website plus
 | Planning model | Apps, backlogs, version-scoped taskboards, release status, due dates, and reusable submission checklists | Local projects connected to simulator, build, signing, screenshots, App Store Connect, TestFlight, and submission tools |
 | MCP reads | Next-release status, task and checklist progress, backlog tasks, cached reviews, and approval status | Project and app state, simulator/device state, App Store Connect context, and other tool-specific reads |
 | MCP writes | Pro tools create LaunchBuddy approval proposals; they don't mutate data directly | Gateable mutation categories can execute after native approval; category permissions can suppress later prompts |
-| Apple operations | Selected Pro workflows for reviews, analytics, review-to-task, and release-note upload | Broader metadata, screenshots, purchases, subscriptions, TestFlight, signing, build, upload, and submission operations |
+| Apple operations | Free review reads; selected Pro workflows for replies, analytics, review-to-task, and release-note upload | Broader metadata, screenshots, purchases, subscriptions, TestFlight, signing, build, upload, and submission operations |
 | Simulator and build | Not supported | Simulator interaction plus build and signing workflows; Xcode is still required |
 | Platforms | iPhone, iPad, and Mac; MCP hosting is Mac-only | Mac-only |
 | Project storage | Private iCloud for LaunchBuddy tasks, releases, and notes | Local project registry under `~/.blitz/projects` |
-| Price | Free for two apps and two releases; Pro is $2.99/month or $19.99/year | Free and open source under Apache 2.0 |
+| Price | Free for one app and two releases; Pro is $2.99/month or $19.99/year | Free and open source under Apache 2.0 |
 
 The biggest difference is authority. LaunchBuddy keeps the agent inside a planning workspace and makes every supported write a proposal. Blitz gives an agent a wider execution surface, with approval behavior that the user can configure.
 
@@ -159,7 +159,7 @@ This receipt exposes the practical difference between the products. In LaunchBud
 
 ## Privacy and data boundaries
 
-LaunchBuddy stores tasks, releases, notes, and other project data in the user's private iCloud account rather than on LaunchBuddy-hosted project servers. Its MCP result still passes into the connected client and model service. Cached review access requires Pro and App Store Connect API credentials, and users choose whether certain private notes and local metadata may be included in LaunchBuddy AI requests.
+LaunchBuddy stores tasks, releases, notes, and other project data in the user's private iCloud account rather than on LaunchBuddy-hosted project servers. Its MCP result still passes into the connected client and model service. Cached review access requires App Store Connect API credentials, and users choose whether certain private notes and local metadata may be included in LaunchBuddy AI requests.
 
 [Blitz's current path definitions](https://github.com/blitzdotdev/blitz-mac/blob/master/src/BlitzPaths.swift) register projects under `~/.blitz/projects`; imported projects can be represented there by a symbolic link. Its app-owned MCP executor listens on a local Unix socket with `0600` permissions, while a stdio helper forwards client requests. The current README also says official release builds may send limited anonymous product telemetry, while source and debug builds leave that telemetry off unless analytics configuration is embedded. Optional App Wall sync sends selected public listing and submission data to a remote service, with reviewer feedback shared only when its separate option is enabled.
 
@@ -173,7 +173,7 @@ Localhost answers only the network-listening question. It doesn't limit what an 
 
 ## Price, platform, and maintenance
 
-LaunchBuddy runs on iPhone, iPad, and Mac. Free supports two apps, two releases, limited project notes, default submission checklists, iCloud sync, and MCP reads on Mac. Pro costs $2.99 per month or $19.99 per year and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, and MCP write proposals. One subscription covers all three platforms, but MCP hosting remains Mac-only.
+LaunchBuddy runs on iPhone, iPad, and Mac. Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, and MCP reads on Mac. Pro costs $2.99 per month or $19.99 per year and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, and MCP write proposals. One subscription covers all three platforms, but MCP hosting remains Mac-only.
 
 Blitz is Mac-only, free, and open source under Apache 2.0. That removes a subscription decision but adds a toolchain and authority decision. Its source-build requirements currently include macOS, Xcode, Node.js, Go, and a pinned App Store Connect helper. Release users still need to keep Blitz, Xcode, credentials, and agent configuration current.
 

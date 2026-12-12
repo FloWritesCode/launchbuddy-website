@@ -197,7 +197,7 @@ The [App Store Connect analytics guide](/blog/app-store-connect-analytics/) expl
 
 App Store Connect remains the authority for IAP prices, base-country settings, schedules, storefronts, tax configuration, and Sales and Trends. StoreKit remains the source for the localized price displayed in the app.
 
-LaunchBuddy doesn't create an In-App Purchase, schedule its price, update StoreKit code, or verify a live storefront. Use its release taskboards and project notes to keep the product-level change record, StoreKit check, regional verification, and measurement date beside the relevant app or release. Those planning features work on iPhone, iPad, and Mac; the Free plan is limited to two apps, two releases, and limited project notes.
+LaunchBuddy doesn't create an In-App Purchase, schedule its price, update StoreKit code, or verify a live storefront. Use its release taskboards and project notes to keep the product-level change record, StoreKit check, regional verification, and measurement date beside the relevant app or release. Those planning features work on iPhone, iPad, and Mac; the Free plan is limited to one app, two releases, and limited project notes.
 
 With valid App Store Connect API credentials, LaunchBuddy Pro can show selected downloads, revenue, and subscription metrics. Use Apple's product and territory reports for the detailed IAP decision rather than assuming a summary metric verifies one product's price.
 

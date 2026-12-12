@@ -16,13 +16,13 @@ This comparison was checked against the products' current first-party pages on O
 | --- | --- | --- |
 | Best fit | Release scope, recurring submission discipline, app-aware AI, and controlled automation | Rich App Store Connect context, TestFlight and performance follow-up, and broad agent access |
 | Planning model | Apps, backlogs, version-scoped taskboards, release status, due dates, and default or custom reusable submission checklists | Projects, bugs, features, ideas, releases, release tasks, comments, attachments, and checklist templates |
-| App Store Connect | Pro reviews and replies, review-to-task, selected downloads, revenue and subscription metrics, and release-note upload | Reviews and responses, sales and proceeds, analytics, TestFlight feedback and crash reports, performance metrics, and submission history |
+| App Store Connect | Free reviews; Pro replies, review-to-task, selected downloads, revenue and subscription metrics, and release-note upload | Reviews and responses, sales and proceeds, analytics, TestFlight feedback and crash reports, performance metrics, and submission history |
 | TestFlight | Plan beta work as release tasks and checklist items; direct TestFlight feedback import is not in the verified feature set | Imports beta feedback, screenshots, and crash reports; converts feedback to bugs or features |
 | Built-in AI | Pro App Chat, Idea Chat, playbooks, changelog and reply drafts; usage limits apply | The listing documents Apple Intelligence feedback summaries and an MCP server for external AI clients |
 | MCP on Mac | Localhost-only; reads are free, while Pro writes become proposals that require approval | Localhost-only and off by default; 66 tools are advertised for reads and changes across the workflow |
 | Devices | iPhone, iPad, and Mac | iPhone, iPad, Mac, and Apple Vision Pro |
 | Project storage | Private iCloud sync; LaunchBuddy does not host tasks, releases, or notes on its own servers | Local SwiftData with optional private CloudKit sync; no developer-operated server |
-| Current price boundary | Free for two apps and two releases; Pro is $2.99/month or $19.99/year | The current US App Store listing shows Free and does not list In-App Purchases |
+| Current price boundary | Free for one app and two releases; Pro is $2.99/month or $19.99/year | The current US App Store listing shows Free and does not list In-App Purchases |
 
 This isn't a feature score. Keelport exposes Apple records that LaunchBuddy does not claim to import. LaunchBuddy supplies an in-product AI and approval model that Keelport's public pages do not describe as an equivalent global queue.
 
@@ -51,7 +51,7 @@ Keelport's current [App Store listing](https://apps.apple.com/us/app/keelport/id
 
 It can turn a review into a bug and TestFlight feedback into a bug or feature. That makes Keelport the stronger fit when the recurring problem is converting Apple-delivered operational evidence into tracked work without switching back to App Store Connect.
 
-LaunchBuddy's verified App Store Connect scope is narrower. With Pro and API credentials, it can read and reply to reviews, turn a review into a task, show selected download, revenue, and subscription metrics, and upload approved release notes. It does not claim direct TestFlight feedback, crash-report, performance-metric, or submission-history imports.
+LaunchBuddy's verified App Store Connect scope is narrower. With API credentials, it can read reviews; with Pro, it can also reply to them, turn a review into a task, show selected download, revenue, and subscription metrics, and upload approved release notes. It does not claim direct TestFlight feedback, crash-report, performance-metric, or submission-history imports.
 
 Neither breadth is automatically better. If crash and beta evidence drive most release decisions, Keelport removes a handoff. If selected store signals are enough and the bigger problem is controlling scope and recurring submission work, LaunchBuddy may be the more focused workspace. The [LaunchBuddy vs App Store Connect guide](/blog/launchbuddy-vs-app-store-connect/) explains where LaunchBuddy deliberately stops.
 
@@ -120,14 +120,14 @@ Keelport also supports Markdown export. That is useful for backups or git archiv
 
 ## Device and price boundaries may decide the comparison early
 
-LaunchBuddy supports iPhone, iPad, and Mac. One Pro subscription covers those platforms, although its MCP server and menu-bar features are Mac-only. The free plan supports two apps and two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro costs $2.99 monthly or $19.99 yearly and adds unlimited capacity, custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated writes. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the exact prerequisites and limits.
+LaunchBuddy supports iPhone, iPad, and Mac. One Pro subscription covers those platforms, although its MCP server and menu-bar features are Mac-only. The free plan supports one app and two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro costs $2.99 monthly or $19.99 yearly and adds unlimited capacity, custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated writes. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the exact prerequisites and limits.
 
 Keelport supports those three platforms plus Apple Vision Pro. Its US listing currently shows **Free**, with no In-App Purchases section, and describes no subscription for hosting the roadmap. Treat that as a current storefront fact, not a permanent pricing promise.
 
 The immediate choices are straightforward:
 
 - Need Apple Vision Pro or no paid plan today: start with Keelport.
-- Need only two apps and two releases, iCloud sync, default checklists, and MCP reads: LaunchBuddy Free can be enough.
+- Need only one app and two releases, iCloud sync, default checklists, and MCP reads: LaunchBuddy Free can be enough.
 - Need LaunchBuddy's connected Apple features, AI, custom checklists, or writes: include Pro in the comparison.
 
 ## Run one release through both products

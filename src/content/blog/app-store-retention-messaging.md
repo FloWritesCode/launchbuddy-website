@@ -279,6 +279,6 @@ App Store Connect remains authoritative for retention-message text, images, subs
 
 LaunchBuddy does not configure, submit, serve, test, or report on retention messages. It can organize the surrounding work: copy verification, localization, offer QA, Sandbox cases, approval checks, support preparation, and review dates can stay with the app and release.
 
-Release planning, taskboards, default App Store submission checklists, and iCloud sync are available on the Free plan within its two-app, two-release, and limited project-note boundaries. LaunchBuddy Pro adds custom checklists and unlimited apps, releases, and notes. With App Store Connect API credentials, Pro can show selected subscription metrics, but it does not reproduce Apple’s Retention Messaging dashboard or event reports.
+Release planning, taskboards, default App Store submission checklists, and iCloud sync are available on the Free plan within its one-app, two-release, and limited project-note boundaries. LaunchBuddy Pro adds custom checklists and unlimited apps, releases, and notes. With App Store Connect API credentials, Pro can show selected subscription metrics, but it does not reproduce Apple’s Retention Messaging dashboard or event reports.
 
 If Retention Messaging is part of your next subscription update, add its copy, Sandbox, approval, and post-launch evidence gates to your [App Store Connect release checklist](/blog/app-store-connect-release-checklist/), then <a href="https://apple.co/3iFcjjW">download LaunchBuddy to keep those tasks with the release</a>.

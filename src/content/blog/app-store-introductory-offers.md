@@ -205,7 +205,7 @@ For consistent metric definitions and comparison windows, use the broader [App S
 
 App Store Connect owns introductory-offer configuration, dates, storefront pricing, subscription groups, and offer reporting. StoreKit and your app own eligibility presentation, purchase handling, and entitlement behavior. Those are the authoritative systems.
 
-LaunchBuddy doesn't configure introductory offers, test StoreKit, or determine customer eligibility. Use its release taskboards to track the StoreKit test, storefront check, launch verification, and decision date; default submission checklists and limited project notes are also available on the Free plan within its two-app and two-release limits.
+LaunchBuddy doesn't configure introductory offers, test StoreKit, or determine customer eligibility. Use its release taskboards to track the StoreKit test, storefront check, launch verification, and decision date; default submission checklists and limited project notes are also available on the Free plan within its one-app and two-release limits.
 
 With App Store Connect API credentials, LaunchBuddy Pro adds selected downloads, revenue, and subscription metrics. Use Apple's Offers dashboard for offer-level conversion and churn analysis.
 

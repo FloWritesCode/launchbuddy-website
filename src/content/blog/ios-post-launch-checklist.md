@@ -237,7 +237,7 @@ Connect the findings to the next version through an [iOS app release management 
 
 LaunchBuddy is the planning layer around Apple's systems, not a crash reporter, binary uploader, or replacement for App Store Connect and Xcode.
 
-Use App Store Connect for availability, detailed analytics, and financial reports, and Xcode for crash investigation. In LaunchBuddy, you can keep release tasks and follow-up tasks tied to the relevant app and version. LaunchBuddy Pro, with App Store Connect API credentials, adds a reviews inbox plus downloads, revenue, and subscription metrics. Review-to-task can turn selected customer feedback into structured backlog work.
+Use App Store Connect for availability, detailed analytics, and financial reports, and Xcode for crash investigation. In LaunchBuddy, you can keep release tasks and follow-up tasks tied to the relevant app and version. With App Store Connect API credentials, LaunchBuddy adds a reviews inbox, and Pro adds downloads, revenue, and subscription metrics. With Pro, review-to-task can turn selected customer feedback into structured backlog work.
 
 The integration does not decide whether a signal is a regression, and it does not make every review a requirement. Keep the fix-now and learning queues explicit, verify evidence in Apple's tools, and approve the work that belongs in the next release.
 

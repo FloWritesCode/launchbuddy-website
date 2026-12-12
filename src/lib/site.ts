@@ -49,8 +49,10 @@ export const PRO_YEARLY_PRICE = '$19.99';
 export const APP_STORE_RATING = '4.8';
 export const APP_STORE_REVIEW_COUNT = 107;
 export const USER_COUNT = '20,000+';
-export const FREE_TIER_APPS = 2;
+export const FREE_TIER_APPS = 1;
 export const FREE_TIER_RELEASES = 2;
+export const FREE_TIER_APPS_LABEL = FREE_TIER_APPS === 1 ? '1 app' : `${FREE_TIER_APPS} apps`;
+export const FREE_TIER_RELEASES_LABEL = `${FREE_TIER_RELEASES} releases per app`;
 
 export const VSL_YOUTUBE_ID = '7CpJthlRuaI';
 export const VSL_TITLE = 'LaunchBuddy: The Shipping Command Center for Indie Developers';
@@ -65,7 +67,7 @@ export const SECONDARY_CTA_LABEL = 'Download on the App Store';
 
 export const DEFAULT_TITLE = 'LaunchBuddy — iOS App Release Manager for Indie Developers';
 export const DEFAULT_DESCRIPTION =
-  'Plan iOS releases, run App Store submission checklists, and reply to App Store reviews on iPhone, iPad, and Mac. Free for 2 apps, Pro from $2.99/mo.';
+  'Plan iOS releases, run App Store submission checklists, and reply to App Store reviews on iPhone, iPad, and Mac. Free for 1 app, Pro from $2.99/mo.';
 export const DEFAULT_OG_IMAGE = {
   src: '/images/preview.png',
   width: 1200,
@@ -204,7 +206,8 @@ export const FEATURE_COMPARISON: FeatureComparisonCategory[] = [
       },
       {
         name: 'Releases',
-        free: String(FREE_TIER_RELEASES),
+        hint: 'Per app. Every release counts, including published and cancelled ones.',
+        free: `${FREE_TIER_RELEASES} per app`,
         pro: 'Unlimited',
       },
       {
@@ -219,15 +222,21 @@ export const FEATURE_COMPARISON: FeatureComparisonCategory[] = [
     features: [
       {
         name: 'Reviews inbox',
-        hint: 'Read and reply to App Store reviews without opening a browser.',
+        hint: 'Read App Store reviews without opening a browser.',
+        free: true,
+        pro: true,
+      },
+      {
+        name: 'Review replies',
+        hint: 'Reply to App Store reviews from LaunchBuddy.',
         free: false,
         pro: true,
       },
       {
         name: 'Analytics dashboard',
         hint: 'Downloads, revenue, and subscription metrics from ASC.',
-        free: false,
-        pro: true,
+        free: '7-day preview',
+        pro: 'Full',
       },
       {
         name: 'Release notes upload',
@@ -322,7 +331,7 @@ export const PRO_PILLARS = [
   {
     title: 'Unlimited portfolio',
     description:
-      'Manage every app and release you ship — not just two apps and two releases on the free tier.',
+      'Manage every app and release you ship — not just one app and two releases per app on the free plan.',
   },
   {
     title: 'Automation writes',
@@ -398,7 +407,7 @@ export type FaqItem = {
 export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Is LaunchBuddy free?',
-    answer: `Yes. The free plan covers ${FREE_TIER_APPS} apps and ${FREE_TIER_RELEASES} releases with taskboards, the default App Store submission checklists, and iCloud sync, and it has no time limit. Pro costs ${PRO_MONTHLY_PRICE} a month or ${PRO_YEARLY_PRICE} a year and adds unlimited apps, custom checklists, App Store Connect reviews and analytics, ASO experiments, and LaunchBuddy AI.`,
+    answer: `Yes. The free plan covers ${FREE_TIER_APPS_LABEL} and ${FREE_TIER_RELEASES_LABEL} with taskboards, the default App Store submission checklists, iCloud sync, your App Store reviews, and a 7-day analytics preview, and it has no time limit. Pro costs ${PRO_MONTHLY_PRICE} a month or ${PRO_YEARLY_PRICE} a year and adds unlimited apps, custom checklists, full App Store Connect analytics, review replies and release-note pushes, ASO experiments, and LaunchBuddy AI. If you installed LaunchBuddy before version 7.5, you keep the earlier free plan with 2 apps and the App Store Connect tools.`,
     link: { href: '/blog/launchbuddy-free-vs-pro/', label: 'Compare Free and Pro' },
   },
   {

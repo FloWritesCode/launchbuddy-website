@@ -247,7 +247,7 @@ App Store Connect remains authoritative for product configuration, prices, store
 
 LaunchBuddy doesn't create an In-App Purchase, test an entitlement, upload an App Review screenshot, add an item to Apple's draft, or submit it. Its role is to keep the surrounding work attached to the relevant app and release: identifier verification, Sandbox evidence, review-material preparation, packet inspection, submission receipt, and rejection follow-up.
 
-Default App Store submission checklists are available on LaunchBuddy's Free plan within its two-app and two-release limits. LaunchBuddy Pro adds custom reusable checklists and unlimited apps and releases. Neither plan replaces the final App Store Connect check.
+Default App Store submission checklists are available on LaunchBuddy's Free plan within its one-app and two-release limits. LaunchBuddy Pro adds custom reusable checklists and unlimited apps and releases. Neither plan replaces the final App Store Connect check.
 
 The safest submission has three matching records: the StoreKit product the build requests, the item App Store Connect describes, and the packet App Review receives. Verify all three, submit once, and close the task only after Apple's status confirms the handoff.
 

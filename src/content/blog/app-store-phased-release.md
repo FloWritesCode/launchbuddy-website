@@ -160,7 +160,7 @@ Next check:
 
 A practical LaunchBuddy setup uses three version-scoped tasks: capture the baseline before release, record the daily rollout decision, and close the rollout or open a hotfix task. Convert the decision card into those tasks so it stays tied to the version instead of drifting into a generic project note.
 
-LaunchBuddy supports release tasks and submission checklists across iPhone, iPad, and Mac. Its free plan covers up to two apps and two releases and includes default checklists; custom checklists require Pro. It does **not** enable, pause, resume, or complete Apple's phased release, nor does it build or upload the app binary. App Store Connect remains the source of truth for rollout controls. For the surrounding planning process, use the full [iOS app release management workflow](/blog/ios-app-release-management/).
+LaunchBuddy supports release tasks and submission checklists across iPhone, iPad, and Mac. Its free plan covers one app and up to two releases and includes default checklists; custom checklists require Pro. It does **not** enable, pause, resume, or complete Apple's phased release, nor does it build or upload the app binary. App Store Connect remains the source of truth for rollout controls. For the surrounding planning process, use the full [iOS app release management workflow](/blog/ios-app-release-management/).
 
 ## How to pause, resume, or finish the rollout
 

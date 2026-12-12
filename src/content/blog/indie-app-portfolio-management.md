@@ -252,9 +252,9 @@ Consider it when the app needs upkeep you no longer plan to do, such as a new iO
 
 LaunchBuddy can hold apps, releases, taskboards, default submission checklists, and project notes across iPhone, iPad, and Mac. Project data is stored in the user’s private iCloud account and syncs across those devices. Private iCloud sync is a personal data and cross-device model; it should not be treated as a shared team workspace.
 
-The Free plan supports up to two apps and two releases, with limited project notes. LaunchBuddy Pro supports unlimited apps and releases, unlimited project notes, and custom checklists. Current website pricing is $2.99 per month or $19.99 per year, and one subscription covers iPhone, iPad, and Mac; feature availability varies by platform.
+The Free plan supports one app and up to two releases, with limited project notes. LaunchBuddy Pro supports unlimited apps and releases, unlimited project notes, and custom checklists. Current website pricing is $2.99 per month or $19.99 per year, and one subscription covers iPhone, iPad, and Mac; feature availability varies by platform.
 
-Core portfolio and release planning do not require App Store Connect credentials. Pro’s reviews inbox and analytics dashboard for downloads, revenue, and subscription metrics require an App Store Connect API key. App Store Connect remains the authoritative place for full analytics, availability, app transfer, and app-record changes.
+Core portfolio and release planning do not require App Store Connect credentials. The reviews inbox and Pro’s analytics dashboard for downloads, revenue, and subscription metrics require an App Store Connect API key. App Store Connect remains the authoritative place for full analytics, availability, app transfer, and app-record changes.
 
 Use LaunchBuddy to keep each app’s backlog, next release, maintenance tasks, and notes distinct. On Mac, the menu bar app launcher can shorten the handoff to a managed app. The lifecycle labels, attention budget, evidence record, and portfolio decisions in this article are an operating method you apply; they are not claimed automatic portfolio scoring or prioritization features.
 
