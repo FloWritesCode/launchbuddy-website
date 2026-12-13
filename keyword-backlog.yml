@@ -3571,8 +3571,7 @@ backlog:
     cluster: "app-review"
     intent: "troubleshooting"
     priority: "P1"
-    status: "published"
-    published_url: "https://launchbuddy.app/blog/respond-to-app-store-app-removal/"
+    status: "approved"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-connect-help.md", "src/content/blog/ios-hotfix-release-process.md", "src/content/blog/ios-app-sunset-checklist.md"]
