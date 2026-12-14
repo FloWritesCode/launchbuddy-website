@@ -446,6 +446,14 @@ research_sources:
     url: "https://developer.apple.com/help/app-review/before-submitting-for-review/configure-in-app-purchases/"
   - name: "Apple: Manage a submission with unresolved issues"
     url: "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/manage-a-submission-with-unresolved-issues/"
+  - name: "Apple: Declared Age Range"
+    url: "https://developer.apple.com/documentation/declaredagerange"
+  - name: "Apple: Age assurance"
+    url: "https://developer.apple.com/support/age-assurance/"
+  - name: "Apple: Auto-renewable subscriptions"
+    url: "https://developer.apple.com/app-store/subscriptions/"
+  - name: "Apple: Distributing reader apps with a link to your website"
+    url: "https://developer.apple.com/support/reader-apps/"
 
 existing_primary_targets:
   - keyword: "AI release notes for iOS apps"
@@ -3774,3 +3782,68 @@ backlog:
     related_existing_posts: ["src/content/blog/in-app-purchases-not-showing-in-sandbox.md", "src/content/blog/submit-in-app-purchase-for-review.md", "src/content/blog/storekit-testing-vs-sandbox.md"]
     product_features: ["Release planning and taskboards", "App Store submission checklists"]
     angle: "Create one reviewer-facing readiness matrix that links the active Paid Apps Agreement, App Store Connect product data, StoreKit fetch, Sandbox result, storefront or device restrictions in App Review notes, and Ready for Review submission state; clarify that purchases can function in review's Sandbox before prior approval and that LaunchBuddy neither configures products nor validates StoreKit."
+
+  - id: "kw-195"
+    keyword: "App Store Guideline 2.5.19 hidden features rejection"
+    proposed_slug: "app-store-guideline-2-5-19-hidden-features-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-review-notes.md", "src/content/blog/app-store-connect-release-checklist.md", "src/content/blog/app-store-connect-help.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Inventory remote flags, dormant features, hidden gestures, debug tools, region or account gates, and undocumented URL schemes in the submitted build; remove intentionally concealed functionality or give App Review an exact access path for every retained feature, while separating hidden compiled behavior from downloaded-code concerns and stating that LaunchBuddy cannot inspect binaries or remote configuration."
+
+  - id: "kw-196"
+    keyword: "iOS Declared Age Range API release checklist"
+    proposed_slug: "ios-declared-age-range-api-release-checklist"
+    cluster: "app-compliance"
+    intent: "checklist"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-age-rating-questionnaire.md", "src/content/blog/app-store-user-generated-content-requirements.md", "src/content/blog/app-store-account-deletion-requirements.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Keep App Store age-rating declarations separate from runtime age assurance, then coordinate entitlement and SDK prerequisites, regulated-region behavior, shared or declined age-range states, parental-consent and revocation paths, Sandbox scenarios, significant-update acknowledgements, and reviewer evidence; require qualified legal interpretation and state that LaunchBuddy cannot implement or validate the API."
+
+  - id: "kw-197"
+    keyword: "set up auto-renewable subscriptions in App Store Connect"
+    proposed_slug: "set-up-auto-renewable-subscriptions-app-store-connect"
+    cluster: "monetization"
+    intent: "how-to"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-subscription-groups.md", "src/content/blog/submit-in-app-purchase-for-review.md", "src/content/blog/test-subscriptions-in-app-purchases-testflight.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists", "App Store Connect analytics dashboard"]
+    angle: "Own the end-to-end setup handoff: choose the subscription group and levels, freeze product identifiers, configure duration, price, availability, and localization, implement StoreKit, preserve Sandbox evidence, satisfy the first-subscription app-version dependency, and verify the submitted packet without claiming LaunchBuddy configures subscriptions or validates entitlements."
+
+  - id: "kw-198"
+    keyword: "App Store Guideline 3.1.2 subscription rejection"
+    proposed_slug: "app-store-guideline-3-1-2-subscription-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-subscription-groups.md", "src/content/blog/app-store-introductory-offers.md", "src/content/blog/app-store-subscription-price-increase.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Audit each localized paywall and purchase path for ongoing value, subscription title, duration, full renewal price, included service, trial conversion, restore or sign-in behavior, and working Terms and Privacy links; map the reviewer's evidence to metadata-only, configuration, or new-build work without claiming LaunchBuddy interprets policy or guarantees approval."
+
+  - id: "kw-199"
+    keyword: "Reader app External Link Account Entitlement"
+    proposed_slug: "reader-app-external-link-account-entitlement"
+    cluster: "monetization"
+    intent: "checklist"
+    priority: "P2"
+    status: "approved"
+    confidence: "high"
+    overlap: "low"
+    related_existing_posts: ["src/content/blog/app-review-notes.md", "src/content/blog/app-store-connect-app-record.md", "src/content/blog/ios-alternative-distribution-release-checklist.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Establish reader-app eligibility before implementation, then coordinate the per-bundle-ID entitlement request, In-App Purchase boundary, entitlement and Info.plist values, static regional URLs, required browser handoff and modal sheet, screenshots, website verification, and review packet while requiring a live regional-policy check and stating that LaunchBuddy cannot request or validate the entitlement."
