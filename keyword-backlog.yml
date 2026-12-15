@@ -3712,7 +3712,8 @@ backlog:
     cluster: "app-review"
     intent: "troubleshooting"
     priority: "P0"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-guideline-2-1-app-completeness-rejection/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-connect-help.md", "src/content/blog/app-review-notes.md", "src/content/blog/ios-app-launch-checklist.md"]
