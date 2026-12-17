@@ -238,7 +238,7 @@ Recovery
 
 ## Where LaunchBuddy fits in a hotfix
 
-LaunchBuddy can hold the dedicated hotfix release, version-scoped tasks, and reusable submission checklist across Mac, iPhone, and iPad. The free plan supports up to two releases and includes default checklists; Pro has unlimited releases and custom checklists.
+LaunchBuddy can hold the dedicated hotfix release, version-scoped tasks, and reusable submission checklist across Mac, iPhone, and iPad. For new installs, the Free plan supports one app with up to two releases per app and includes default checklists. Pro has unlimited releases and custom checklists.
 
 ![LaunchBuddy Releases board with backlog tasks, version metadata, and changelog draft](/screenshots/launchbuddy/releases.jpg)
 

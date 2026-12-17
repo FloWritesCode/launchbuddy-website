@@ -1,5 +1,5 @@
 version: 1
-verified_at: "RELEASE_DAY"
+verified_at: "2026-12-17"
 
 claim_policy:
   - "Only describe a capability as available when it appears under supported_features."
@@ -341,7 +341,7 @@ unsupported_features:
     fact: "App Store Connect integration requires an API key. Core tasks, AI chat, and checklists work without it."
   - id: "unlimited-free-tier"
     claim: "The free tier includes unlimited apps, releases, or project notes."
-    fact: "Free supports 2 apps, 2 releases, and limited project notes."
+    fact: "For new installs, Free supports 1 app, 2 releases per app, and limited project notes."
   - id: "custom-checklists-free"
     claim: "Custom submission checklists are included in the free tier."
     fact: "Free includes default checklists; custom checklists require Pro."

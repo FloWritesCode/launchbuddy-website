@@ -1,10 +1,10 @@
 version: 1
-researched_at: "2026-12-07"
+researched_at: "2026-12-14"
 market: "English-language web search"
 status: "healthy"
 
 methodology:
-  - "Compared candidate topics against all 163 indexable posts in src/content/blog."
+  - "Compared candidate topics against all 169 indexable posts in src/content/blog."
   - "Used current Google result language, Apple documentation terminology, competitor positioning, and LaunchBuddy product fit."
   - "Priorities are qualitative. They do not claim exact search volume or keyword difficulty."
   - "Before drafting, recheck the live search results and reject topics whose intent is already satisfied by an existing LaunchBuddy article."
@@ -432,6 +432,28 @@ research_sources:
     url: "https://developer.apple.com/help/app-store-connect/create-an-app-record/add-watchos-app-information/"
   - name: "Apple: Create and distribute a watch-only app"
     url: "https://help.apple.com/xcode/mac/current/en.lproj/devaba4602fd.html"
+  - name: "Apple: Complete the Digital Goods and Services questionnaire"
+    url: "https://developer.apple.com/help/app-store-connect/manage-app-information/complete-the-digital-goods-and-services-questionnaire/"
+  - name: "Apple: Track a submission's review status"
+    url: "https://developer.apple.com/help/app-review/after-submitting-for-review/review-status/"
+  - name: "Apple: Accept Bug Fix Submission offers"
+    url: "https://developer.apple.com/help/app-review/after-submitting-for-review/bug-fix-submissions/"
+  - name: "Apple: Appeal to the App Review Board"
+    url: "https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board/"
+  - name: "Apple: Request a one-on-one App Review appointment"
+    url: "https://developer.apple.com/help/app-review/before-submitting-for-review/app-review-appointment/"
+  - name: "Apple: Configure In-App Purchases for review in the sandbox"
+    url: "https://developer.apple.com/help/app-review/before-submitting-for-review/configure-in-app-purchases/"
+  - name: "Apple: Manage a submission with unresolved issues"
+    url: "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/manage-a-submission-with-unresolved-issues/"
+  - name: "Apple: Declared Age Range"
+    url: "https://developer.apple.com/documentation/declaredagerange"
+  - name: "Apple: Age assurance"
+    url: "https://developer.apple.com/support/age-assurance/"
+  - name: "Apple: Auto-renewable subscriptions"
+    url: "https://developer.apple.com/app-store/subscriptions/"
+  - name: "Apple: Distributing reader apps with a link to your website"
+    url: "https://developer.apple.com/support/reader-apps/"
 
 existing_primary_targets:
   - keyword: "AI release notes for iOS apps"
@@ -923,6 +945,24 @@ existing_primary_targets:
   - keyword: "change App Store app name"
     file: "src/content/blog/change-app-store-app-name.md"
     intent: "how-to"
+  - keyword: "iPhone and iPad app on Apple Vision Pro"
+    file: "src/content/blog/iphone-ipad-app-apple-vision-pro.md"
+    intent: "checklist"
+  - keyword: "advanced App Clip experiences"
+    file: "src/content/blog/advanced-app-clip-experiences.md"
+    intent: "how-to"
+  - keyword: "App Store purpose string requirements"
+    file: "src/content/blog/app-store-purpose-string-requirements.md"
+    intent: "troubleshooting"
+  - keyword: "Apple Developer Program membership renewal"
+    file: "src/content/blog/apple-developer-program-membership-renewal.md"
+    intent: "checklist"
+  - keyword: "consent for subscription offer conversions"
+    file: "src/content/blog/consent-for-subscription-offer-conversions.md"
+    intent: "guide"
+  - keyword: "App Store outdated app removal notice"
+    file: "src/content/blog/app-store-outdated-app-removal-notice.md"
+    intent: "troubleshooting"
 
 excluded_due_to_overlap:
   - keyword: "App Store Sales and Trends"
@@ -1177,6 +1217,14 @@ excluded_due_to_overlap:
     reason: "The published app-record guide already explains that an organization can choose a registered trade name only while creating its first app, that individuals use their legal name, and that the developer name cannot later be edited. A separate field-only guide would duplicate that irreversible setup decision."
   - keyword: "custom product page deep link"
     reason: "The published custom-product-page guide already distinguishes the generated page URL from the optional in-app deep link, covers universal-link preference, signed-out and older-version fallbacks, App Review, live placement testing, and retirement. A separate deep-link article would be a minor variation."
+  - keyword: "App Store Guideline 2.3.3 screenshot rejection"
+    reason: "The published App Store screenshot requirements guide already owns screenshot content, build accuracy, device sets, localizations, and App Review recovery. Apple's new per-device majority rule should be added to that living guide rather than split into a rejection-only article."
+  - keyword: "reply to App Review vs resubmit"
+    reason: "The published App Store Connect help guide already separates metadata, information-request, and binary issues, explains when the same build can be reused, and gives a factual App Review reply workflow. Apple's new review-status guidance strengthens that existing decision tree rather than creating a distinct intent."
+  - keyword: "request a call from App Review"
+    reason: "The published App Store Connect help guide already owns ongoing-submission replies and evidence, while approved kw-193 owns the distinct pre-submission one-on-one appointment. A call-request page would be a narrow escalation step between those two intents."
+  - keyword: "App Store Guideline 3.1.1 In-App Purchase rejection"
+    reason: "The broad phrase combines payment-method policy, regional exceptions, StoreKit implementation, product availability, submission, and review evidence. Existing monetization guides plus kw-188 and kw-194 own the actionable workflows, while a generic rejection page would require legal and technical conclusions LaunchBuddy cannot verify."
 
 backlog:
   - id: "kw-005"
@@ -1937,7 +1985,7 @@ backlog:
     overlap: "low"
     related_existing_posts: ["src/content/blog/ios-developer-task-manager.md", "src/content/blog/indie-app-portfolio-management.md"]
     product_features: ["Release planning and taskboards", "App Store submission checklists", "iCloud sync", "App portfolio", "App Store reviews inbox", "App Store Connect analytics dashboard", "Release notes upload", "App-aware chat"]
-    angle: "Use three concrete workflows—a first side project, recurring App Store releases, and a multi-app portfolio—to show exactly where the verified two-app and two-release free limits, default checklists, Pro-only App Store Connect and AI features, custom checklists, usage limits, and one-subscription device coverage change the decision."
+    angle: "Use three concrete workflows—a first side project, recurring App Store releases, and a multi-app portfolio—to show exactly where the new-install Free limits of one app and two releases per app, default checklists, Free and Pro App Store Connect features, AI, custom checklists, usage limits, and one-subscription device coverage change the decision."
 
   - id: "kw-065"
     keyword: "TestFlight public link criteria"
@@ -3094,7 +3142,8 @@ backlog:
     cluster: "monetization"
     intent: "guide"
     priority: "P2"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/consent-for-subscription-offer-conversions/"
     confidence: "medium"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-introductory-offers.md", "src/content/blog/app-store-promotional-offers.md", "src/content/blog/app-store-subscription-price-increase.md"]
@@ -3107,7 +3156,8 @@ backlog:
     cluster: "comparisons"
     intent: "comparison"
     priority: "P2"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/launchbuddy-vs-shipwhenready/"
     confidence: "medium"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/launchbuddy-vs-docket.md", "src/content/blog/ios-app-release-management.md", "src/content/blog/app-store-connect-release-checklist.md"]
@@ -3367,7 +3417,8 @@ backlog:
     cluster: "app-metadata"
     intent: "checklist"
     priority: "P2"
-    status: "approved"
+    status: "rejected"
+    rejection_reason: "Apple's December 10, 2026 App Store Connect release notes deprecate support for geographic coverage files. The older upload help and API references still describe the former requirement, so this is no longer a stable drafting topic; preserve it for history and recheck only if Apple documents a replacement routing-app workflow."
     confidence: "medium"
     overlap: "low"
     related_existing_posts: ["src/content/blog/app-store-connect-release-checklist.md", "src/content/blog/app-review-notes.md"]
@@ -3502,7 +3553,8 @@ backlog:
     cluster: "app-review"
     intent: "troubleshooting"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-purpose-string-requirements/"
     confidence: "high"
     overlap: "low"
     related_existing_posts: ["src/content/blog/app-store-localization-workflow.md", "src/content/blog/app-review-notes.md", "src/content/blog/app-store-connect-release-checklist.md"]
@@ -3515,7 +3567,8 @@ backlog:
     cluster: "account-management"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/apple-developer-program-membership-renewal/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-agreements-status-meanings.md", "src/content/blog/app-store-connect-roles-permissions.md", "src/content/blog/indie-app-portfolio-management.md"]
@@ -3554,7 +3607,8 @@ backlog:
     cluster: "portfolio"
     intent: "troubleshooting"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-outdated-app-removal-notice/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/indie-app-portfolio-management.md", "src/content/blog/ios-app-sunset-checklist.md", "src/content/blog/ios-app-release-management.md"]
@@ -3567,7 +3621,8 @@ backlog:
     cluster: "app-review"
     intent: "troubleshooting"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/respond-to-app-store-app-removal/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-connect-help.md", "src/content/blog/ios-hotfix-release-process.md", "src/content/blog/ios-app-sunset-checklist.md"]
@@ -3606,7 +3661,8 @@ backlog:
     cluster: "app-review"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-kids-category-requirements/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/app-store-age-rating-questionnaire.md", "src/content/blog/app-store-user-generated-content-requirements.md", "src/content/blog/app-store-account-deletion-requirements.md"]
@@ -3638,3 +3694,160 @@ backlog:
     related_existing_posts: ["src/content/blog/ios-app-launch-checklist.md", "src/content/blog/testflight-release-management.md", "src/content/blog/iphone-app-apple-silicon-mac.md"]
     product_features: ["Release planning and taskboards", "App Store submission checklists"]
     angle: "Build a distribution-first test matrix from every device and compatibility mode where the app can actually be downloaded—including iPhone-on-iPad, Apple-silicon Mac, and Apple Vision Pro where applicable—then record real-device, network, orientation, input, optional-hardware fallback, TestFlight, and reviewer evidence; emphasize that removing a supported destination may not remove availability and that LaunchBuddy does not run or certify tests."
+
+  - id: "kw-188"
+    keyword: "App Store Digital Goods and Services questionnaire"
+    proposed_slug: "app-store-digital-goods-services-questionnaire"
+    cluster: "app-compliance"
+    intent: "checklist"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/in-app-purchase-types.md", "src/content/blog/ios-alternative-distribution-release-checklist.md", "src/content/blog/app-store-connect-release-checklist.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Build an app-by-app and region-by-region payment-path inventory before answering whether customers consume digital goods or services through Apple In-App Purchase, alternative processing, or out-of-app offers; record the responsible role, supporting product evidence, the European Union's 12-month answer lock, and a release recheck without giving legal advice or claiming LaunchBuddy submits the questionnaire."
+
+  - id: "kw-189"
+    keyword: "App Store Guideline 2.1 app completeness rejection"
+    proposed_slug: "app-store-guideline-2-1-app-completeness-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P0"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-guideline-2-1-app-completeness-rejection/"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-connect-help.md", "src/content/blog/app-review-notes.md", "src/content/blog/ios-app-launch-checklist.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Turn the reviewer's exact message, device, screenshot, and cited path into a diagnosis that separates missing information or access, dead URLs or backend state, hidden purchases, placeholder content, and a binary defect; reproduce the submitted build from a clean install, choose reply, server or metadata correction, or a new build, and preserve retest evidence without promising approval."
+
+  - id: "kw-190"
+    keyword: "App Store Bug Fix Submission"
+    proposed_slug: "app-store-bug-fix-submission"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/ios-hotfix-release-process.md", "src/content/blog/app-store-connect-help.md", "src/content/blog/app-store-submission-tracker.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists", "App portfolio"]
+    angle: "Own Apple's explicit Bug Fix Submission offer rather than general hotfix or expedite intent: verify that the rejection message contains the eligibility language, reply without resubmitting, record every deferred issue as required next-update work, and block a second deferral while stating that LaunchBuddy cannot obtain or guarantee the offer."
+
+  - id: "kw-191"
+    keyword: "App Review appeal"
+    proposed_slug: "app-review-appeal"
+    cluster: "app-review"
+    intent: "how-to"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-connect-help.md", "src/content/blog/app-review-notes.md", "src/content/blog/app-store-outdated-app-removal-notice.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Give a reply-first decision tree that distinguishes a factual compliance disagreement from a fix, missing-information request, status question, expedite request, or terminated-account request; assemble one guideline-by-guideline evidence packet, avoid resubmitting while the appeal is open, and track the App Review Board outcome without promising reversal."
+
+  - id: "kw-192"
+    keyword: "App Store submission Unresolved Issues"
+    proposed_slug: "app-store-submission-unresolved-issues"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-connect-draft-submissions.md", "src/content/blog/remove-app-store-submission-from-review.md", "src/content/blog/app-store-submission-tracker.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Map every item in a multi-item submission to Accepted or Rejected, show why accepted items remain blocked, and choose between the one permitted edit-and-resubmit path or removing a rejected item to continue; preserve item dependencies and verification tasks without confusing item removal with canceling the entire submission."
+
+  - id: "kw-193"
+    keyword: "App Review appointment"
+    proposed_slug: "app-review-appointment"
+    cluster: "app-review"
+    intent: "how-to"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-review-notes.md", "src/content/blog/app-store-connect-help.md", "src/content/blog/ios-app-launch-checklist.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists", "App portfolio"]
+    angle: "Explain when Apple's pre-submission 30-minute consultation fits better than an ongoing-submission reply, call request, appeal, or expedite request; prepare the app ID, one concept or guideline question, current build and evidence, and follow-up tasks while making clear that the appointment cannot preapprove an app, replace the guidelines, expedite review, or guarantee an outcome."
+
+  - id: "kw-194"
+    keyword: "configure In-App Purchases for App Review"
+    proposed_slug: "configure-in-app-purchases-app-review"
+    cluster: "monetization-testing"
+    intent: "checklist"
+    priority: "P2"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/in-app-purchases-not-showing-in-sandbox.md", "src/content/blog/submit-in-app-purchase-for-review.md", "src/content/blog/storekit-testing-vs-sandbox.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Create one reviewer-facing readiness matrix that links the active Paid Apps Agreement, App Store Connect product data, StoreKit fetch, Sandbox result, storefront or device restrictions in App Review notes, and Ready for Review submission state; clarify that purchases can function in review's Sandbox before prior approval and that LaunchBuddy neither configures products nor validates StoreKit."
+
+  - id: "kw-195"
+    keyword: "App Store Guideline 2.5.19 hidden features rejection"
+    proposed_slug: "app-store-guideline-2-5-19-hidden-features-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-review-notes.md", "src/content/blog/app-store-connect-release-checklist.md", "src/content/blog/app-store-connect-help.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Inventory remote flags, dormant features, hidden gestures, debug tools, region or account gates, and undocumented URL schemes in the submitted build; remove intentionally concealed functionality or give App Review an exact access path for every retained feature, while separating hidden compiled behavior from downloaded-code concerns and stating that LaunchBuddy cannot inspect binaries or remote configuration."
+
+  - id: "kw-196"
+    keyword: "iOS Declared Age Range API release checklist"
+    proposed_slug: "ios-declared-age-range-api-release-checklist"
+    cluster: "app-compliance"
+    intent: "checklist"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-age-rating-questionnaire.md", "src/content/blog/app-store-user-generated-content-requirements.md", "src/content/blog/app-store-account-deletion-requirements.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Keep App Store age-rating declarations separate from runtime age assurance, then coordinate entitlement and SDK prerequisites, regulated-region behavior, shared or declined age-range states, parental-consent and revocation paths, Sandbox scenarios, significant-update acknowledgements, and reviewer evidence; require qualified legal interpretation and state that LaunchBuddy cannot implement or validate the API."
+
+  - id: "kw-197"
+    keyword: "set up auto-renewable subscriptions in App Store Connect"
+    proposed_slug: "set-up-auto-renewable-subscriptions-app-store-connect"
+    cluster: "monetization"
+    intent: "how-to"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-subscription-groups.md", "src/content/blog/submit-in-app-purchase-for-review.md", "src/content/blog/test-subscriptions-in-app-purchases-testflight.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists", "App Store Connect analytics dashboard"]
+    angle: "Own the end-to-end setup handoff: choose the subscription group and levels, freeze product identifiers, configure duration, price, availability, and localization, implement StoreKit, preserve Sandbox evidence, satisfy the first-subscription app-version dependency, and verify the submitted packet without claiming LaunchBuddy configures subscriptions or validates entitlements."
+
+  - id: "kw-198"
+    keyword: "App Store Guideline 3.1.2 subscription rejection"
+    proposed_slug: "app-store-guideline-3-1-2-subscription-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-subscription-groups.md", "src/content/blog/app-store-introductory-offers.md", "src/content/blog/app-store-subscription-price-increase.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Audit each localized paywall and purchase path for ongoing value, subscription title, duration, full renewal price, included service, trial conversion, restore or sign-in behavior, and working Terms and Privacy links; map the reviewer's evidence to metadata-only, configuration, or new-build work without claiming LaunchBuddy interprets policy or guarantees approval."
+
+  - id: "kw-199"
+    keyword: "Reader app External Link Account Entitlement"
+    proposed_slug: "reader-app-external-link-account-entitlement"
+    cluster: "monetization"
+    intent: "checklist"
+    priority: "P2"
+    status: "approved"
+    confidence: "high"
+    overlap: "low"
+    related_existing_posts: ["src/content/blog/app-review-notes.md", "src/content/blog/app-store-connect-app-record.md", "src/content/blog/ios-alternative-distribution-release-checklist.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Establish reader-app eligibility before implementation, then coordinate the per-bundle-ID entitlement request, In-App Purchase boundary, entitlement and Info.plist values, static regional URLs, required browser handoff and modal sheet, screenshots, website verification, and review packet while requiring a live regional-policy check and stating that LaunchBuddy cannot request or validate the entitlement."
