@@ -171,7 +171,7 @@ Close each cohort with evidence:
 
 ## Track the work in LaunchBuddy without treating it as Apple state
 
-LaunchBuddy can hold a release task for each status cohort, an owner, the processing threshold, and the final storefront check. Its Free plan includes release planning, taskboards, and default App Store submission checklists within the two-app and two-release limits. Pro adds reusable custom checklists.
+LaunchBuddy can hold a release task for each status cohort, an owner, the processing threshold, and the final storefront check. Its Free plan includes release planning, taskboards, and default App Store submission checklists within the one-app and two-release limits. Pro adds reusable custom checklists.
 
 LaunchBuddy's documented App Store Connect integration doesn't include these country-level availability statuses. It also doesn't select storefronts, submit tax or regulatory information, resolve legal requirements, or prove that an app is live. App Store Connect and the public storefront remain the sources of truth. Keep sensitive tax, identity, and regulatory documents out of ordinary project notes; store only a safe reference when needed.
 

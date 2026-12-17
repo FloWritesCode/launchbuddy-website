@@ -18,11 +18,11 @@ This comparison was checked against both products' first-party pages on October 
 | Task model | Backlog and release-scoped taskboards organized by app version | Cross-project task list, custom-column Kanban boards, tags, status filters, and Gantt view |
 | Release checks | Default App Store submission checklists are free; custom reusable checklists require Pro | Built-in pre-ship checklist covers build, QA, screenshots, metadata, pricing, release notes, marketing, and support |
 | Git and release signals | Release and checklist progress are tracked inside LaunchBuddy; source-control integration is not part of the verified feature set | Current App Store release notes document changelogs from git history, new-commit “Ready to Ship” flags, and App Store Connect release-status sync |
-| App Store Connect | Pro reviews inbox and replies, selected downloads/revenue/subscription analytics, release-note upload, and review-to-task; API credentials required | Pulls metadata, in-app events, nominations, and build status across the app portfolio |
+| App Store Connect | Free reviews inbox; Pro replies, selected downloads/revenue/subscription analytics, release-note upload, and review-to-task; API credentials required | Pulls metadata, in-app events, nominations, and build status across the app portfolio |
 | Automation | Free MCP reads on Mac; Pro MCP and Shortcuts writes create approval proposals | Pro MCP and CLI can read and update Docket data; the CLI is documented for terminal, git-hook, and CI use |
 | Ideas and growth work | Pro Idea Chat and idea-to-task extraction; Pro ASO experiment records | Idea capture and conversion to projects; marketing queue, content timeline, and developer calendar |
 | Devices and storage | iPhone, iPad, and Mac; project data syncs through the user's private iCloud account | iPhone, iPad, and Mac; local JSON storage, with CloudKit sync included in Pro |
-| Free boundary | Two apps, two releases, limited project notes, default checklists, iCloud sync, and MCP reads | One project; no iCloud sync or MCP/CLI access |
+| Free boundary | One app, two releases, limited project notes, default checklists, iCloud sync, and MCP reads | One project; no iCloud sync or MCP/CLI access |
 | Paid plan | Pro: $2.99/month or $19.99/year; AI usage limits apply | Pro: unlimited projects, iCloud sync, MCP, and CLI; Docket's terms list weekly and annual subscriptions, with the live price shown by the App Store |
 
 The table is not a scorecard. Docket exposes App Store portfolio state that LaunchBuddy does not claim, while LaunchBuddy handles customer-review and release-note workflows that Docket's public documentation does not claim. Pick the records and actions you actually need.
@@ -44,9 +44,9 @@ If you are also considering a generic board, the [LaunchBuddy vs Trello comparis
 
 Docket's official [product page](https://drobinin.com/apps/docket/) says it pulls metadata, in-app events, nominations, and build status across all connected apps. That supports a portfolio view of store and release signals without switching among app records in the App Store Connect website.
 
-LaunchBuddy's connected features focus elsewhere. With Pro and App Store Connect API credentials, it can:
+LaunchBuddy's connected features focus elsewhere. With App Store Connect API credentials, it can read App Store reviews. With Pro, it can also:
 
-- read and reply to App Store reviews;
+- reply to App Store reviews;
 - show selected download, revenue, and subscription metrics;
 - turn review feedback into a structured backlog task; and
 - push approved release notes to App Store Connect.
@@ -69,7 +69,7 @@ The published Docket material describes direct reads and updates, but it does no
 
 ### LaunchBuddy separates reads from proposed writes
 
-LaunchBuddy's macOS-only MCP server exposes release and project context over localhost. Read tools are free and can inspect next-release status, task and checklist progress, backlog tasks, and approval status. They can also read cached reviews when that data is available, but filling the review cache requires LaunchBuddy Pro and App Store Connect API credentials.
+LaunchBuddy's macOS-only MCP server exposes release and project context over localhost. Read tools are free and can inspect next-release status, task and checklist progress, backlog tasks, and approval status. They can also read cached reviews when that data is available, but filling the review cache requires App Store Connect API credentials.
 
 Pro write tools don't apply a change immediately. They create a proposal for a task update, task completion, new release, release-status change, or changelog update. You approve or reject it in LaunchBuddy. The [LaunchBuddy MCP server guide](/blog/launchbuddy-mcp-server/) documents the read-first workflow and its limits.
 
@@ -116,7 +116,7 @@ Neither workflow proves that version 2.4 is ready. A completed board or checklis
 
 ## Free plans differ before feature depth does
 
-LaunchBuddy Free supports two apps and two releases, limited project notes, release taskboards, default submission checklists, iCloud sync, and MCP reads on Mac. Pro removes the app and release limits, enables custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated MCP and Shortcuts writes. One subscription covers iPhone, iPad, and Mac.
+LaunchBuddy Free supports one app and two releases, limited project notes, release taskboards, default submission checklists, iCloud sync, and MCP reads on Mac. Pro removes the app and release limits, enables custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated MCP and Shortcuts writes. One subscription covers iPhone, iPad, and Mac.
 
 Docket is free for one project. According to its current terms, Pro adds unlimited projects, CloudKit sync, MCP, and CLI access. Its terms describe weekly and annual subscriptions, but storefront pricing is the reliable value at purchase time.
 
@@ -151,7 +151,7 @@ Choose **LaunchBuddy** if most of these are true:
 - App Store reviews should lead to replies or structured product tasks.
 - Selected download, revenue, and subscription metrics should sit beside release planning.
 - Agent writes must wait for explicit approval in the product.
-- Free iCloud sync, two apps, and read-only MCP access are useful starting points.
+- Free iCloud sync, one app, and read-only MCP access are useful starting points.
 
 If neither list describes the bottleneck, you may need a different category. A tool focused on TestFlight administration, localized metadata, screenshot upload, code signing, or binary delivery will solve a different problem than either release tracker.
 

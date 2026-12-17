@@ -217,7 +217,7 @@ Keep counts, products, storefronts, and complete date ranges visible. A price, o
 
 App Store Connect owns subscription groups, product levels, pricing, availability, review, and official reporting. StoreKit and your app or server own purchase handling and entitlement behavior. LaunchBuddy doesn't create groups, reorder levels, test purchases, or inspect an individual customer's subscription state.
 
-Use LaunchBuddy to keep the design matrix, implementation tasks, test paths, review packet, and post-launch check with the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app and two-release limits. Pro adds custom reusable checklists, unlimited apps and releases, and selected subscription metrics through the credential-gated App Store Connect integration. Use Apple's reports for detailed subscription-event analysis.
+Use LaunchBuddy to keep the design matrix, implementation tasks, test paths, review packet, and post-launch check with the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app and two-release limits. Pro adds custom reusable checklists, unlimited apps and releases, and selected subscription metrics through the credential-gated App Store Connect integration. Use Apple's reports for detailed subscription-event analysis.
 
 For a related acquisition decision, the [introductory-offers guide](/blog/app-store-introductory-offers/) explains why offer eligibility also follows the subscription group rather than one product in isolation.
 

@@ -217,7 +217,7 @@ The value in this example is the handoff: regulatory ownership decides status, t
 
 LaunchBuddy can track the release work around this declaration: add tasks for the regional decision, data entry, localization review, Missing Info resolution, and storefront verification. A project note can hold the decision date and links to controlled records, while the official declaration remains in App Store Connect.
 
-Release planning, taskboards, default App Store submission checklists, and a portfolio of up to two apps and two releases are available on LaunchBuddy's free plan. A custom reusable medical-device checklist requires LaunchBuddy Pro, currently $2.99 per month or $19.99 per year.
+Release planning, taskboards, default App Store submission checklists, and a portfolio of one app and up to two releases are available on LaunchBuddy's free plan. A custom reusable medical-device checklist requires LaunchBuddy Pro, currently $2.99 per month or $19.99 per year.
 
 LaunchBuddy doesn't determine medical-device status, validate regulatory evidence, change the declaration, or submit compliance information to Apple. Keep registration records and approved labeling in the systems controlled by the responsible regulatory owner; use LaunchBuddy only to track the release tasks and verification.
 

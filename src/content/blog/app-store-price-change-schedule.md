@@ -246,7 +246,7 @@ Save the old price, new price, affected markets, timing, verification, and resul
 
 ## Keep LaunchBuddy on the planning side of the boundary
 
-LaunchBuddy can organize tasks for recording the date, verifying storefronts, and reviewing analytics later; project notes can hold the decision record. Release planning, taskboards, and project notes are available across iPhone, iPad, and Mac. The Free plan is limited to two apps, two releases, and limited project notes. LaunchBuddy Pro's App Store Connect analytics dashboard can show downloads and revenue when valid API credentials are connected.
+LaunchBuddy can organize tasks for recording the date, verifying storefronts, and reviewing analytics later; project notes can hold the decision record. Release planning, taskboards, and project notes are available across iPhone, iPad, and Mac. The Free plan is limited to one app, two releases, and limited project notes. LaunchBuddy Pro's App Store Connect analytics dashboard can show downloads and revenue when valid API credentials are connected.
 
 LaunchBuddy doesn't set, schedule, edit, or verify App Store prices. It also doesn't replace App Store Connect's Price Schedule, tax settings, Sales and Trends, or financial reports. Use Apple for the authoritative pricing action and LaunchBuddy only for the surrounding decision and follow-up work. If the price change accompanies a new version, connect it to the broader [iOS release management workflow](/blog/ios-app-release-management/).
 

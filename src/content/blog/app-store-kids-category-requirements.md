@@ -238,7 +238,7 @@ Reopen the audit after adding or updating an SDK, data type, login, purchase, li
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the designation record, gate tests, SDK audit tasks, privacy reconciliation, reviewer packet, and final sign-off attached to an app release. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its limit of two apps and two releases. Reusable custom checklists require LaunchBuddy Pro.
+LaunchBuddy can keep the designation record, gate tests, SDK audit tasks, privacy reconciliation, reviewer packet, and final sign-off attached to an app release. Release planning, taskboards, and default App Store submission checklists are available on the Free plan. Reusable custom checklists require LaunchBuddy Pro.
 
 LaunchBuddy doesn't inspect binaries, SDK traffic, parental gates, ads, content, privacy policies, or App Store Connect answers. It doesn't determine legal compliance, certify a Kids Category app, change the Made for Kids selection, or guarantee approval. The shipped app, qualified privacy review, Apple's current guidance, and App Store Connect remain authoritative.
 

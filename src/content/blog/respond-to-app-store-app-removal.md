@@ -248,7 +248,7 @@ Approval, storefront availability, and customer recovery are separate facts. Clo
 
 ## Where LaunchBuddy fits in an app-removal response
 
-LaunchBuddy can hold the affected app, a corrective release, version-scoped tasks, default submission checks, and project notes across iPhone, iPad, and Mac through private iCloud sync. Custom checklists require Pro; the free plan includes default checklists and is limited to two apps and two releases.
+LaunchBuddy can hold the affected app, a corrective release, version-scoped tasks, default submission checks, and project notes across iPhone, iPad, and Mac through private iCloud sync. Default submission checklists are available on Free; reusable custom checklists require Pro.
 
 Use LaunchBuddy to preserve the notice reference, proof table, corrective scope, reviewer packet, customer-support tasks, and public verification. It does not receive Apple's removal message, inspect the binary, determine legal compliance, submit or appeal the app, change storefront availability, or guarantee restoration. App Store Connect, Apple's correspondence, and qualified advice remain authoritative.
 

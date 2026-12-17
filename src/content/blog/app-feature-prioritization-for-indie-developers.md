@@ -249,7 +249,7 @@ The result is one release commitment, one leading improvement, and two named lea
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy keeps possible work in an app backlog and accepted tasks in a release on iPhone, iPad, and Mac. Release planning and taskboards are available without Pro; the free plan is limited to two apps and two releases.
+LaunchBuddy keeps possible work in an app backlog and accepted tasks in a release on iPhone, iPad, and Mac. Release planning and taskboards are available without Pro; the free plan is limited to one app and two releases.
 
 For Pro users, app-aware chat can answer questions using context from the selected app's releases, tasks, feedback, experiments, reviews, analytics, and other relevant LaunchBuddy data. Agent plans and playbooks can support goals such as triaging feedback or analyzing performance. Treat the resulting editable analysis or backlog proposal as input to the decision receipt.
 

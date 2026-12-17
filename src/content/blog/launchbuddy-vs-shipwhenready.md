@@ -19,9 +19,9 @@ This comparison was checked against LaunchBuddy's current product facts and Ship
 | GitHub | No verified direct GitHub integration | GitHub sign-in; link a product to a repository and a release to a milestone to show its open issues |
 | Store and product scope | Built for indie iOS and App Store workflows | Products can be labeled for the App Store, Google Play, or the web |
 | Checklists | Default App Store submission checklists on Free; custom reusable checklists require Pro | Unlimited checklists and items on Free; required steps and progress; reusable templates require Pro |
-| Connected store context | Pro reviews, selected analytics, review-to-task, and approved release-note upload with App Store Connect API credentials | Public pages document release planning, not store submission, reviews, or analytics integrations |
+| Connected store context | Read reviews and see a seven-day analytics preview on Free; Pro adds review replies, full analytics, and approved release-note uploads. App Store Connect credentials are required. | Public pages document release planning, not store submission, reviews, or analytics integrations |
 | Access and storage | Native iPhone, iPad, and Mac apps; project data in the user's private iCloud account | Hosted account with GitHub sign-in; app data is stored in ShipWhenReady's Heroku-hosted database |
-| Free boundary | Two apps, two releases, limited project notes, default checklists, and iCloud sync | One active product with unlimited releases, checklists, and items |
+| Free boundary | New installs: one app, two releases per app, limited project notes, default checklists, and iCloud sync | One active product with unlimited releases, checklists, and items |
 | Paid plan | $2.99/month or $19.99/year for unlimited capacity and Pro features | $5/month or $50/year for unlimited active products and reusable templates |
 
 The practical tradeoff is focus versus context. ShipWhenReady's smaller surface is useful when the missing control is a finish-line checklist. LaunchBuddy's broader surface is useful when release scope and post-launch evidence need to stay attached to the app.
@@ -34,7 +34,7 @@ That narrow boundary answers one question well:
 
 > Is every required last-mile step complete, and is any GitHub milestone work still open?
 
-LaunchBuddy begins earlier and continues later. Possible work can remain in an app backlog, while committed work is assigned to the version intended to ship. Submission checklist tasks live beside that version's release work. With Pro and API credentials, customer reviews and selected App Store metrics can then inform follow-up.
+LaunchBuddy begins earlier and continues later. Possible work can remain in an app backlog, while committed work is assigned to the version intended to ship. Submission checklist tasks live beside that version's release work. With App Store Connect API credentials, Free users can read customer reviews and see a seven-day analytics preview; Pro adds full analytics and review replies.
 
 That model answers three questions:
 
@@ -193,12 +193,12 @@ The better tool is the one that leaves this receipt clear with less duplicate st
 
 ShipWhenReady Free supports one active product with unlimited releases, checklists, and items. Archiving that product frees the slot. Pro is currently **$5 per month or $50 per year**, removes the active-product limit, and enables reusable checklist templates. Its [pricing page](https://shipwhenready.app/pricing) says existing records remain visible and editable after returning to Free, while adding another active product and saving or using templates are blocked.
 
-LaunchBuddy Free supports **two apps and two releases**, limited project notes, default submission checklists, iCloud sync, widgets, Shortcuts and Siri reads, and MCP reads on Mac. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, App Store Connect features with API credentials, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply.
+For new installs, LaunchBuddy Free supports **one app and up to two releases per app**, limited project notes, default submission checklists, iCloud sync, widgets, Shortcuts and Siri reads, and MCP reads on Mac. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, full analytics, review replies and release-note uploads with App Store Connect API credentials, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply.
 
 The free plans therefore favor different tests:
 
 - ShipWhenReady Free is generous for many releases of one active product.
-- LaunchBuddy Free supports two apps but only two releases across its verified limit.
+- LaunchBuddy Free lets new users try native iOS release planning on one app with up to two releases.
 - ShipWhenReady Pro is primarily a portfolio-and-template upgrade.
 - LaunchBuddy Pro expands both capacity and feature scope.
 

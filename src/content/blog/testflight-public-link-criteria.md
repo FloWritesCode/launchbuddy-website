@@ -192,7 +192,7 @@ Decision:
 Link disabled:
 ```
 
-LaunchBuddy can keep this work beside a version's tasks on iPhone, iPad, and Mac. Its release planning, taskboards, and default submission checklists are available on the Free plan within the two-app and two-release limits; reusable custom checklists require Pro.
+LaunchBuddy can keep this work beside a version's tasks on iPhone, iPad, and Mac. Its release planning, taskboards, and default submission checklists are available on the Free plan within the one-app and two-release limits; reusable custom checklists require Pro.
 
 LaunchBuddy doesn't create or manage TestFlight public links, display their enrollment metrics, assign testers, distribute builds, or upload binaries. App Store Connect remains the source of truth for the link, builds, groups, tester data, and feedback. Use LaunchBuddy to track actions such as “verify compatible build,” “review enrollment,” “triage feedback,” and “disable public link.” The broader [TestFlight release management guide](/blog/testflight-release-management/) connects this record to the rest of the version.
 

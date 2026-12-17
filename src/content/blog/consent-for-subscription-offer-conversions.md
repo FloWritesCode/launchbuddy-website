@@ -194,6 +194,6 @@ App Store Connect is authoritative for offer configuration and Apple's Offers an
 
 LaunchBuddy does not determine whether a customer must consent, show their consent state, send Apple's messages, configure subscription offers, or replace offer-level reporting. Use it for the surrounding release work: keep the conversion record, test cases, copy review, support handoff, and dated cohort review with the relevant app and release.
 
-Release planning, taskboards, default submission checklists, limited project notes, and iCloud sync are available on LaunchBuddy's Free plan for up to two apps and two releases. With App Store Connect API credentials, Pro adds selected subscription metrics, but the Apple Offers dashboard remains the authority for offer conversion and churn.
+Release planning, taskboards, default submission checklists, limited project notes, and iCloud sync are available on LaunchBuddy's Free plan. With App Store Connect API credentials, Pro adds selected subscription metrics, but the Apple Offers dashboard remains the authority for offer conversion and churn.
 
 <a href="https://apple.co/3iFcjjW">Download LaunchBuddy and keep your Korean offer-conversion checks with the release plan</a>.

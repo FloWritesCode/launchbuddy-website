@@ -158,7 +158,7 @@ If a review mentioned the corrected issue, a concise reply can identify the rele
 
 The rating reset itself stays in App Store Connect; LaunchBuddy doesn't provide a verified control for it. LaunchBuddy is useful for preserving the decision around the Apple action.
 
-With LaunchBuddy Pro and App Store Connect API credentials, the reviews inbox can help you inspect review feedback and turn a review into product work. On the release board, you can represent each reported theme, verified fix, test result, and post-release check as work attached to the version. LaunchBuddy's selected App Store analytics can add later context, while Apple's systems remain the source of truth for the overview rating, reset date, detailed analytics, and release state.
+With App Store Connect API credentials, the reviews inbox can help you inspect review feedback, and LaunchBuddy Pro can turn a review into product work. On the release board, you can represent each reported theme, verified fix, test result, and post-release check as work attached to the version. LaunchBuddy's selected App Store analytics can add later context, while Apple's systems remain the source of truth for the overview rating, reset date, detailed analytics, and release state.
 
 That separation prevents a common failure: resetting a rating in one system while the reasons, fixes, and follow-up remain scattered elsewhere. Keep the rating-reset record with the broader [iOS release management workflow](/blog/ios-app-release-management/) so the person approving the release can see both the customer evidence and the tested build.
 

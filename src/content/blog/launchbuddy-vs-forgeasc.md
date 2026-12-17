@@ -24,7 +24,7 @@ They can also work well together. LaunchBuddy can hold the plan and explain what
 | Analytics and experiments | Downloads, revenue, and subscription dashboard; track icon, screenshot, and copy experiments | Subscription metrics plus Apple product-page experiment and custom-product-page management |
 | Platforms | iPhone, iPad, and Mac with iCloud sync | Native macOS app |
 | App Store Connect scope | Selected reads and writes; not a full ASC replacement | Broad Apple-facing management across 17 advertised modules |
-| Price on July 20, 2026 | Free for two apps and two releases; Pro is $2.99/month or $19.99/year | [Free during its launch phase](https://forgeasc.com/pricing/); Forge says future pricing changes will be announced |
+| Price on July 20, 2026 | Free for one app and two releases; Pro is $2.99/month or $19.99/year | [Free during its launch phase](https://forgeasc.com/pricing/); Forge says future pricing changes will be announced |
 
 Feature coverage changes. Verify any operation critical to your release against each product's current documentation.
 
@@ -165,7 +165,7 @@ Choose Forge for a multi-app operations inbox with filters, response history, tr
 
 ### Is Forge free?
 
-As of July 20, 2026, Forge's pricing page says it is free with all features during launch. That is not a guarantee of permanent pricing. LaunchBuddy is free for two apps and two releases; App Store Connect, AI, custom checklists, and unlimited portfolio features require Pro.
+As of July 20, 2026, Forge's pricing page says it is free with all features during launch. That is not a guarantee of permanent pricing. LaunchBuddy is free for one app and two releases; App Store Connect, AI, custom checklists, and unlimited portfolio features require Pro.
 
 ### Which one should an indie developer try first?
 

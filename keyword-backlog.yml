@@ -1985,7 +1985,7 @@ backlog:
     overlap: "low"
     related_existing_posts: ["src/content/blog/ios-developer-task-manager.md", "src/content/blog/indie-app-portfolio-management.md"]
     product_features: ["Release planning and taskboards", "App Store submission checklists", "iCloud sync", "App portfolio", "App Store reviews inbox", "App Store Connect analytics dashboard", "Release notes upload", "App-aware chat"]
-    angle: "Use three concrete workflows—a first side project, recurring App Store releases, and a multi-app portfolio—to show exactly where the verified two-app and two-release free limits, default checklists, Pro-only App Store Connect and AI features, custom checklists, usage limits, and one-subscription device coverage change the decision."
+    angle: "Use three concrete workflows—a first side project, recurring App Store releases, and a multi-app portfolio—to show exactly where the new-install Free limits of one app and two releases per app, default checklists, Free and Pro App Store Connect features, AI, custom checklists, usage limits, and one-subscription device coverage change the decision."
 
   - id: "kw-065"
     keyword: "TestFlight public link criteria"

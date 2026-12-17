@@ -210,7 +210,7 @@ Apple’s App Store Connect help says you can correspond with App Review and att
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can hold a version-scoped recovery plan: preserve the reported build and path, assign the reproduction and fix tasks, run a default submission checklist, and keep the final decision with the release. Default checklists are available on the Free plan within its two-app and two-release limits; custom reusable checklists and unlimited apps and releases require Pro.
+LaunchBuddy can hold a version-scoped recovery plan: preserve the reported build and path, assign the reproduction and fix tasks, run a default submission checklist, and keep the final decision with the release. Default checklists are available on the Free plan; custom reusable checklists and unlimited apps and releases require Pro.
 
 LaunchBuddy doesn't inspect the binary, run device tests, validate credentials, monitor backend availability, configure In-App Purchases, reply to this rejection automatically, submit a build, or guarantee approval. Xcode, StoreKit test environments, App Store Connect, and App Review remain authoritative for those steps.
 

@@ -5,8 +5,8 @@ import ShipCTA from '../ShipCTA.astro';
 import {
   appStoreCampaignUrl,
   campaignForPath,
-  FREE_TIER_APPS,
-  FREE_TIER_RELEASES,
+  FREE_TIER_APPS_LABEL,
+  FREE_TIER_RELEASES_LABEL,
   PRO_MONTHLY_PRICE,
   PRO_YEARLY_PRICE,
 } from '../../lib/site';
@@ -17,9 +17,10 @@ const yearlySavings = Math.round((1 - yearly / (monthly * 12)) * 100);
 const yearlyPerMonth = `$${(yearly / 12).toFixed(2)}`;
 
 const freeFeatures = [
-  `${FREE_TIER_APPS} apps & ${FREE_TIER_RELEASES} releases`,
+  `${FREE_TIER_APPS_LABEL} & ${FREE_TIER_RELEASES_LABEL}`,
   'Release planning & taskboards',
   'Default App Store submission checklists',
+  'App Store reviews & a 7-day analytics preview*',
   'iCloud sync on iPhone, iPad & Mac',
   'Widgets & menu bar release status',
   'Shortcuts, Siri & MCP read tools',

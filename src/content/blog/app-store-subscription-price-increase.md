@@ -192,7 +192,7 @@ This approach adds work, but it prevents three misleading conclusions: that ever
 
 ## Keep LaunchBuddy on the planning side
 
-LaunchBuddy can hold the decision record, storefront checks, communication tasks, support review, and dated follow-up beside the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app and two-release limits.
+LaunchBuddy can hold the decision record, storefront checks, communication tasks, support review, and dated follow-up beside the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app and two-release limits.
 
 With App Store Connect API credentials, LaunchBuddy Pro adds selected downloads, revenue, and subscription metrics. It doesn't schedule subscription prices, preserve subscriber cohorts, determine whether consent is required, send Apple's notices, or replace Subscription Event Reports and financial records. Use App Store Connect as the authority for every price and subscriber outcome, then use an [iOS post-launch checklist](/blog/ios-post-launch-checklist/) to keep support incidents separate from slower pricing analysis.
 

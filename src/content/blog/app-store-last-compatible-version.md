@@ -187,7 +187,7 @@ If a severe usability issue is later found in `4.9.3`, deselecting it can stop f
 
 Treat a minimum-OS increase as release scope, not a build-setting footnote. Add tasks for the affected-device estimate, candidate fallback, old-client tests, customer message, App Store Connect change, and clean-device verification. The broader [iOS release management workflow](/blog/ios-app-release-management/) shows how to keep those decisions attached to one app version.
 
-LaunchBuddy can hold the app, version, release tasks, project notes, and submission checklist across iPhone, iPad, and Mac through iCloud sync. Default submission checklists are included in the Free plan within its two-app and two-release limits; custom checklists require Pro.
+LaunchBuddy can hold the app, version, release tasks, project notes, and submission checklist across iPhone, iPad, and Mac through iCloud sync. Default submission checklists are included in the Free plan within its one-app and two-release limits; custom checklists require Pro.
 
 LaunchBuddy doesn't read an archive's minimum OS, choose or change Last Compatible Version Settings, test an old binary, or roll back an App Store release. Xcode and the built app remain authoritative for compatibility; App Store Connect remains authoritative for version availability; your tested dependencies determine whether the fallback is genuinely usable.
 

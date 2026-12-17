@@ -144,7 +144,7 @@ Compare the current product price schedule for that storefront with the localize
 
 ## Keep LaunchBuddy on the planning side
 
-LaunchBuddy can keep the storefront test, device retest, blocker, and restoration task beside the affected release. Release planning, taskboards, default App Store submission checklists, and iCloud sync are available within the Free plan's limits of two apps, two releases, and limited project notes. Custom reusable checklists and unlimited apps, releases, and project notes require Pro.
+LaunchBuddy can keep the storefront test, device retest, blocker, and restoration task beside the affected release. Release planning, taskboards, default App Store submission checklists, and iCloud sync are available within the Free plan's limits of one app, two releases, and limited project notes. Custom reusable checklists and unlimited apps, releases, and project notes require Pro.
 
 LaunchBuddy doesn't manage Sandbox Apple Accounts, change storefronts, store tester credentials, configure In-App Purchases, inspect StoreKit transactions, or certify regional availability. App Store Connect, StoreKit, and the tested build remain authoritative.
 

@@ -206,7 +206,7 @@ Record the promotion start, order, app version, price schedule, storefront scope
 
 LaunchBuddy doesn't create In-App Purchases, implement StoreKit, upload promotional images, control App Store placement, or verify entitlements. Its role is to keep the promotion contract, implementation task, review gate, launch receipt, and follow-up decision with the release.
 
-Release taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app and two-release limits. Custom reusable checklists and unlimited apps and releases require Pro. With credentials, LaunchBuddy Pro can show selected App Store Connect analytics, but Apple's product-level records remain the authority for this purchase.
+Release taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app and two-release limits. Custom reusable checklists and unlimited apps and releases require Pro. With credentials, LaunchBuddy Pro can show selected App Store Connect analytics, but Apple's product-level records remain the authority for this purchase.
 
 Use the [App Store Connect analytics guide](/blog/app-store-connect-analytics/) to choose a fair comparison window, then close the promotion task with evidence rather than a visibility assumption.
 

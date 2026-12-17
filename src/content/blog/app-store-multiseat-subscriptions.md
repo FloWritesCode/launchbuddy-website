@@ -195,7 +195,7 @@ That classification is more useful than telling every locked-out member to purch
 
 App Store Connect owns purchase options, storefront availability, and pricing. StoreKit, the App Store Server API, and your app or server own purchase and entitlement behavior. Apple Business, Apple School Manager, and device-management tools own organization seat assignment. LaunchBuddy doesn't configure multiseat subscriptions, run Sandbox purchases, assign seats, inspect customer transactions, or prove an entitlement is valid.
 
-LaunchBuddy can keep the audit, implementation tasks, test matrix, support copy, and public-availability gate attached to the release that changes subscription behavior. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within the two-app and two-release limits. Pro adds custom reusable checklists and unlimited apps, releases, and project notes.
+LaunchBuddy can keep the audit, implementation tasks, test matrix, support copy, and public-availability gate attached to the release that changes subscription behavior. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within the one-app and two-release limits. Pro adds custom reusable checklists and unlimited apps, releases, and project notes.
 
 The safest rollout isn't “multiseat enabled.” It's a recorded decision for each channel, verified access for every member state, and no public Group Purchase promise before Apple launches it.
 

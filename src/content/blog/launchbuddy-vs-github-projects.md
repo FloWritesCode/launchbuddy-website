@@ -19,7 +19,7 @@ For many indie iOS developers, using both is practical: GitHub owns implementati
 | Repeatable process | Default App Store submission checklists; custom checklists with Pro | Project templates can include views, fields, draft issues, workflows, and insights |
 | Collaboration | Focused personal workflow with private iCloud project-data sync | Assignees, comments, mentions, issue relationships, and shared project views |
 | Automation | Read actions are free; supported writes require Pro and approval | Built-in workflows plus GitHub Actions and the GraphQL API |
-| App Store context | Pro adds selected reviews, analytics, release-note upload, and review-to-task with API credentials | App Store work can be represented as issues or draft issues, but isn't a native project object |
+| App Store context | Free reads reviews; Pro adds replies, analytics, release-note upload, and review-to-task with API credentials | App Store work can be represented as issues or draft issues, but isn't a native project object |
 
 The tools overlap at task tracking, but that isn't their most useful distinction. GitHub Projects keeps development records close to code. LaunchBuddy gives an App Store release a domain-specific home.
 
@@ -82,12 +82,12 @@ LaunchBuddy doesn't inspect the code, determine whether a pull request is merged
 
 With LaunchBuddy Pro and App Store Connect API credentials, selected Apple-facing work can sit closer to the release plan:
 
-- Read and reply to App Store reviews
+- Reply to App Store reviews (reading them is free)
 - View download, revenue, and subscription metrics
 - Upload approved release notes
 - Turn a one-star review into a backlog-task proposal
 
-Core tasks, releases, and default checklists don't require Apple credentials. LaunchBuddy Free supports up to two apps and two releases with limited project notes; Pro is $2.99 per month or $19.99 per year and removes those portfolio limits, adds custom checklists, and unlocks the verified App Store Connect and AI features. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the current plan boundaries.
+Core tasks, releases, and default checklists don't require Apple credentials. LaunchBuddy Free supports one app and up to two releases with limited project notes; Pro is $2.99 per month or $19.99 per year and removes those portfolio limits, adds custom checklists, and unlocks the verified App Store Connect and AI features. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the current plan boundaries.
 
 ## Where GitHub Projects is stronger
 
@@ -125,7 +125,7 @@ Default App Store submission checklists are available on Free, while Pro support
 
 ### Selected customer and store signals can return to the plan
 
-With Pro and API credentials, reviews and selected App Store analytics can inform follow-up work near the app record. An actionable low-rating review can become a proposed backlog task rather than remaining disconnected from the next version.
+With API credentials, reviews can inform follow-up work near the app record, and Pro adds selected App Store analytics. With Pro, an actionable low-rating review can become a proposed backlog task rather than remaining disconnected from the next version.
 
 ### The workflow stays focused
 

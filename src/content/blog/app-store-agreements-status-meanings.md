@@ -145,7 +145,7 @@ In LaunchBuddy, keep the impact table on the planning side: create a task for ea
 
 App Store Connect remains authoritative for agreement status and requested information. Use LaunchBuddy for the planning record, not agreement operations: its verified scope doesn't include viewing or signing agreements, submitting banking or tax information, changing legal entities, or controlling Apple's review.
 
-Release planning, taskboards, an app portfolio, and default App Store submission checklists are available on the Free plan. Free is limited to two apps, two releases, and limited project notes. Pro makes all three unlimited and adds custom checklists. Neither plan changes Apple's agreement permissions. For the full Apple-versus-planning boundary, see [LaunchBuddy vs App Store Connect](/blog/launchbuddy-vs-app-store-connect/).
+Release planning, taskboards, an app portfolio, and default App Store submission checklists are available on the Free plan. Free is limited to one app, two releases, and limited project notes. Pro makes all three unlimited and adds custom checklists. Neither plan changes Apple's agreement permissions. For the full Apple-versus-planning boundary, see [LaunchBuddy vs App Store Connect](/blog/launchbuddy-vs-app-store-connect/).
 
 ## Close the incident with evidence
 

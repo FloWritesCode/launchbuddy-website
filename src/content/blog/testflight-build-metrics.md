@@ -193,6 +193,6 @@ For release management, the useful comparison is often not “Which build has th
 
 App Store Connect remains the source of truth for TestFlight builds, tester groups, metrics, feedback, and crash records. LaunchBuddy does not display TestFlight build metrics, distribute builds, assign testers, inspect crash logs, or upload binaries.
 
-Use LaunchBuddy for the decision trail around Apple's data: keep the beta question with the release, add tasks for crash investigation and focused retesting, and run the submission checklist only after blockers are resolved. Release planning, taskboards, and default submission checklists are available on the Free plan within its two-app and two-release limits; reusable custom checklists require Pro.
+Use LaunchBuddy for the decision trail around Apple's data: keep the beta question with the release, add tasks for crash investigation and focused retesting, and run the submission checklist only after blockers are resolved. Release planning, taskboards, and default submission checklists are available on the Free plan within its one-app and two-release limits; reusable custom checklists require Pro.
 
 Capture one timestamped metric snapshot, write the missing evidence as release tasks, and <a href="https://apple.co/3iFcjjW">organize the beta decision in LaunchBuddy</a>.

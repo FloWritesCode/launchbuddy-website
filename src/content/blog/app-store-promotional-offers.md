@@ -237,7 +237,7 @@ The broader [App Store Connect analytics guide](/blog/app-store-connect-analytic
 
 Keep promotional-offer configuration in App Store Connect, signing-key management and authorization on your server, and purchase and entitlement verification in StoreKit. Apple's Offers dashboard remains the source for offer-level analysis.
 
-LaunchBuddy can organize the surrounding release work: the campaign policy, implementation tasks, StoreKit test matrix, launch checks, support review, and decision date can stay with the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app, two-release, and project-note limits. Pro adds unlimited apps, releases, and notes plus custom checklists.
+LaunchBuddy can organize the surrounding release work: the campaign policy, implementation tasks, StoreKit test matrix, launch checks, support review, and decision date can stay with the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app, two-release, and project-note limits. Pro adds unlimited apps, releases, and notes plus custom checklists.
 
 With App Store Connect API credentials, LaunchBuddy Pro can show selected downloads, revenue, and subscription metrics. Those credentials are separate from the In-App Purchase key used by your signing service, and LaunchBuddy doesn't replace Apple's offer configuration or offer-level dashboard. Keep private signing material out of project notes.
 

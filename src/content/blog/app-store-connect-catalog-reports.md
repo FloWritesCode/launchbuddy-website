@@ -188,7 +188,7 @@ These don't belong in one generic “metadata cleanup” task. The first is docu
 
 LaunchBuddy doesn't import, parse, or validate App Store Connect catalog reports. App Store Connect remains authoritative for the exported records and their live configuration.
 
-LaunchBuddy can hold the related app and release plan, identifiers such as the bundle ID and App Store Connect app ID, follow-up tasks, notes, and submission checks. Its Free plan supports up to two apps and two releases with default submission checklists. Pro adds unlimited apps and releases plus custom checklists. Neither plan turns a catalog export into a live sync or verifies Apple configuration.
+LaunchBuddy can hold the related app and release plan, identifiers such as the bundle ID and App Store Connect app ID, follow-up tasks, notes, and submission checks. Its Free plan supports one app and up to two releases with default submission checklists. Pro adds unlimited apps and releases plus custom checklists. Neither plan turns a catalog export into a live sync or verifies Apple configuration.
 
 ![LaunchBuddy app overview with app status, supported platforms, App Store URL, bundle identifier, and App Store Connect app ID](/screenshots/launchbuddy/overview.jpg)
 

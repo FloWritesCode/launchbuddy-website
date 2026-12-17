@@ -260,7 +260,7 @@ LaunchBuddy can hold the surrounding plan:
 - compare the campaign window with the release date and completed work;
 - carry an evidence-backed follow-up into the next release.
 
-Release planning and default submission checklists are available on LaunchBuddy's free plan, which is limited to two apps, two releases, and limited project notes. LaunchBuddy Pro removes those limits and its App Store Connect integration shows selected downloads, revenue, and subscription metrics after you provide API credentials. Apple's Campaigns view remains the source for campaign-token attribution.
+Release planning and default submission checklists are available on LaunchBuddy's free plan, which is limited to one app, two releases, and limited project notes. LaunchBuddy Pro removes those limits and its App Store Connect integration shows selected downloads, revenue, and subscription metrics after you provide API credentials. Apple's Campaigns view remains the source for campaign-token attribution.
 
 ## Turn the link into a decision
 

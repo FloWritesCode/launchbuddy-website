@@ -177,6 +177,6 @@ The UK isn't described as “coming soon” unless there is an owned localizatio
 
 App Store Connect remains authoritative for the product's countries or regions, review status, and sale state. StoreKit remains the place to verify product retrieval, purchases, and entitlements. LaunchBuddy doesn't configure an In-App Purchase, change its availability, inspect StoreKit, or certify a storefront.
 
-LaunchBuddy can keep the product matrix, review-without-sale decision, Sandbox evidence, launch action, and removal checks beside the relevant app and release. Release taskboards and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. Custom reusable checklists and unlimited apps and releases require Pro.
+LaunchBuddy can keep the product matrix, review-without-sale decision, Sandbox evidence, launch action, and removal checks beside the relevant app and release. Release taskboards and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. Custom reusable checklists and unlimited apps and releases require Pro.
 
 <a href="https://apple.co/3iFcjjW">Download LaunchBuddy and keep your next In-App Purchase availability rollout attached to its release plan</a>.

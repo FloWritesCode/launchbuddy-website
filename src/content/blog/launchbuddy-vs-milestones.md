@@ -17,11 +17,11 @@ This comparison was checked against LaunchBuddy's product facts and current webs
 | Primary job | Plan and follow through on indie iOS app releases | Plan solo projects of many kinds |
 | Work model | App → backlog and version-scoped release → tasks and submission checklist | Project → milestone → tasks and subtasks |
 | Release process | Built-in default App Store submission checklists; custom reusable checklists require Pro | General tasks, recurring tasks, subtasks, custom statuses, and project backlog; no documented App Store-specific checklist |
-| Apple context | Pro reviews, selected analytics, review-to-task, and approved release-note upload with App Store Connect API credentials | Public documentation does not claim App Store Connect integration |
+| Apple context | Free reviews; Pro selected analytics, review-to-task, and approved release-note upload with App Store Connect API credentials | Public documentation does not claim App Store Connect integration |
 | MCP on Mac | Reads are free; Pro writes create proposals that require approval in LaunchBuddy | Pro server can read and update projects, milestones, tasks, workspaces, and tags |
 | Other quick access | Widgets on iPhone, iPad, and Mac; Mac menu bar release status; Shortcuts and Siri | Apple Watch app and complications, widgets, Shortcuts and Siri, Spotlight, and Mac Quick Entry |
 | Project storage | LaunchBuddy project data is stored in the user's private iCloud account | Local-first data with optional CloudKit sync through the user's iCloud account |
-| Free boundary | Two apps, two releases, limited project notes, default checklists, iCloud sync, widgets, and MCP reads | Two active projects; unlimited milestones and tasks, iCloud sync, Apple Watch, Siri, Shortcuts, and archive |
+| Free boundary | One app, two releases, limited project notes, default checklists, iCloud sync, widgets, and MCP reads | Two active projects; unlimited milestones and tasks, iCloud sync, Apple Watch, Siri, Shortcuts, and archive |
 | Paid plan | $2.99/month or $19.99/year | $5.99/month, $29.99/year, or $79.99 lifetime in the US; regional prices vary |
 
 This isn't a feature score. Milestones goes broader in general project planning; LaunchBuddy goes deeper around an App Store release. The better fit depends on which missing context causes work to slip.
@@ -62,7 +62,7 @@ That structure is useful when the recurring failure is release-specific:
 - a build is ready, but privacy, review notes, or live-page checks remain open; or
 - customer feedback never becomes planned product work.
 
-With Pro and App Store Connect API credentials, LaunchBuddy also provides a reviews inbox, selected download, revenue, and subscription metrics, review-to-task conversion, and release-note upload. Those are selected companion workflows, not a replacement for Apple's system. App Store Connect remains authoritative for builds, TestFlight, submissions, pricing, availability, agreements, and full reporting.
+With App Store Connect API credentials, LaunchBuddy also provides a reviews inbox; Pro adds replies, selected download, revenue, and subscription metrics, review-to-task conversion, and release-note upload. Those are selected companion workflows, not a replacement for Apple's system. App Store Connect remains authoritative for builds, TestFlight, submissions, pricing, availability, agreements, and full reporting.
 
 LaunchBuddy does not build, sign, notarize, upload, or submit the binary. The broader [iOS release management guide](/blog/ios-app-release-management/) shows how the planning layer fits around Xcode and Apple's tools.
 
@@ -158,7 +158,7 @@ Neither product is documented as a team workspace. LaunchBuddy's verified featur
 
 ## Compare the free plans before the advanced features
 
-LaunchBuddy Free supports two apps and two releases, limited project notes, release taskboards, default submission checklists, iCloud sync, widgets, and MCP reads on Mac. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated writes. AI usage limits apply, and connected Apple features require API credentials.
+LaunchBuddy Free supports one app and two releases, limited project notes, release taskboards, default submission checklists, iCloud sync, widgets, and MCP reads on Mac. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated writes. AI usage limits apply, and connected Apple features require API credentials.
 
 According to the current [Milestones plan page](https://getmilestones.app/free/), Free supports two active projects at a time, with unlimited milestones and tasks inside them. Archived projects don't count toward that limit. The plan also includes iCloud sync, Today, Upcoming, Inbox, tags, priorities, Apple Watch, Siri, Shortcuts, and archive. Pro is currently **$5.99 per month, $29.99 per year, or $79.99 lifetime** in the US and adds unlimited active projects plus its advanced planning and MCP features.
 

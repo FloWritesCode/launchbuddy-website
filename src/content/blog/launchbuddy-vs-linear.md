@@ -18,7 +18,7 @@ pubDate: 2026-07-20
 | Task tracking | App backlog plus tasks scoped to a release | Rich issues with assignees, priorities, labels, relations, sub-issues, comments, and team workflows |
 | Repeatable release process | Reusable App Store submission checklists that add tasks to releases | Generic issue and project templates with predefined issues and milestones |
 | Release tracking | Versions organize product work and App Store submission tasks | CI/CD-connected scheduled or continuous release pipelines on eligible plans |
-| App Store Connect | Reviews, review replies, analytics, release-note upload, and review-to-task with Pro | No App Store-specific administration in Linear's documented core model; custom integrations can be built |
+| App Store Connect | Reviews on Free; review replies, analytics, release-note upload, and review-to-task with Pro | No App Store-specific administration in Linear's documented core model; custom integrations can be built |
 | Analytics | App Store downloads, revenue, and subscription metrics with Pro | Delivery analytics over Linear issue data through Insights |
 | AI context | App tasks, releases, ideas, and cached review data | Workspace issues, projects, teams, documents, history, and connected development tools |
 | Devices and sync | iPhone, iPad, and Mac with private iCloud project-data sync | Browser, macOS, Windows, iOS, Android, and tablet PWA with real-time workspace sync |
@@ -81,7 +81,7 @@ This is where the products separate most clearly.
 
 With LaunchBuddy Pro and an App Store Connect API key, you can bring selected Apple-facing work into the same app and release workflow:
 
-- Read and reply to App Store reviews
+- Reply to App Store reviews (reading them is free)
 - View download, revenue, and subscription analytics
 - Upload release notes to App Store Connect
 - Turn one-star feedback into a backlog task

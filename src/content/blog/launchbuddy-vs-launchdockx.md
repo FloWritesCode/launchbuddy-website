@@ -18,11 +18,11 @@ This comparison was checked against LaunchBuddy's current product facts and Laun
 | Release model | App → backlog and version-scoped release → tasks, checklist, date, status, and changelog | Release with version, name, target date, categorized features, progress, and status |
 | Repeatable process | Default App Store submission checklists on Free; custom reusable checklists on Pro | Built-in App Store Release, Beta Test, Hotfix, and Major Update templates plus pre-launch checklists |
 | Release copy | Keep a changelog with the release; Pro can upload approved release notes with API credentials | Reorder features, then export Markdown or plain text through the iOS share sheet |
-| App Store Connect | Pro reviews, selected analytics, review-to-task, and release-note upload | The listing explicitly says there is no App Store Connect integration |
+| App Store Connect | Free reviews; Pro selected analytics, review-to-task, and release-note upload | The listing explicitly says there is no App Store Connect integration |
 | Devices | Native workflow on iPhone, iPad, and Mac | Listed as “Only for iPhone” and designed for iPhone; Apple also lists Apple-silicon Mac and Vision compatibility |
 | Project storage | Private iCloud sync across the user's devices | Local device storage; no account, server, or cloud dependency |
 | External tools | Selected App Store Connect features, Shortcuts, Siri, and a local Mac MCP server | No App Store Connect, GitHub, GitLab, or other external-service connection documented |
-| Price | Free for two apps and two releases; Pro is $2.99/month or $19.99/year | $0.99 one-time purchase in the US at the time checked; regional prices vary |
+| Price | Free for one app and two releases; Pro is $2.99/month or $19.99/year | $0.99 one-time purchase in the US at the time checked; regional prices vary |
 
 This isn't a feature score. LaunchDockx strips cloud and integration concerns from the workflow. LaunchBuddy connects the release plan across devices and, with Pro, to a selected slice of Apple's records. The right constraint depends on where your workflow currently breaks.
 
@@ -125,9 +125,9 @@ Use the primary work surface as the decision:
 
 LaunchDockx's lack of external integrations keeps its authority small. It cannot change App Store Connect, but it also cannot show whether Apple processed a build, accepted metadata, or received the exported text.
 
-LaunchBuddy Pro can connect selected Apple work to the plan after App Store Connect API credentials are added:
+LaunchBuddy can connect selected Apple work to the plan after App Store Connect API credentials are added. Reading customer reviews is free; with Pro, it can also:
 
-- read and reply to customer reviews;
+- reply to customer reviews;
 - show selected download, revenue, and subscription metrics;
 - turn a review into a task; and
 - upload approved release notes.
@@ -142,7 +142,7 @@ The distinction is practical:
 | Recurring release process | Built-in template and checklist | Default or custom reusable checklist |
 | Final release copy | Export, review, and paste manually | Review in the release; optional credential-gated upload |
 | Official build and submission state | Verify in App Store Connect | Verify in App Store Connect |
-| Post-launch customer signal | Capture manually | Selected Pro reviews and metrics can inform follow-up |
+| Post-launch customer signal | Capture manually | Reviews and selected Pro metrics can inform follow-up |
 
 Neither planner should become a second source of truth for Apple's official state.
 
@@ -206,12 +206,12 @@ For this update, the better planner is the one that leaves a trustworthy receipt
 
 LaunchDockx was **$0.99 as a one-time US purchase** when checked. The listing says there is no subscription. Confirm the price in your storefront.
 
-LaunchBuddy Free supports two apps, two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply, and connected Apple features require API credentials. The [Free vs Pro guide](/blog/launchbuddy-free-vs-pro/) lists the exact boundaries.
+LaunchBuddy Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply, and connected Apple features require API credentials. The [Free vs Pro guide](/blog/launchbuddy-free-vs-pro/) lists the exact boundaries.
 
 The purchase decision is therefore not “$0.99 versus $19.99.” Compare the first recurring problem each plan removes:
 
 - Choose LaunchDockx for a small, local release pipeline and portable text export.
-- Stay on LaunchBuddy Free for cross-device planning, app backlogs, default checks, and up to two apps and releases.
+- Stay on LaunchBuddy Free for cross-device planning, app backlogs, default checks, and one app with up to two releases.
 - Choose LaunchBuddy Pro when custom recurring checks, a larger portfolio, AI, approved automation writes, or selected App Store Connect workflows remove a real bottleneck.
 
 ## Choose the smaller system that preserves the right context

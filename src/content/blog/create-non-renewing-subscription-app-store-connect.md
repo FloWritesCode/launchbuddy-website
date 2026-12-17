@@ -178,7 +178,7 @@ A useful non-renewing subscription record tracks two clocks:
 
 Testing one clock doesn't verify the other. A product can be approved and still calculate access incorrectly; entitlement code can pass locally while the App Store product remains unavailable.
 
-LaunchBuddy can keep the product decision, implementation tasks, Sandbox matrix, review packet, and verification receipt attached to the relevant app and release. Release planning, taskboards, and default submission checklists are available on the Free plan within its two-app and two-release limits; Pro adds unlimited apps and releases plus custom reusable checklists.
+LaunchBuddy can keep the product decision, implementation tasks, Sandbox matrix, review packet, and verification receipt attached to the relevant app and release. Release planning, taskboards, and default submission checklists are available on the Free plan within its one-app and two-release limits; Pro adds unlimited apps and releases plus custom reusable checklists.
 
 LaunchBuddy doesn't create the product, configure its price, store test credentials, inspect StoreKit transactions, calculate customer entitlements, or submit the review packet. Keep App Store Connect and verified StoreKit data authoritative, and use the release plan to make every handoff visible.
 

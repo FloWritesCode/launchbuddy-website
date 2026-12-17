@@ -6,7 +6,7 @@ Publish at most one high-quality LaunchBuddy blog article.
 
 3. Classify the intent as how-to, comparison, definition, troubleshooting, checklist, list, or buying guide. Create an outline specifically for that intent.
 
-4. Verify every LaunchBuddy claim against the repository’s product facts and current website copy. Do not infer capabilities. Explicitly respect documented limitations, pricing, and unavailable features. If a necessary claim cannot be verified, remove it or stop.
+4. Verify every LaunchBuddy claim against the repository’s product facts and current website copy. Do not infer capabilities. Explicitly respect documented limitations, pricing, and unavailable features. If a necessary claim cannot be verified, remove it or stop. Omit numeric plan allowances unless pricing or capacity matters to the article. When it does, take the current new-install limits from `product-facts.yml`, not older article copy.
 
 5. Research the topic using authoritative primary sources. Do not invent statistics, quotations, product behavior, or API details.
 

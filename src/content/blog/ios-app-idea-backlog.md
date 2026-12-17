@@ -264,7 +264,7 @@ LaunchBuddy supports app ideas separately from apps, releases, and tasks on iPho
 
 Idea Chat is a Pro feature that can brainstorm an idea’s audience, positioning, features, validation, launch strategy, and monetization. Its output is hypothesis material, not market evidence. AI features are subject to usage limits, and LaunchBuddy does not guarantee demand, downloads, revenue, or App Review approval.
 
-When you decide to proceed, LaunchBuddy Pro can extract concrete backlog tasks from an app idea chat while converting the idea into an app. Task creation and updates pause for approval, so reject anything that lacks support in the handoff. Release planning and taskboards are available without Pro; the free plan is limited to two apps, two releases, and limited project notes. App idea limits are not documented, so this guide does not assume that ideas are unlimited or that they consume app slots.
+When you decide to proceed, LaunchBuddy Pro can extract concrete backlog tasks from an app idea chat while converting the idea into an app. Task creation and updates pause for approval, so reject anything that lacks support in the handoff. Release planning and taskboards are available without Pro; the free plan is limited to one app, two releases, and limited project notes. App idea limits are not documented, so this guide does not assume that ideas are unlimited or that they consume app slots.
 
 ## Frequently asked questions
 

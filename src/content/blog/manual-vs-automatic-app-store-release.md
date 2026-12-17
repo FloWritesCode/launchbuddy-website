@@ -183,7 +183,7 @@ Hotfix owner and smallest fix scope:
 
 This separates a decision from a habit. The record also exposes contradictions early, such as selecting automatic release while a required backend change remains scheduled for later.
 
-LaunchBuddy organizes version-scoped tasks and reusable submission checklists across iPhone, iPad, and Mac. The free plan includes release planning, default checklists, iCloud sync, and Release Status widgets, with limits of two apps and two releases; custom checklists require Pro. Those widgets summarize your LaunchBuddy plan, not Apple's live review or distribution state.
+LaunchBuddy organizes version-scoped tasks and reusable submission checklists across iPhone, iPad, and Mac. The free plan includes release planning, default checklists, iCloud sync, and Release Status widgets, with limits of one app and two releases; custom checklists require Pro. Those widgets summarize your LaunchBuddy plan, not Apple's live review or distribution state.
 
 LaunchBuddy does **not** choose, trigger, pause, resume, or complete Apple's release options. It does not build or upload the binary. App Store Connect remains the source of truth for the selected release setting and official status. Use the broader [iOS app release management workflow](/blog/ios-app-release-management/) to connect this decision to scope, testing, submission, monitoring, and follow-up.
 

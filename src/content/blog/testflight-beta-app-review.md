@@ -192,7 +192,7 @@ This is more useful than a single “Beta approved” checkbox. It preserves whe
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep this build record, version-scoped tasks, and a submission checklist together on iPhone, iPad, and Mac. The Free plan includes release planning, taskboards, default App Store submission checklists, and iCloud sync within its two-app and two-release limits; custom checklists require Pro.
+LaunchBuddy can keep this build record, version-scoped tasks, and a submission checklist together on iPhone, iPad, and Mac. The Free plan includes release planning, taskboards, default App Store submission checklists, and iCloud sync within its one-app and two-release limits; custom checklists require Pro.
 
 LaunchBuddy doesn't upload binaries, submit builds to TestFlight Beta App Review, display TestFlight review status, manage tester groups, notify testers, or resolve Apple's review issues. App Store Connect remains the source of truth. Use LaunchBuddy for surrounding work such as “verify demo account,” “check build 118 review status,” “notify the onboarding group,” and “confirm one external install.”
 

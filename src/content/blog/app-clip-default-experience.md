@@ -221,7 +221,7 @@ This receipt adds more value than a single “App Clip tested” checkbox. It pr
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the build, card, domain, review, and live-verification tasks attached to the app version. Its Free plan includes release planning, taskboards, default App Store submission checklists, and iCloud sync within the two-app and two-release limits. Pro adds reusable custom checklists.
+LaunchBuddy can keep the build, card, domain, review, and live-verification tasks attached to the app version. Its Free plan includes release planning, taskboards, default App Store submission checklists, and iCloud sync within the one-app and two-release limits. Pro adds reusable custom checklists.
 
 LaunchBuddy doesn't create an App Clip, edit entitlements or AASA files, inspect the binary, configure App Clip experiences in App Store Connect, validate a domain, upload a build, or test an invocation. Keep Xcode, your server, App Store Connect, and the released device result authoritative. Use LaunchBuddy for the surrounding release record and follow-up work, then run the broader [App Store Connect release checklist](/blog/app-store-connect-release-checklist/) before submission.
 

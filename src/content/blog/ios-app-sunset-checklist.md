@@ -193,12 +193,12 @@ At closeout, preserve a small evidence pack: the decision record, notices, publi
 
 ## Track the sunset in LaunchBuddy without confusing planning with execution
 
-LaunchBuddy can keep the app, final release, tasks, default submission checklist, and project notes together across iPhone, iPad, and Mac through private iCloud sync. The Free plan supports up to two apps and two releases; Pro supports unlimited apps and releases plus custom checklists.
+LaunchBuddy can keep the app, final release, tasks, default submission checklist, and project notes together across iPhone, iPad, and Mac through private iCloud sync. The Free plan supports one app and up to two releases; Pro supports unlimited apps and releases plus custom checklists.
 
 ![LaunchBuddy Releases board with backlog tasks, version metadata, and changelog draft](/screenshots/launchbuddy/releases.jpg)
 
 Use a named final release for build work and separate follow-up tasks for notices, subscription dates, export support, storefront verification, and service shutdown. “Sunset,” the gates above, the obligation map, and the shutdown matrix are an operating method you add to the project; LaunchBuddy does not automatically discover those obligations or certify that they are complete.
 
-LaunchBuddy Pro can show a reviews inbox and selected download, revenue, and subscription metrics when App Store Connect API credentials are configured. Use those signals as evidence, then verify official analytics, financial records, subscriptions, availability, and app-record state in App Store Connect. LaunchBuddy does not remove an app from sale, cancel subscriptions, delete customer data, shut down a backend, or remove an App Store Connect app record.
+LaunchBuddy can show a reviews inbox, and Pro can show selected download, revenue, and subscription metrics, when App Store Connect API credentials are configured. Use those signals as evidence, then verify official analytics, financial records, subscriptions, availability, and app-record state in App Store Connect. LaunchBuddy does not remove an app from sale, cancel subscriptions, delete customer data, shut down a backend, or remove an App Store Connect app record.
 
 An app is ready to close only when the storefront action and the surviving customer promises tell the same story. <a href="https://apple.co/3iFcjjW">Download LaunchBuddy to organize your final release and sunset tasks</a>.

@@ -155,7 +155,7 @@ Before April 2027:
 
 ## Track your Duo update in LaunchBuddy
 
-LaunchBuddy can hold the Duo update as a release, with each checklist item as a task and your project notes alongside it. The April screenshot work can sit in a later release. Release planning, taskboards, and the default App Store submission checklists are on the Free plan, within its limit of two apps and two releases. Custom reusable checklists require Pro.
+LaunchBuddy can hold the Duo update as a release, with each checklist item as a task and your project notes alongside it. The April screenshot work can sit in a later release. Release planning, taskboards, and the default App Store submission checklists are on the Free plan, within its limit of one app and two releases. Custom reusable checklists require Pro.
 
 LaunchBuddy doesn't build, test, or submit your app, and it doesn't check whether your layouts work on Duo. Xcode, Device Hub, and App Store Connect remain the sources of truth.
 

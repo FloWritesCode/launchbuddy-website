@@ -154,7 +154,7 @@ Once a build enters the wider lane, use a [TestFlight release-management workflo
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep the lane decision, build-specific checks, replacement reason, and final submission tasks with the planned release on iPhone, iPad, and Mac. Release planning, taskboards, default App Store submission checklists, and iCloud sync are available on the Free plan within its two-app and two-release limits. Custom reusable checklists require Pro.
+LaunchBuddy can keep the lane decision, build-specific checks, replacement reason, and final submission tasks with the planned release on iPhone, iPad, and Mac. Release planning, taskboards, default App Store submission checklists, and iCloud sync are available on the Free plan within its one-app and two-release limits. Custom reusable checklists require Pro.
 
 LaunchBuddy doesn't archive, sign, inspect, upload, distribute, or reclassify binaries. It doesn't manage TestFlight groups or show the internal build indicator. Xcode is authoritative for the archive and upload choice; App Store Connect is authoritative for the processed build, tester access, and submission eligibility.
 

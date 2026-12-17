@@ -189,7 +189,7 @@ If version 3.3 later becomes alternative-only, its owner can select **Notarizati
 
 LaunchBuddy can hold the version-scoped tasks, owner handoffs, release notes, and checklist progress around this process. It does **not** accept Apple agreements, authorize a region, add a marketplace, register a domain, select the review type, submit for Notarization, generate or validate package IDs, host signed assets, or publish through a marketplace.
 
-Release planning, taskboards, and default App Store submission checklists are available on LaunchBuddy's Free plan within its two-app and two-release limits. A reusable alternative-distribution checklist like the one above requires Pro's custom checklist feature. Keep Apple's status and the distributor's production evidence as the authoritative records; use LaunchBuddy to keep the work and owners attached to the version.
+Release planning, taskboards, and default App Store submission checklists are available on LaunchBuddy's Free plan within its one-app and two-release limits. A reusable alternative-distribution checklist like the one above requires Pro's custom checklist feature. Keep Apple's status and the distributor's production evidence as the authoritative records; use LaunchBuddy to keep the work and owners attached to the version.
 
 For the App Store portion of a dual-channel release, pair this process with the broader [App Store Connect release checklist](/blog/app-store-connect-release-checklist/).
 

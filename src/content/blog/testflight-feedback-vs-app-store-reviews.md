@@ -154,9 +154,9 @@ The two reports are not interchangeable. The TestFlight item evaluated build 83 
 
 LaunchBuddy can hold the shared product layer: app tasks, version-scoped release work, and submission checklists. Its published feature set does **not** claim a TestFlight feedback inbox, so inspect TestFlight screenshots, comments, crashes, builds, and tester details in App Store Connect. When a beta finding changes the plan, record the decision as a release task or backlog item in LaunchBuddy.
 
-For App Store reviews, **LaunchBuddy Pro and App Store Connect API credentials** give you a reviews inbox, reply workflow, and review-to-task conversion on iPhone, iPad, and Mac. The review-to-task path is useful after you decide that a review deserves product work; it should not turn every low rating into a scheduled fix.
+For App Store reviews, **App Store Connect API credentials** give you a reviews inbox on iPhone, iPad, and Mac, and **LaunchBuddy Pro** adds the reply workflow and review-to-task conversion. The review-to-task path is useful after you decide that a review deserves product work; it should not turn every low rating into a scheduled fix.
 
-Core release planning, taskboards, default submission checklists, and iCloud sync are available without connecting App Store Connect, within the Free plan's app and release limits. Custom checklists, the reviews inbox, review-to-task, and LaunchBuddy AI require Pro. App Store Connect remains authoritative for TestFlight and Apple's customer-review records.
+Core release planning, taskboards, default submission checklists, and iCloud sync are available without connecting App Store Connect, within the Free plan's app and release limits. Custom checklists, review replies, review-to-task, and LaunchBuddy AI require Pro. App Store Connect remains authoritative for TestFlight and Apple's customer-review records.
 
 LaunchBuddy does not build, sign, upload, or submit an app binary, and it does not reactivate a TestFlight build. Use it to preserve the decision and owner around Apple's records, not to replace them. The broader [iOS app release management workflow](/blog/ios-app-release-management/) shows how those task and checklist decisions stay attached to a version.
 

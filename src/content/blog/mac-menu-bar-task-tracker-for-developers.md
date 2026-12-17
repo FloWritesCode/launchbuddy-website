@@ -152,7 +152,7 @@ For the broader structure behind this example, see the [iOS developer task manag
 
 LaunchBuddy fits the release-task category. Its menu bar release status is available on macOS without Pro and can show open-task counts, release progress, due dates, and release tasks without opening the main window. Its separate menu bar app launcher can open managed apps quickly.
 
-The underlying LaunchBuddy workspace organizes apps, releases, tasks, and submission checklists on Mac, iPhone, and iPad. Project data is stored in the user's private iCloud account and syncs across those platforms. The Free plan supports two apps and two releases, includes default submission checklists, and has limited project notes.
+The underlying LaunchBuddy workspace organizes apps, releases, tasks, and submission checklists on Mac, iPhone, and iPad. Project data is stored in the user's private iCloud account and syncs across those platforms. The Free plan supports one app and two releases, includes default submission checklists, and has limited project notes.
 
 At publication, LaunchBuddy Pro removes those portfolio limits and costs $2.99 per month or $19.99 per year. One subscription covers Mac, iPhone, and iPad. Pro isn't required for the two menu bar features described above.
 

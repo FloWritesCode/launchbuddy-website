@@ -323,7 +323,7 @@ LaunchBuddy is a release manager for indie iOS developers on iPhone, iPad, and M
 
 With LaunchBuddy Pro, you can:
 
-- Read and reply to App Store reviews
+- Reply to App Store reviews (reading them is free)
 - Turn low-star feedback into backlog tasks
 - View downloads, revenue, and subscription metrics
 - Upload release notes to App Store Connect

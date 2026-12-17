@@ -149,7 +149,7 @@ This creates a traceable pair: why the first packet was withdrawn, and what chan
 
 ## Track the correction in LaunchBuddy without confusing the systems
 
-LaunchBuddy can hold the release, version-scoped correction tasks, and submission checklist on iPhone, iPad, and Mac. Default submission checklists are available on the Free plan, within its two-app and two-release limits; custom checklists require Pro.
+LaunchBuddy can hold the release, version-scoped correction tasks, and submission checklist on iPhone, iPad, and Mac. Default submission checklists are available on the Free plan, within its one-app and two-release limits; custom checklists require Pro.
 
 A withdrawal checklist could contain:
 

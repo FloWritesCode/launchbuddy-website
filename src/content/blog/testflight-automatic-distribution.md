@@ -169,7 +169,7 @@ Don't “fix” a missing distribution by adding the build to several groups at 
 
 LaunchBuddy's documented feature set doesn't import or administer TestFlight: it doesn't configure automatic distribution, upload or inspect binaries, manage tester groups, display TestFlight build status, submit builds to TestFlight App Review, or notify testers. Keep those records and actions in Xcode, Xcode Cloud, and App Store Connect.
 
-LaunchBuddy can record the distribution contract as a project note and track pre-upload checks, build-specific test tasks, and a manual promotion decision with the planned release across iPhone, iPad, and Mac. On Free, release planning, taskboards, default App Store submission checklists, iCloud sync, and limited project notes are available for up to two apps and two releases. Pro adds unlimited apps, releases, and project notes plus custom submission checklists.
+LaunchBuddy can record the distribution contract as a project note and track pre-upload checks, build-specific test tasks, and a manual promotion decision with the planned release across iPhone, iPad, and Mac. On Free, release planning, taskboards, default App Store submission checklists, iCloud sync, and limited project notes are available for one app and up to two releases. Pro adds unlimited apps, releases, and project notes plus custom submission checklists.
 
 That planning layer is useful only if the task names observable evidence. Prefer “tester Sam installed 4.2 (304) and completed sign-in” over “TestFlight done.” For the larger beta loop, connect the handoff to a [TestFlight release-management workflow](/blog/testflight-release-management/).
 

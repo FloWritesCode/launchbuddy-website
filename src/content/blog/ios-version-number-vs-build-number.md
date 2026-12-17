@@ -153,7 +153,7 @@ If a production issue forces another public version, follow a fix-forward [iOS h
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep a planned version, its tasks, and submission checks together on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are included in the core workflow, within the Free plan's two-app and two-release limits. Reusable custom checklists require Pro.
+LaunchBuddy can keep a planned version, its tasks, and submission checks together on iPhone, iPad, and Mac. Release planning, taskboards, default submission checklists, and iCloud sync are included in the core workflow, within the Free plan's one-app and two-release limits. Reusable custom checklists require Pro.
 
 Use release tasks for checks such as “confirm `2.4.0 (207)` in TestFlight” and “verify What's New against build 207.” Keep the candidate ledger in your project notes. These are records you maintain, not values LaunchBuddy discovers automatically.
 

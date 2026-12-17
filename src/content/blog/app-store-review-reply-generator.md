@@ -345,7 +345,7 @@ LaunchBuddy combines project and release management for iOS developers with an A
 
 With LaunchBuddy Pro, you can:
 
-- Read and reply to App Store reviews without opening App Store Connect in a browser
+- Reply to App Store reviews without opening App Store Connect in a browser (reading them is free)
 - Draft AI review replies using your app context
 - Turn one-star feedback into a backlog task
 - Keep tasks organized by app and release

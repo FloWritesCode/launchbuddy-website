@@ -4,7 +4,7 @@ description: "Compare LaunchBuddy Free and Pro limits, pricing, checklists, App 
 pubDate: 2026-08-11
 ---
 
-**Choose LaunchBuddy Free if you manage no more than two apps and two releases, can work within the project-note limit, and need only the default submission checklists. Choose Pro when you need unlimited apps, releases, or notes; custom checklists; App Store Connect tools; LaunchBuddy AI; ASO experiments; or supported write actions.**
+**Choose LaunchBuddy Free if you manage one app with no more than two releases, can work within the project-note limit, and need only the default submission checklists. Choose Pro when you need unlimited apps, releases, or notes; custom checklists; review replies, full analytics, or release-note uploads; LaunchBuddy AI; ASO experiments; or supported write actions.**
 
 As of August 11, 2026, the [LaunchBuddy plan comparison](/#pricing) lists Pro at **$2.99 per month or $19.99 per year**. One subscription covers iPhone, iPad, and Mac, although some features are platform-specific.
 
@@ -14,13 +14,13 @@ App Store Connect workflows require API credentials, AI has usage limits, and th
 
 | Area | LaunchBuddy Free | LaunchBuddy Pro |
 | --- | --- | --- |
-| Apps | Up to 2 | Unlimited |
-| Releases | Up to 2 | Unlimited |
+| Apps | 1 | Unlimited |
+| Releases | Up to 2 per app | Unlimited |
 | Project notes | Limited | Unlimited |
 | Release planning and taskboards | Included | Included |
 | Submission checklists | Default checklists | Default and custom checklists |
 | iCloud sync | Included | Included |
-| App Store Connect features | Not included | Reviews, downloads, revenue and subscription metrics, release-note upload, and review-to-task with API credentials |
+| App Store Connect features | Reading reviews and a 7-day analytics preview with API credentials | Reviews and replies, full downloads, revenue and subscription metrics, release-note upload, and review-to-task with API credentials |
 | LaunchBuddy AI | Not included | App-aware chat, idea chat, editable artifacts, playbooks, and approval-gated actions; usage limits apply |
 | ASO experiments | Not included | Included |
 | Widgets | Read app, task, and release views | Reads plus task completion |
@@ -42,9 +42,9 @@ Within its limits, Free supports a complete release-planning workflow:
 - Run the localhost-only LaunchBuddy MCP server on macOS and use its read tools.
 - View the status of automation approvals.
 
-That is enough to build a repeatable [iOS app release management workflow](/blog/ios-app-release-management/) for a small portfolio. You can define a release, separate committed work from backlog ideas, apply the default checks, and follow progress from iPhone, iPad, or Mac without buying Pro.
+That is enough to build a repeatable [iOS app release management workflow](/blog/ios-app-release-management/) for a single app. You can define a release, separate committed work from backlog ideas, apply the default checks, and follow progress from iPhone, iPad, or Mac without buying Pro.
 
-The boundaries matter. Free supports two apps, two releases, and limited project notes. It does not include custom checklists, App Store Connect features, LaunchBuddy AI, ASO experiments, or write actions from widgets, Shortcuts, and MCP.
+The boundaries matter. Free supports one app, two releases per app, and limited project notes. With App Store Connect API credentials, it can read reviews and show a 7-day headline analytics preview. It does not include custom checklists, review replies, full analytics, release-note uploads, LaunchBuddy AI, ASO experiments, or write actions from widgets, Shortcuts, and MCP. If you installed LaunchBuddy before version 7.5, you keep the earlier free plan.
 
 ## What Pro adds—and what each feature requires
 
@@ -61,10 +61,10 @@ Custom checklists are useful when an app repeatedly needs checks that a general 
 
 ### App Store Connect features
 
-With **LaunchBuddy Pro and App Store Connect API credentials**, you can use:
+With **App Store Connect API credentials**, Free can read App Store reviews and show a 7-day headline analytics preview. With **LaunchBuddy Pro and those credentials**, you can use:
 
-- The App Store reviews inbox and reply workflow
-- Downloads, revenue, and subscription metrics from App Store Connect
+- Replies to App Store reviews
+- Full downloads, revenue, and subscription metrics from App Store Connect, across every time range
 - Release-note uploads after the copy is approved
 - Review-to-task conversion
 
@@ -143,7 +143,7 @@ Current work:
 - AI-assisted drafts from completed release tasks
 ```
 
-**Choose Pro if those connected actions are part of the workflow.** Custom checklists, App Store Connect features, and LaunchBuddy AI are Pro capabilities. The App Store Connect items also require API credentials.
+**Choose Pro if those connected actions are part of the workflow.** Custom checklists, full analytics, release-note uploads, and LaunchBuddy AI are Pro capabilities. The App Store Connect items also require API credentials.
 
 Pro does not become mandatory merely because the app has shipped before. If the work still needs only release planning, default checklists, and iCloud sync, Free may be sufficient until the release limit becomes a blocker. Upgrade based on the required action, not the age of the app.
 
@@ -170,7 +170,7 @@ Portfolio:
 - New utility: validated idea
 
 Needs:
-- More than two managed apps and releases
+- More than one managed app and two releases
 - Separate notes and backlogs per app
 - Custom submission checks for different risks
 - Reviews and selected metrics near each app's plan
@@ -184,9 +184,9 @@ Pro supports a larger portfolio, but it does not prioritize apps, provide real-t
 
 Use this sequence when Free starts to feel constrained:
 
-1. **Did you hit a documented limit?** More than two apps or releases, or the need for unlimited project notes, is a direct capacity trigger.
+1. **Did you hit a documented limit?** More than one app or two releases, or the need for unlimited project notes, is a direct capacity trigger.
 2. **Do you need a custom checklist repeatedly?** A one-off extra task can stay a task. A stable, app-specific release process is a stronger reason for a reusable custom checklist.
-3. **Is the missing action part of App Store Connect integration?** Reviews, selected analytics, review-to-task, and release-note upload require both Pro and API credentials.
+3. **Is the missing action part of App Store Connect integration?** Reading reviews and the 7-day analytics preview need only API credentials; review replies, full analytics, review-to-task, and release-note upload require both Pro and API credentials.
 4. **Will you use AI or a supported write action now?** Pro unlocks these capabilities. AI usage limits still apply, and AI, Shortcut, Siri, and MCP writes retain their documented approval boundaries.
 5. **Is the limitation actually outside LaunchBuddy?** Pro will not add binary upload, autonomous submission, CI, team roles, or direct GitHub, Jira, Linear, or Slack integrations.
 

@@ -1,7 +1,7 @@
 ---
 import ShipCTA from './ShipCTA.astro';
 import {
-  FREE_TIER_APPS,
+  FREE_TIER_APPS_LABEL,
   PRO_MONTHLY_PRICE,
   VSL_DURATION_LABEL,
   VSL_TITLE,
@@ -56,7 +56,7 @@ const watchUrl = `https://www.youtube.com/watch?v=${VSL_YOUTUBE_ID}`;
       <div class="vsl__end">
         <p class="vsl__end-title">Ready to ship without the chaos?</p>
         <ShipCTA size="md" />
-        <p class="vsl__end-meta">Free for {FREE_TIER_APPS} apps · Pro from {PRO_MONTHLY_PRICE}/mo</p>
+        <p class="vsl__end-meta">Free for {FREE_TIER_APPS_LABEL} · Pro from {PRO_MONTHLY_PRICE}/mo</p>
         <button type="button" class="vsl__replay" data-vsl-replay>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M5.07 15a7 7 0 1 0 1.6-7.3L4 9"></path>

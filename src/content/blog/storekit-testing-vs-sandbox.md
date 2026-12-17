@@ -226,7 +226,7 @@ Don't place passwords, full Sandbox account addresses, private keys, payment det
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can organize this ladder as version-scoped tasks; Pro users can turn it into a custom reusable checklist. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its two-app, two-release, and limited-notes limits. Pro also adds unlimited apps, releases, and project notes.
+LaunchBuddy can organize this ladder as version-scoped tasks; Pro users can turn it into a custom reusable checklist. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app, two-release, and limited-notes limits. Pro also adds unlimited apps, releases, and project notes.
 
 LaunchBuddy doesn't create StoreKit configurations, configure In-App Purchases, manage Sandbox Apple Accounts, run purchase tests, inspect transactions, validate entitlements, receive App Store Server Notifications, or prove that a test passed. Xcode, App Store Connect, StoreKit, and your app or server remain authoritative.
 

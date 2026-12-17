@@ -182,7 +182,7 @@ The [App Store agreements status guide](/blog/app-store-agreements-status-meanin
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep renewal follow-up in app or release tasks and project notes. Its reusable checklists are designed for App Store submissions; with Pro, a developer can adapt a custom checklist to include the membership checks relevant to a release. Release planning, taskboards, default submission checklists, and private iCloud sync are available on the Free plan within its limit of two apps and two releases. Pro adds unlimited apps and releases plus custom checklists.
+LaunchBuddy can keep renewal follow-up in app or release tasks and project notes. Its reusable checklists are designed for App Store submissions; with Pro, a developer can adapt a custom checklist to include the membership checks relevant to a release. Release planning, taskboards, default submission checklists, and private iCloud sync are available on the Free plan. Pro adds unlimited apps and releases plus custom checklists.
 
 LaunchBuddy doesn't read the Apple Developer membership expiration date, renew the membership, manage the payment method, accept agreements, inspect certificates, or verify storefront and In-App Purchase availability. Its App Store Connect features don't change those boundaries. During an expired membership, Apple's own page also says the App Store Connect API is unavailable, so an integration isn't proof of recovery.
 

@@ -273,7 +273,7 @@ Production
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can keep each experience's domain, card, review, code-placement, Maps, and live-verification tasks attached to the app version. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its two-app and two-release limits. Pro adds reusable custom checklists.
+LaunchBuddy can keep each experience's domain, card, review, code-placement, Maps, and live-verification tasks attached to the app version. Release planning, taskboards, and default App Store submission checklists are available on the Free plan within its one-app and two-release limits. Pro adds reusable custom checklists.
 
 LaunchBuddy doesn't create an App Clip, edit entitlements or AASA files, configure advanced experiences, associate places, generate App Clip Codes, inspect an advanced experience's review state, deactivate an experience, or verify a scan. Keep Xcode, your server, App Store Connect, the physical deployment, and the released device result authoritative. Use LaunchBuddy for the surrounding plan and evidence, then run the broader [App Store Connect release checklist](/blog/app-store-connect-release-checklist/) before submission.
 

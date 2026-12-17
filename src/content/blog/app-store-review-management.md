@@ -242,7 +242,7 @@ The time box is a constraint, not a service-level promise. Expand it during an i
 
 ![LaunchBuddy Customer Reviews inbox with ratings, locales, and replied status](/screenshots/launchbuddy/customer-reviews.jpg)
 
-LaunchBuddy is an App Store Connect companion for project and release management, not a replacement for Apple's systems. With LaunchBuddy Pro and App Store Connect API credentials, its reviews inbox lets you read and reply to reviews on iPhone, iPad, and Mac. Its review-to-task workflow can turn a review into a structured backlog task with details, type, estimate, and priority.
+LaunchBuddy is an App Store Connect companion for project and release management, not a replacement for Apple's systems. With App Store Connect API credentials, its reviews inbox lets you read reviews on iPhone, iPad, and Mac. With LaunchBuddy Pro, you can also reply, and its review-to-task workflow can turn a review into a structured backlog task with details, type, estimate, and priority.
 
 Keep the customer and product queues distinct:
 
@@ -253,7 +253,7 @@ Product queue: bugs and candidates awaiting investigation or release
 
 AI reply drafts are editable, and AI write actions pause for approval before they are sent or applied. Verify every proposed response and task against the live product state.
 
-The App Store Connect integration requires an API key and Pro. Core LaunchBuddy tasks and default submission checklists don't require that connection. Use the [App Store Connect API key setup guide](/blog/app-store-connect-api-key/) if you choose to connect Apple data.
+The App Store Connect integration requires an API key, and replies and review-to-task require Pro. Core LaunchBuddy tasks and default submission checklists don't require that connection. Use the [App Store Connect API key setup guide](/blog/app-store-connect-api-key/) if you choose to connect Apple data.
 
 ## Frequently asked questions
 
