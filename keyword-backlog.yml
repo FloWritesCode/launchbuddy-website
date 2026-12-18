@@ -3688,7 +3688,8 @@ backlog:
     cluster: "release-quality"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-compatible-device-testing-checklist/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/ios-app-launch-checklist.md", "src/content/blog/testflight-release-management.md", "src/content/blog/iphone-app-apple-silicon-mac.md"]
