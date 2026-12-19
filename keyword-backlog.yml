@@ -3702,7 +3702,8 @@ backlog:
     cluster: "app-compliance"
     intent: "checklist"
     priority: "P1"
-    status: "approved"
+    status: "published"
+    published_url: "https://launchbuddy.app/blog/app-store-digital-goods-services-questionnaire/"
     confidence: "high"
     overlap: "medium"
     related_existing_posts: ["src/content/blog/in-app-purchase-types.md", "src/content/blog/ios-alternative-distribution-release-checklist.md", "src/content/blog/app-store-connect-release-checklist.md"]
