@@ -1,10 +1,10 @@
 version: 1
-researched_at: "2026-12-14"
+researched_at: "2026-12-21"
 market: "English-language web search"
 status: "healthy"
 
 methodology:
-  - "Compared candidate topics against all 169 indexable posts in src/content/blog."
+  - "Compared candidate topics against all 176 indexable posts in src/content/blog."
   - "Used current Google result language, Apple documentation terminology, competitor positioning, and LaunchBuddy product fit."
   - "Priorities are qualitative. They do not claim exact search volume or keyword difficulty."
   - "Before drafting, recheck the live search results and reject topics whose intent is already satisfied by an existing LaunchBuddy article."
@@ -454,6 +454,18 @@ research_sources:
     url: "https://developer.apple.com/app-store/subscriptions/"
   - name: "Apple: Distributing reader apps with a link to your website"
     url: "https://developer.apple.com/support/reader-apps/"
+  - name: "Ascelerate"
+    url: "https://ascelerate.app/"
+  - name: "ShipZen"
+    url: "https://shipzen.app/"
+  - name: "Apple: App Store Small Business Program"
+    url: "https://developer.apple.com/app-store/small-business-program/"
+  - name: "Apple: Manage Korea compliance information"
+    url: "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-korea-compliance-information/"
+  - name: "Apple: Configuring background execution modes"
+    url: "https://developer.apple.com/documentation/xcode/configuring-background-execution-modes"
+  - name: "Apple: Protecting user privacy in HealthKit"
+    url: "https://developer.apple.com/documentation/healthkit/protecting-user-privacy"
 
 existing_primary_targets:
   - keyword: "AI release notes for iOS apps"
@@ -963,6 +975,27 @@ existing_primary_targets:
   - keyword: "App Store outdated app removal notice"
     file: "src/content/blog/app-store-outdated-app-removal-notice.md"
     intent: "troubleshooting"
+  - keyword: "LaunchBuddy vs ShipWhenReady"
+    file: "src/content/blog/launchbuddy-vs-shipwhenready.md"
+    intent: "comparison"
+  - keyword: "respond to App Store app removal"
+    file: "src/content/blog/respond-to-app-store-app-removal.md"
+    intent: "troubleshooting"
+  - keyword: "App Store Kids Category requirements"
+    file: "src/content/blog/app-store-kids-category-requirements.md"
+    intent: "checklist"
+  - keyword: "App Store compatible device testing checklist"
+    file: "src/content/blog/app-store-compatible-device-testing-checklist.md"
+    intent: "checklist"
+  - keyword: "App Store Digital Goods and Services questionnaire"
+    file: "src/content/blog/app-store-digital-goods-services-questionnaire.md"
+    intent: "checklist"
+  - keyword: "App Store Guideline 2.1 app completeness rejection"
+    file: "src/content/blog/app-store-guideline-2-1-app-completeness-rejection.md"
+    intent: "troubleshooting"
+  - keyword: "App Store Bug Fix Submission"
+    file: "src/content/blog/app-store-bug-fix-submission.md"
+    intent: "troubleshooting"
 
 excluded_due_to_overlap:
   - keyword: "App Store Sales and Trends"
@@ -1225,6 +1258,12 @@ excluded_due_to_overlap:
     reason: "The published App Store Connect help guide already owns ongoing-submission replies and evidence, while approved kw-193 owns the distinct pre-submission one-on-one appointment. A call-request page would be a narrow escalation step between those two intents."
   - keyword: "App Store Guideline 3.1.1 In-App Purchase rejection"
     reason: "The broad phrase combines payment-method policy, regional exceptions, StoreKit implementation, product availability, submission, and review evidence. Existing monetization guides plus kw-188 and kw-194 own the actionable workflows, while a generic rejection page would require legal and technical conclusions LaunchBuddy cannot verify."
+  - keyword: "App Store Guideline 2.3.1 inaccurate metadata rejection"
+    reason: "The published metadata-management, App Review notes, and App Store Connect help guides already own claim-to-build accuracy, specific Notes for Review, metadata-only correction, and same-build resubmission, while approved kw-195 owns the newly separated hidden-feature branch. A guideline-number page would recombine those existing intents."
+  - keyword: "App Store Guideline 5.2 intellectual property rejection"
+    reason: "Approved kw-168 already owns the third-party-content, permission-evidence, territory, and release-impact inventory, while approved kw-180 owns the distinct copycat and impersonation branch. A rejection page would repeat the same prove-rights-or-remove decision without a separate LaunchBuddy workflow."
+  - keyword: "App Store Guideline 2.5.1 public API rejection"
+    reason: "Current intent requires locating private symbols in code and dependencies, replacing deprecated frameworks, rebuilding, and rescanning the binary. LaunchBuddy cannot inspect code, SDKs, APIs, or binaries, so a task-tracking wrapper would add weak original value beyond Apple's rule and engineering diagnostics."
 
 backlog:
   - id: "kw-005"
@@ -3854,3 +3893,94 @@ backlog:
     related_existing_posts: ["src/content/blog/app-review-notes.md", "src/content/blog/app-store-connect-app-record.md", "src/content/blog/ios-alternative-distribution-release-checklist.md"]
     product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
     angle: "Establish reader-app eligibility before implementation, then coordinate the per-bundle-ID entitlement request, In-App Purchase boundary, entitlement and Info.plist values, static regional URLs, required browser handoff and modal sheet, screenshots, website verification, and review packet while requiring a live regional-policy check and stating that LaunchBuddy cannot request or validate the entitlement."
+
+  - id: "kw-200"
+    keyword: "LaunchBuddy vs Ascelerate"
+    proposed_slug: "launchbuddy-vs-ascelerate"
+    cluster: "comparisons"
+    intent: "comparison"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/launchbuddy-vs-app-store-connect.md", "src/content/blog/launchbuddy-vs-helm.md", "src/content/blog/launchbuddy-vs-forgeasc.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists", "iCloud sync", "Approval-gated AI actions"]
+    angle: "Compare LaunchBuddy's version-scoped planning, reusable checks, private iCloud project data, and approval-gated actions with Ascelerate's first-party-described metadata, asset, archive, upload, TestFlight, submission, and scripted Mac-helper workflows; use one release to expose planning-versus-execution and mobile-to-Mac handoff boundaries, and recheck beta availability, plans, and capabilities before drafting."
+
+  - id: "kw-201"
+    keyword: "LaunchBuddy vs ShipZen"
+    proposed_slug: "launchbuddy-vs-shipzen"
+    cluster: "comparisons"
+    intent: "comparison"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-connect-alternatives.md", "src/content/blog/launchbuddy-vs-helm.md", "src/content/blog/launchbuddy-vs-forgeasc.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists", "ASO experiments", "Automation approvals"]
+    angle: "Compare LaunchBuddy's app-and-version task planning, reusable checklists, experiment records, and shared proposal queue with ShipZen's first-party-described Mac workspace for metadata diffs, validation, TestFlight, reviews, reports, regional pricing, and confirmed external MCP writes; test one localized update and revalidate both products' live plans and boundaries before drafting."
+
+  - id: "kw-202"
+    keyword: "App Store Small Business Program"
+    proposed_slug: "app-store-small-business-program"
+    cluster: "account-management"
+    intent: "checklist"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "low"
+    related_existing_posts: ["src/content/blog/indie-app-portfolio-management.md", "src/content/blog/app-store-connect-analytics.md", "src/content/blog/app-store-agreements-status-meanings.md"]
+    product_features: ["App portfolio", "App Store Connect analytics dashboard", "Release planning and taskboards"]
+    angle: "Build a portfolio-level enrollment record that separates Apple's prior-year and current-year proceeds tests, associated developer accounts, transferred-app attribution, Account Holder ownership, enrollment evidence, threshold monitoring, and requalification timing; reconcile decisions against Apple's finalized financial records rather than LaunchBuddy's analytics and avoid tax, legal, or guaranteed-savings claims."
+
+  - id: "kw-203"
+    keyword: "App Store Korea compliance information"
+    proposed_slug: "app-store-korea-compliance-information"
+    cluster: "app-compliance"
+    intent: "checklist"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-connect-compliance-review.md", "src/content/blog/app-store-dsa-trader-status.md", "src/content/blog/app-store-agreements-status-meanings.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Give South Korea-based developers an account-level evidence and verification checklist for individual-versus-organization fields, public contact details, BRN reuse from the Paid Apps Agreement, Account Holder or Admin ownership, code and manual-verification paths, and portfolio-wide storefront checks; keep sensitive documents outside LaunchBuddy and require qualified local advice."
+
+  - id: "kw-204"
+    keyword: "App Store Guideline 1.4.1 medical app rejection"
+    proposed_slug: "app-store-guideline-1-4-1-medical-app-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-regulated-medical-device-status.md", "src/content/blog/app-review-notes.md", "src/content/blog/app-store-guideline-2-1-app-completeness-rejection.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists", "App portfolio"]
+    angle: "Separate Apple's App Review concern about medical accuracy and physical harm from the App Store Connect regulated-device declaration, then map every diagnosis, treatment, measurement, dosage, and health-information claim to methodology, validation, source, doctor reminder, regulatory evidence, responsible owner, and reviewer path; require qualified medical and regulatory review and state that LaunchBuddy cannot validate claims or certify safety."
+
+  - id: "kw-205"
+    keyword: "App Store Guideline 2.5.4 background modes rejection"
+    proposed_slug: "app-store-guideline-2-5-4-background-modes-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-review-notes.md", "src/content/blog/app-store-compatible-device-testing-checklist.md", "src/content/blog/app-store-connect-help.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Turn each shipped UIBackgroundModes value into a feature, intended-purpose, start-and-stop behavior, real-device test, and reviewer-access row; remove unused declarations or coordinate a new build and exact App Review path for legitimate audio, location, task, notification, accessory, Bluetooth, or other modes while stating that LaunchBuddy cannot inspect Info.plist, entitlements, or runtime behavior."
+
+  - id: "kw-206"
+    keyword: "App Store Guideline 5.1.3 health data rejection"
+    proposed_slug: "app-store-guideline-5-1-3-health-data-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-purpose-string-requirements.md", "src/content/blog/app-store-regulated-medical-device-status.md", "src/content/blog/app-store-account-deletion-requirements.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Create a health-data flow and review-evidence matrix covering each HealthKit or research data type, read or write purpose, destination, third party, consent, advertising boundary, storage location, accuracy owner, research approval, and reviewer test; separate privacy handling from kw-204's medical-claim accuracy and state that LaunchBuddy cannot inspect code, network traffic, HealthKit data, or legal compliance."
