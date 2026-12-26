@@ -3866,9 +3866,10 @@ backlog:
     cluster: "monetization"
     intent: "how-to"
     priority: "P1"
-    status: "approved"
+    status: "rejected"
+    rejection_reason: "Substantially the same search intent is already satisfied by src/content/blog/app-store-subscription-groups.md, which covers group and level design, permanent product IDs, duration, price, availability, localization, StoreKit entitlement handling, local and Sandbox testing, the first-subscription app-version dependency, review packaging, post-submission verification, and LaunchBuddy's planning-only boundary."
     confidence: "high"
-    overlap: "medium"
+    overlap: "high"
     related_existing_posts: ["src/content/blog/app-store-subscription-groups.md", "src/content/blog/submit-in-app-purchase-for-review.md", "src/content/blog/test-subscriptions-in-app-purchases-testflight.md"]
     product_features: ["Release planning and taskboards", "App Store submission checklists", "App Store Connect analytics dashboard"]
     angle: "Own the end-to-end setup handoff: choose the subscription group and levels, freeze product identifiers, configure duration, price, availability, and localization, implement StoreKit, preserve Sandbox evidence, satisfy the first-subscription app-version dependency, and verify the submitted packet without claiming LaunchBuddy configures subscriptions or validates entitlements."
