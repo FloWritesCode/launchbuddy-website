@@ -1,10 +1,10 @@
 version: 1
-researched_at: "2026-12-21"
+researched_at: "2026-12-28"
 market: "English-language web search"
 status: "healthy"
 
 methodology:
-  - "Compared candidate topics against all 176 indexable posts in src/content/blog."
+  - "Compared candidate topics against all 182 indexable posts in src/content/blog."
   - "Used current Google result language, Apple documentation terminology, competitor positioning, and LaunchBuddy product fit."
   - "Priorities are qualitative. They do not claim exact search volume or keyword difficulty."
   - "Before drafting, recheck the live search results and reject topics whose intent is already satisfied by an existing LaunchBuddy article."
@@ -404,6 +404,10 @@ research_sources:
     url: "https://developer.apple.com/help/account/membership/updating-your-account-information/"
   - name: "Apple: App Review Guidelines"
     url: "https://developer.apple.com/app-store/review/guidelines/"
+  - name: "Apple: App Privacy Details"
+    url: "https://developer.apple.com/app-store/app-privacy-details/"
+  - name: "Apple: Mini Apps Partner Program"
+    url: "https://developer.apple.com/programs/mini-apps-partner/"
   - name: "Apple: Strengthening App Review Guidelines for user-generated content"
     url: "https://developer.apple.com/news/?id=vvzx6cul"
   - name: "Apple: Offering account deletion in your app"
@@ -996,6 +1000,24 @@ existing_primary_targets:
   - keyword: "App Store Bug Fix Submission"
     file: "src/content/blog/app-store-bug-fix-submission.md"
     intent: "troubleshooting"
+  - keyword: "LaunchBuddy vs Releaser"
+    file: "src/content/blog/launchbuddy-vs-releaser.md"
+    intent: "comparison"
+  - keyword: "App Review appeal"
+    file: "src/content/blog/app-review-appeal.md"
+    intent: "how-to"
+  - keyword: "App Store submission Unresolved Issues"
+    file: "src/content/blog/app-store-submission-unresolved-issues.md"
+    intent: "troubleshooting"
+  - keyword: "App Store Guideline 2.5.19 hidden features rejection"
+    file: "src/content/blog/app-store-guideline-2-5-19-hidden-features-rejection.md"
+    intent: "troubleshooting"
+  - keyword: "iOS Declared Age Range API release checklist"
+    file: "src/content/blog/ios-declared-age-range-api-release-checklist.md"
+    intent: "checklist"
+  - keyword: "App Store Guideline 3.1.2 subscription rejection"
+    file: "src/content/blog/app-store-guideline-3-1-2-subscription-rejection.md"
+    intent: "troubleshooting"
 
 excluded_due_to_overlap:
   - keyword: "App Store Sales and Trends"
@@ -1089,7 +1111,7 @@ excluded_due_to_overlap:
   - keyword: "TestFlight tester groups best practices"
     reason: "The published TestFlight release-management guide already separates internal and external groups, and the approved public-link criteria and automatic-distribution entries own the two distinct group-configuration decisions."
   - keyword: "App Store rejection appeal process"
-    reason: "The published App Store Connect help guide already classifies metadata, information-request, and binary issues; gives an evidence-based App Review reply workflow; and explains when a factual misunderstanding may need escalation."
+    reason: "The published App Review appeal guide now owns the reply-first escalation decision, guideline-by-guideline evidence packet, one-appeal boundary, and App Review Board outcome tracking. This phrase is a minor variation of that dedicated article."
   - keyword: "App Store export compliance checklist"
     reason: "The published App Store Connect help and TestFlight release-management guides already cover the Missing Compliance decision point. Search results expect encryption and Info.plist advice that LaunchBuddy cannot verify, so a separate product-led article would add weak original value."
   - keyword: "App Store availability checklist"
@@ -1115,7 +1137,7 @@ excluded_due_to_overlap:
   - keyword: "TestFlight delete testers"
     reason: "The published TestFlight release-management and public-link-criteria guides already own tester cohort setup, recruitment boundaries, stopping rules, and release handoff. The delete control alone does not support a distinct product-led article."
   - keyword: "App Store unresolved issues"
-    reason: "The published App Store Connect help and draft-submissions guides already cover rejection diagnosis, replies, item-level submissions, and resubmission state, while kw-078 owns the distinct cancel-or-continue decision."
+    reason: "The published App Store submission Unresolved Issues guide now owns Accepted-versus-Rejected item mapping, blocked accepted items, edit-and-resubmit versus remove-and-continue choices, and dependency preservation. The broad phrase is a minor variation of that dedicated article."
   - keyword: "In-App Purchase review screenshot"
     reason: "This is one required field inside the In-App Purchase review packet reserved by kw-093. A field-only article would be a minor variation and would overlap the published App Review notes guide."
   - keyword: "App Store tax category"
@@ -1264,6 +1286,12 @@ excluded_due_to_overlap:
     reason: "Approved kw-168 already owns the third-party-content, permission-evidence, territory, and release-impact inventory, while approved kw-180 owns the distinct copycat and impersonation branch. A rejection page would repeat the same prove-rights-or-remove decision without a separate LaunchBuddy workflow."
   - keyword: "App Store Guideline 2.5.1 public API rejection"
     reason: "Current intent requires locating private symbols in code and dependencies, replacing deprecated frameworks, rebuilding, and rescanning the binary. LaunchBuddy cannot inspect code, SDKs, APIs, or binaries, so a task-tracking wrapper would add weak original value beyond Apple's rule and engineering diagnostics."
+  - keyword: "App Store privacy questionnaire"
+    reason: "The published metadata-management, release-checklist, and purpose-string guides already own release-scoped disclosure review, while a complete answer requires inspecting first- and third-party data flows, SDK privacy manifests, and runtime tracking that LaunchBuddy cannot verify. The accepted Guideline 5.1.2 candidate owns the distinct rejection-recovery path for a tracking or disclosure mismatch."
+  - keyword: "App Review hardware demo video"
+    reason: "The published App Review notes and compatible-device testing guides already own hardware dependencies, reviewer access paths, physical-device evidence, and build-specific verification. A video-only page would split one evidence packet into a narrow format variation."
+  - keyword: "App Store Guideline 5.6.1 custom review prompt rejection"
+    reason: "The accepted Guideline 5.6.3 discovery-fraud candidate owns the higher-risk filtered, incentivized, or manipulative review path, while the published review-management guide owns respectful customer-review handling. A separate StoreKit prompt implementation article would require code-level advice LaunchBuddy cannot verify and would add limited product-led value."
 
 backlog:
   - id: "kw-005"
@@ -3991,3 +4019,81 @@ backlog:
     related_existing_posts: ["src/content/blog/app-store-purpose-string-requirements.md", "src/content/blog/app-store-regulated-medical-device-status.md", "src/content/blog/app-store-account-deletion-requirements.md"]
     product_features: ["Release planning and taskboards", "App Store submission checklists"]
     angle: "Create a health-data flow and review-evidence matrix covering each HealthKit or research data type, read or write purpose, destination, third party, consent, advertising boundary, storage location, accuracy owner, research approval, and reviewer test; separate privacy handling from kw-204's medical-claim accuracy and state that LaunchBuddy cannot inspect code, network traffic, HealthKit data, or legal compliance."
+
+  - id: "kw-207"
+    keyword: "App Store Guideline 2.2 beta testing rejection"
+    proposed_slug: "app-store-guideline-2-2-beta-testing-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/testflight-release-management.md", "src/content/blog/testflight-beta-app-review.md", "src/content/blog/app-store-guideline-2-1-app-completeness-rejection.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists"]
+    angle: "Separate a finished App Store release from a demo, trial, or beta that belongs in TestFlight; inventory pre-release wording, placeholder or gated features, debug surfaces, tester compensation, and significant beta changes, then route each issue to metadata, build, TestFlight, or reviewer-reply tasks without claiming LaunchBuddy inspects the binary or guarantees approval."
+
+  - id: "kw-208"
+    keyword: "App Store Guideline 2.3.2 In-App Purchase metadata rejection"
+    proposed_slug: "app-store-guideline-2-3-2-in-app-purchase-metadata-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-metadata-management.md", "src/content/blog/promoted-in-app-purchases.md", "src/content/blog/app-store-screenshot-requirements.md"]
+    product_features: ["Release planning and taskboards", "App Store submission checklists", "ASO experiments"]
+    angle: "Audit every paid feature shown in the description, screenshots, and previews for an explicit additional-purchase disclosure, then separately verify public-facing promoted-purchase names, images, descriptions, and launch handling; record the exact metadata-only or new-build correction and reviewer evidence without claiming LaunchBuddy edits App Store metadata or validates StoreKit."
+
+  - id: "kw-209"
+    keyword: "App Store Guideline 4.7 mini apps rejection"
+    proposed_slug: "app-store-guideline-4-7-mini-apps-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-user-generated-content-requirements.md", "src/content/blog/ios-declared-age-range-api-release-checklist.md", "src/content/blog/app-store-digital-goods-services-questionnaire.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Build a hosted-software inventory for mini apps, mini games, streaming games, chatbots, plug-ins, or emulator downloads, then map each item to moderation and payment rules, approved native-API access, per-instance data consent, universal-link indexing, age restrictions, and reviewer paths; state that LaunchBuddy cannot inspect hosted code, determine legal eligibility, or enroll an app in Apple's partner program."
+
+  - id: "kw-210"
+    keyword: "App Store Guideline 5.1.2 data use and sharing rejection"
+    proposed_slug: "app-store-guideline-5-1-2-data-use-sharing-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-purpose-string-requirements.md", "src/content/blog/app-store-metadata-management.md", "src/content/blog/app-store-account-deletion-requirements.md"]
+    product_features: ["App portfolio", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Turn a 5.1.2 message into a data-flow reconciliation across the submitted build, third-party SDKs, App Privacy answers, tracking purposes, consent timing, ATT prompt path, and reviewer evidence; distinguish a disclosure correction from code or SDK work and require qualified privacy review because LaunchBuddy cannot inspect network traffic, manifests, SDK behavior, or legal compliance."
+
+  - id: "kw-211"
+    keyword: "App Store Guideline 5.6.3 discovery fraud rejection"
+    proposed_slug: "app-store-guideline-5-6-3-discovery-fraud-rejection"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P2"
+    status: "approved"
+    confidence: "medium"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-review-management.md", "src/content/blog/app-store-review-summaries.md", "src/content/blog/aso-experiment-tracker.md"]
+    product_features: ["App Store reviews inbox", "ASO experiments", "Release planning and taskboards", "App Store submission checklists"]
+    angle: "Inventory every rating prompt, review gate, incentive, acquisition campaign, referral, agency, and ranking service to separate legitimate advertising and neutral experiments from paid, filtered, fake, or coerced discovery signals; stop the implicated path, preserve factual remediation evidence, and track the reply or appeal without claiming LaunchBuddy detects fraud or can restore an account."
+
+  - id: "kw-212"
+    keyword: "App Store Guideline 5.6.4 app quality notice"
+    proposed_slug: "app-store-guideline-5-6-4-app-quality-notice"
+    cluster: "app-review"
+    intent: "troubleshooting"
+    priority: "P1"
+    status: "approved"
+    confidence: "high"
+    overlap: "medium"
+    related_existing_posts: ["src/content/blog/app-store-review-management.md", "src/content/blog/app-store-connect-analytics.md", "src/content/blog/ios-hotfix-release-process.md"]
+    product_features: ["App Store reviews inbox", "App Store Connect analytics dashboard", "Review-to-task", "Release planning and taskboards"]
+    angle: "Build an evidence-based response from the exact Apple notice, affected apps and regions, recurring negative-review themes, refund or purchase complaints in Apple's authoritative records, customer-support failures, and completed versus planned fixes; route verified issues into stabilization releases and follow-up checks without inventing a safe complaint or refund threshold or promising account restoration."
