@@ -1,0 +1,74 @@
+[
+  {
+    "id": 6758015510,
+    "name": "StoreBuddy: Screenshot for ASC",
+    "developer": "Florian Schweizer",
+    "genre": "Developer Tools",
+    "platform": "mac",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/4c/6b/034c6b71-cdb8-93cb-f7db-84e7c8818391/StoreBuddy-0-0-85-220-0-6-0-2x-sRGB.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/storebuddy-screenshot-for-asc/id6758015510"
+  },
+  {
+    "id": 6751171285,
+    "name": "Ekho: Post to Image Maker",
+    "developer": "Florian Schweizer",
+    "genre": "Business",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/55/940655b6-3f70-b938-662e-ee6a9d657d0f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/ekho-post-to-image-maker/id6751171285"
+  },
+  {
+    "id": 6745733022,
+    "name": "Paced Box Breathing Coach",
+    "developer": "Florian Schweizer",
+    "genre": "Health & Fitness",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/2b/5b/742b5bbf-b32c-9176-67d5-d1c8bd801d8d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/paced-box-breathing-coach/id6745733022"
+  },
+  {
+    "id": 6739070492,
+    "name": "Health Wrapped - Yearly Review",
+    "developer": "Florian Schweizer",
+    "genre": "Health & Fitness",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/4b/64/204b644b-1811-3245-e981-a38164fa5e1f/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/health-wrapped-yearly-review/id6739070492"
+  },
+  {
+    "id": 6476065679,
+    "name": "Focus Timer: Visodoro",
+    "developer": "Florian Schweizer",
+    "genre": "Productivity",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/5e/f4/4f5ef487-1422-c3f5-7d87-298f249c4080/AppIcon.lsr/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/focus-timer-visodoro/id6476065679"
+  },
+  {
+    "id": 1625346520,
+    "name": "FrameBuddy - Screenshot Frames",
+    "developer": "Florian Schweizer",
+    "genre": "Developer Tools",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/54/b4/d654b4bf-d5e2-e95a-c3eb-56bde28d1350/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/framebuddy-screenshot-frames/id1625346520"
+  },
+  {
+    "id": 1606596797,
+    "name": "XCLocalizer: Translate SwiftUI",
+    "developer": "Florian Schweizer",
+    "genre": "Developer Tools",
+    "platform": "mac",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b8/ab/64/b8ab641b-04c8-4a25-f06e-60610559f58e/AppIcon-85-220-4-2x.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/xclocalizer-translate-swiftui/id1606596797"
+  },
+  {
+    "id": 1605782460,
+    "name": "Menu Bar Reminder: Dojo",
+    "developer": "Florian Schweizer",
+    "genre": "Productivity",
+    "platform": "mac",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4b/c8/a5/4bc8a55e-6c0c-585d-ef69-d12898010af4/AppIcon-85-220-4-2x.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/menu-bar-reminder-dojo/id1605782460"
+  }
+]
