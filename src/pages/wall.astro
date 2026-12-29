@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Footer from '../components/Footer.astro';
 import AppStoreBadge from '../components/AppStoreBadge.astro';
 import ShipCTA from '../components/ShipCTA.astro';
+import WallRows from '../components/WallRows.astro';
 import wallApps from '../data/wall.json';
 import '../styles/wall.css';
 import { absoluteUrl, breadcrumbJsonLd } from '../lib/seo';
@@ -23,6 +24,29 @@ const apps = (wallApps as WallApp[]).map((app) => ({
   ...app,
   href: String(app.id) === APP_STORE_ID ? appStoreCampaignUrl(campaignForPath(WALL_PATH)) : app.storeURL,
 }));
+
+// The headline sits between the second and third row. More rows are added as the wall fills up.
+const MIN_ROWS = 4;
+const MAX_ROWS = 10;
+const APPS_PER_ROW = 12;
+const ROWS_ABOVE_HEADLINE = 2;
+/** Icons a row needs so that it still covers very wide screens at the end of its loop. */
+const MIN_ICONS_PER_ROW = 32;
+
+const rowCount = Math.min(
+  apps.length,
+  MAX_ROWS,
+  Math.max(MIN_ROWS, Math.floor(apps.length / APPS_PER_ROW)),
+);
+const rows = Array.from({ length: rowCount }, (_, row) => {
+  const rowApps = apps.filter((_, index) => index % rowCount === row);
+  return {
+    apps: rowApps,
+    movesRight: row % 2 === 0,
+    copies: Math.ceil(MIN_ICONS_PER_ROW / rowApps.length) + 2,
+  };
+});
+const rowGroups = [rows.slice(0, ROWS_ABOVE_HEADLINE), rows.slice(ROWS_ABOVE_HEADLINE)];
 
 const title = 'Wall of Apps: Made by LaunchBuddy Developers';
 const description =
@@ -73,52 +97,23 @@ const steps = [
     ]),
   ]}
 >
-  <section class="max-w-6xl mx-auto px-6 pt-12 md:pt-16 pb-8" aria-labelledby="wall-title">
-    <div class="wall-intro">
-      <span class="section-label">Wall of Apps</span>
-      <h1 id="wall-title" class="section-heading mb-4">
-        Apps shipped by <span class="text-gradient">LaunchBuddy developers</span>
+  <section class="wall" aria-labelledby="wall-title">
+    <WallRows rows={rowGroups[0]} />
+
+    <div class="wall__headline">
+      <h1 id="wall-title">
+        <span>Welcome to the</span>
+        Wall of Apps
       </h1>
-      <p class="section-subheading">
-        Made by indie developers who plan their releases in LaunchBuddy. Find something new, or add
-        an app of your own.
-      </p>
+      <p>Made by indie developers who plan their releases in LaunchBuddy.</p>
+      <a class="wall__join-link" href="#add-your-app">Add your app</a>
     </div>
 
-    {
-      apps.length > 0 ? (
-        <ul class="wall-grid">
-          {apps.map((app, index) => (
-            <li>
-              <a class="wall-app glass-card glass-card--interactive spotlight" href={app.href}>
-                <img
-                  class:list={['wall-app__icon', app.platform === 'mac' && 'wall-app__icon--mac']}
-                  src={app.iconURL}
-                  width="256"
-                  height="256"
-                  alt=""
-                  loading={index < 12 ? 'eager' : 'lazy'}
-                  decoding="async"
-                />
-                <span class="wall-app__text">
-                  <span class="wall-app__name">{app.name}</span>
-                  <span class="wall-app__developer">{app.developer}</span>
-                  <span class="wall-app__genre">
-                    {app.platform === 'mac' ? `Mac · ${app.genre}` : app.genre}
-                  </span>
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <p class="wall-empty glass-card">The first apps are on their way. Yours could be one of them.</p>
-      )
-    }
+    <WallRows rows={rowGroups[1]} />
   </section>
 
   <section class="max-w-6xl mx-auto px-6 section-block--tight" aria-labelledby="wall-join-title">
-    <div class="wall-join glass-card" data-reveal>
+    <div id="add-your-app" class="wall-join glass-card" data-reveal>
       <h2 id="wall-join-title" class="font-display font-bold text-2xl md:text-3xl text-text-primary">
         Put your app on the wall
       </h2>

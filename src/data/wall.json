@@ -1,5 +1,23 @@
 [
   {
+    "id": 6773897818,
+    "name": "Shroom: Mushroom Identifier",
+    "developer": "Florian Schweizer",
+    "genre": "Reference",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/60/cb/1d60cb14-e98f-2f9a-86cf-e2da75f87c85/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/shroom-mushroom-identifier/id6773897818"
+  },
+  {
+    "id": 6761053966,
+    "name": "Bug Identifier: Buzzy Insect",
+    "developer": "Florian Schweizer",
+    "genre": "Reference",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/c8/c6/6cc8c602-42b0-261a-f7d0-ca427f92aa5d/ASIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/bug-identifier-buzzy-insect/id6761053966"
+  },
+  {
     "id": 6758015510,
     "name": "StoreBuddy: Screenshot for ASC",
     "developer": "Florian Schweizer",
@@ -7,6 +25,24 @@
     "platform": "mac",
     "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/4c/6b/034c6b71-cdb8-93cb-f7db-84e7c8818391/StoreBuddy-0-0-85-220-0-6-0-2x-sRGB.png/256x256bb.webp",
     "storeURL": "https://apps.apple.com/us/app/storebuddy-screenshot-for-asc/id6758015510"
+  },
+  {
+    "id": 6755067029,
+    "name": "Journal & Notes: Diary",
+    "developer": "Florian Schweizer",
+    "genre": "Lifestyle",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/cd/d7/8fcdd7bf-c112-5e52-6ba7-efc42bf374a8/AppIcon.lsr/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/journal-notes-diary/id6755067029"
+  },
+  {
+    "id": 6751832367,
+    "name": "Study Timer & Flashcards: Noko",
+    "developer": "Florian Schweizer",
+    "genre": "Education",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/d3/0b/dcd30b46-385b-5957-ddae-78d87633477b/noko_icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/study-timer-flashcards-noko/id6751832367"
   },
   {
     "id": 6751171285,
@@ -18,6 +54,24 @@
     "storeURL": "https://apps.apple.com/us/app/ekho-post-to-image-maker/id6751171285"
   },
   {
+    "id": 6749587825,
+    "name": "Snake Identifier & Collection",
+    "developer": "Florian Schweizer",
+    "genre": "Reference",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/05/b6/9f05b6cd-e8c5-ddb6-2e2a-530c20434f15/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/snake-identifier-collection/id6749587825"
+  },
+  {
+    "id": 6748471911,
+    "name": "Rock Identifier & Collection",
+    "developer": "Florian Schweizer",
+    "genre": "Reference",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/ec/8b/f8ec8b8f-9310-a998-ba11-d988ab0e8d70/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/rock-identifier-collection/id6748471911"
+  },
+  {
     "id": 6745733022,
     "name": "Paced Box Breathing Coach",
     "developer": "Florian Schweizer",
@@ -25,6 +79,15 @@
     "platform": "ios",
     "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/2b/5b/742b5bbf-b32c-9176-67d5-d1c8bd801d8d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
     "storeURL": "https://apps.apple.com/us/app/paced-box-breathing-coach/id6745733022"
+  },
+  {
+    "id": 6743160061,
+    "name": "Fitness Health Streak Widget",
+    "developer": "Florian Schweizer",
+    "genre": "Health & Fitness",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/b7/e5/cbb7e59b-2adc-0d3c-2ad9-9ff2d8bacf7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/fitness-health-streak-widget/id6743160061"
   },
   {
     "id": 6739070492,
@@ -36,6 +99,24 @@
     "storeURL": "https://apps.apple.com/us/app/health-wrapped-yearly-review/id6739070492"
   },
   {
+    "id": 6670275544,
+    "name": "SickDays: Headache Tracker",
+    "developer": "Florian Schweizer",
+    "genre": "Health & Fitness",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/8d/21/2b8d2138-90f5-83fd-9cab-192556a642de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/sickdays-headache-tracker/id6670275544"
+  },
+  {
+    "id": 6478009868,
+    "name": "Intermittent Fasting Widget",
+    "developer": "Florian Schweizer",
+    "genre": "Health & Fitness",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/34/c1/7134c15a-19ed-e58d-7221-e5656443ca19/AppIcon-0-0-1x_U007epad-0-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/intermittent-fasting-widget/id6478009868"
+  },
+  {
     "id": 6476065679,
     "name": "Focus Timer: Visodoro",
     "developer": "Florian Schweizer",
@@ -45,6 +126,15 @@
     "storeURL": "https://apps.apple.com/us/app/focus-timer-visodoro/id6476065679"
   },
   {
+    "id": 6444295290,
+    "name": "Client for DALL-E",
+    "developer": "Florian Schweizer",
+    "genre": "Graphics & Design",
+    "platform": "mac",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/f9/ab/e8/f9abe8b6-331a-6690-15ae-563dcf3a37db/AppIcon-85-220-4-2x-P3.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/client-for-dall-e/id6444295290"
+  },
+  {
     "id": 1625346520,
     "name": "FrameBuddy - Screenshot Frames",
     "developer": "Florian Schweizer",
@@ -52,6 +142,33 @@
     "platform": "ios",
     "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/54/b4/d654b4bf-d5e2-e95a-c3eb-56bde28d1350/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
     "storeURL": "https://apps.apple.com/us/app/framebuddy-screenshot-frames/id1625346520"
+  },
+  {
+    "id": 1623392501,
+    "name": "Menu Bar Quick Links",
+    "developer": "Florian Schweizer",
+    "genre": "Utilities",
+    "platform": "mac",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/07/a7/e9/07a7e9ff-a8c0-4266-2a28-96e44af51e36/AppIcon-85-220-4-2x-P3.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/menu-bar-quick-links/id1623392501"
+  },
+  {
+    "id": 1615169630,
+    "name": "LaunchBuddy: App Planner",
+    "developer": "Florian Schweizer",
+    "genre": "Developer Tools",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/b6/6c/5ab66c1a-417d-cd57-e54b-d831270226d5/LB_Icon-0-0-1x_U007epad-0-0-0-1-0-sRGB-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/launchbuddy-app-planner/id1615169630"
+  },
+  {
+    "id": 1610876093,
+    "name": "Daily Life Diary - Journal",
+    "developer": "Florian Schweizer",
+    "genre": "Lifestyle",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/5f/a1/bd/5fa1bd4a-32f5-5c5c-4cd8-8754f3d846c7/AppIcon-1x_U007emarketing-0-7-0-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/daily-life-diary-journal/id1610876093"
   },
   {
     "id": 1606596797,
@@ -70,5 +187,68 @@
     "platform": "mac",
     "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4b/c8/a5/4bc8a55e-6c0c-585d-ef69-d12898010af4/AppIcon-85-220-4-2x.png/256x256bb.webp",
     "storeURL": "https://apps.apple.com/us/app/menu-bar-reminder-dojo/id1605782460"
+  },
+  {
+    "id": 1597630288,
+    "name": "Forge - Quick Marketing Images",
+    "developer": "Florian Schweizer",
+    "genre": "Developer Tools",
+    "platform": "mac",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/74/5b/1b/745b1bdf-ea7f-bc86-3266-8439209f75ac/AppIcon-85-220-4-2x-sRGB.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/forge-quick-marketing-images/id1597630288"
+  },
+  {
+    "id": 1586436109,
+    "name": "zZz - Sleep Tracker Widget",
+    "developer": "Florian Schweizer",
+    "genre": "Health & Fitness",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ac/cd/a2/accda215-e2f3-d203-27b0-e9eac0afe0f7/AppIcon-0-0-1x_U007epad-0-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/zzz-sleep-tracker-widget/id1586436109"
+  },
+  {
+    "id": 1580519521,
+    "name": "Mental Math Practice: 1x1",
+    "developer": "Florian Schweizer",
+    "genre": "Education",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/06/e9/a506e90a-ccca-9ca8-7a90-6c0e1fed84ca/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/mental-math-practice-1x1/id1580519521"
+  },
+  {
+    "id": 1556645052,
+    "name": "Simple Habit / Streaks Tracker",
+    "developer": "Florian Schweizer",
+    "genre": "Lifestyle",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/08/09/270809ba-ac41-cf5e-d5f9-a1c74436b771/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/simple-habit-streaks-tracker/id1556645052"
+  },
+  {
+    "id": 1553500409,
+    "name": "MyWorkout Schedule",
+    "developer": "Florian Schweizer",
+    "genre": "Health & Fitness",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/4e/19/c54e19e7-0634-781a-5438-05e2fa5d948e/AppIcon-0-0-1x_U007ephone-0-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/myworkout-schedule/id1553500409"
+  },
+  {
+    "id": 1158722304,
+    "name": "Warynth",
+    "developer": "Florian Schweizer",
+    "genre": "Games",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/b8/22/c6b82251-739d-c01c-c7d3-6724cf729789/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/warynth/id1158722304"
+  },
+  {
+    "id": 1154446356,
+    "name": "The Infinite Space",
+    "developer": "Florian Schweizer",
+    "genre": "Games",
+    "platform": "ios",
+    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/67/60/1e676087-64cd-5f1c-8963-363abe36ab9c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/256x256bb.webp",
+    "storeURL": "https://apps.apple.com/us/app/the-infinite-space/id1154446356"
   }
 ]

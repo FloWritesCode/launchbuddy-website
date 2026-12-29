@@ -1,0 +1,54 @@
+---
+interface Props {
+  rows: {
+    apps: { name: string; platform: string; iconURL: string; href: string }[];
+    movesRight: boolean;
+    copies: number;
+  }[];
+}
+
+const { rows } = Astro.props;
+
+// Each row repeats its apps and moves by exactly one copy, so the loop has no visible seam. Only one copy
+// is exposed to keyboards and screen readers. It's the second one because the first starts off screen.
+const MAIN_COPY = 1;
+---
+
+{
+  rows.map(({ apps, movesRight, copies }) => (
+    <div class="wall-row" data-wall-row>
+      <div
+        class:list={['wall-row__track', movesRight && 'wall-row__track--right']}
+        style={`--copies: ${copies}; --apps: ${apps.length}`}
+      >
+        {Array.from({ length: copies }, (_, copy) => (
+          <ul class="wall-row__apps" aria-hidden={copy === MAIN_COPY ? undefined : 'true'}>
+            {apps.map((app) => (
+              <li>
+                <a class="wall-app" href={app.href} tabindex={copy === MAIN_COPY ? undefined : -1}>
+                  <img
+                    class:list={['wall-app__icon', app.platform === 'mac' && 'wall-app__icon--mac']}
+                    src={app.iconURL}
+                    width="256"
+                    height="256"
+                    alt=""
+                    decoding="async"
+                  />
+                  <span class="wall-app__name">{app.name}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        ))}
+      </div>
+    </div>
+  ))
+}
+
+<script>
+  // Tabbing to an app that's off screen makes the browser scroll its row. Undo that once focus leaves.
+  document.addEventListener('focusout', (event) => {
+    const row = (event.target as Element).closest('[data-wall-row]');
+    if (row && !row.contains(event.relatedTarget as Node | null)) row.scrollLeft = 0;
+  });
+</script>
