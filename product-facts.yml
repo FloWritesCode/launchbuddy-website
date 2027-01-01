@@ -38,6 +38,7 @@ plans:
       - "iCloud sync"
       - "Connecting App Store Connect and reading App Store reviews"
       - "A 7-day headline preview of App Store analytics"
+      - "The app's MRR from RevenueCat, with a RevenueCat key (7.5.2 and later)"
       - "Viewing automation approval status"
       - "Shortcuts and Siri read actions"
       - "MCP read tools on macOS"

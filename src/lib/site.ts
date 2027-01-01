@@ -5,10 +5,10 @@ export const AUTHOR_URL = 'https://twitter.com/FloWritesCode';
 export const X_URL = 'https://twitter.com/LaunchBuddy_App';
 
 export const APP_STORE_ID = '1615169630';
-export const APP_STORE_NAME = 'LaunchBuddy: App Planner';
+export const APP_STORE_NAME = 'LaunchBuddy: App Developer Hub';
 export const APP_STORE_URL = 'https://apple.co/3iFcjjW';
 export const APP_STORE_LISTING_URL =
-  'https://apps.apple.com/us/app/launchbuddy-app-planner/id1615169630';
+  'https://apps.apple.com/us/app/launchbuddy-app-developer-hub/id1615169630';
 export const APP_STORE_REVIEWS_URL =
   'https://apps.apple.com/us/app/launchbuddy/id1615169630?see-all=reviews';
 
