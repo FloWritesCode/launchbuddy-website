@@ -23,7 +23,7 @@ This comparison was checked against both products' first-party pages on October 
 | Ideas and growth work | Pro Idea Chat and idea-to-task extraction; Pro ASO experiment records | Idea capture and conversion to projects; marketing queue, content timeline, and developer calendar |
 | Devices and storage | iPhone, iPad, and Mac; project data syncs through the user's private iCloud account | iPhone, iPad, and Mac; local JSON storage, with CloudKit sync included in Pro |
 | Free boundary | One app, two releases, limited project notes, default checklists, iCloud sync, and MCP reads | One project; no iCloud sync or MCP/CLI access |
-| Paid plan | Pro: $2.99/month or $19.99/year; AI usage limits apply | Pro: unlimited projects, iCloud sync, MCP, and CLI; Docket's terms list weekly and annual subscriptions, with the live price shown by the App Store |
+| Paid plan | Pro: $6.99/month or $49.99/year; AI usage limits apply | Pro: unlimited projects, iCloud sync, MCP, and CLI; Docket's terms list weekly and annual subscriptions, with the live price shown by the App Store |
 
 The table is not a scorecard. Docket exposes App Store portfolio state that LaunchBuddy does not claim, while LaunchBuddy handles customer-review and release-note workflows that Docket's public documentation does not claim. Pick the records and actions you actually need.
 

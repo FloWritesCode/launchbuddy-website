@@ -87,7 +87,7 @@ With LaunchBuddy Pro and App Store Connect API credentials, selected Apple-facin
 - Upload approved release notes
 - Turn a one-star review into a backlog-task proposal
 
-Core tasks, releases, and default checklists don't require Apple credentials. LaunchBuddy Free supports one app and up to two releases with limited project notes; Pro is $2.99 per month or $19.99 per year and removes those portfolio limits, adds custom checklists, and unlocks the verified App Store Connect and AI features. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the current plan boundaries.
+Core tasks, releases, and default checklists don't require Apple credentials. LaunchBuddy Free supports one app and up to two releases with limited project notes; Pro is $6.99 per month or $49.99 per year and removes those portfolio limits, adds custom checklists, and unlocks the verified App Store Connect and AI features. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the current plan boundaries.
 
 ## Where GitHub Projects is stronger
 

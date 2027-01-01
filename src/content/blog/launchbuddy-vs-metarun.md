@@ -22,7 +22,7 @@ This comparison was checked against both products' first-party documentation on 
 | Data and credentials | Project data stays in the user's private iCloud account; connected Apple features require an API key | Hosted service stores encrypted Apple credentials and retrieved store data; agents receive MetaRun tokens instead of the Apple key |
 | Devices and access | Native iPhone, iPad, and Mac apps | Web platform plus supported AI clients, IDEs, CLI, and ChatGPT app |
 | Collaboration | No verified team-role or multi-user collaboration feature | First-party site documents teammate access scoped to particular apps and areas |
-| Price | Free for one app and two releases; Pro is $2.99/month or $19.99/year | 14-day trial; Starter $15/month, Pro $39/month, Studio $99/month; MCP agent access starts with Pro |
+| Price | Free for one app and two releases; Pro is $6.99/month or $49.99/year | 14-day trial; Starter $15/month, Pro $39/month, Studio $99/month; MCP agent access starts with Pro |
 
 This is not a feature-count score. A tool can update every locale and still lack the product decision behind the copy. A complete release board can preserve that decision and still be unable to publish the localization.
 
@@ -151,7 +151,7 @@ The marketing claim identifies the feature; a reversible test establishes whethe
 
 ## Compare price at the first required action
 
-LaunchBuddy Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, widgets, Shortcuts and Siri reads, and macOS MCP reads. Pro costs $2.99 monthly or $19.99 yearly. It adds unlimited capacity, custom checklists, connected App Store features, AI, ASO experiments, and supported approval-gated writes. One subscription covers iPhone, iPad, and Mac, although features such as MCP remain platform-specific. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists those boundaries.
+LaunchBuddy Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, widgets, Shortcuts and Siri reads, and macOS MCP reads. Pro costs $6.99 monthly or $49.99 yearly. It adds unlimited capacity, custom checklists, connected App Store features, AI, ASO experiments, and supported approval-gated writes. One subscription covers iPhone, iPad, and Mac, although features such as MCP remain platform-specific. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists those boundaries.
 
 MetaRun's [pricing page](https://metarun.dev/pricing) lists:
 

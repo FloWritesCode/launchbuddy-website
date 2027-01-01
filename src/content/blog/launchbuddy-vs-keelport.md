@@ -22,7 +22,7 @@ This comparison was checked against the products' current first-party pages on O
 | MCP on Mac | Localhost-only; reads are free, while Pro writes become proposals that require approval | Localhost-only and off by default; 66 tools are advertised for reads and changes across the workflow |
 | Devices | iPhone, iPad, and Mac | iPhone, iPad, Mac, and Apple Vision Pro |
 | Project storage | Private iCloud sync; LaunchBuddy does not host tasks, releases, or notes on its own servers | Local SwiftData with optional private CloudKit sync; no developer-operated server |
-| Current price boundary | Free for one app and two releases; Pro is $2.99/month or $19.99/year | The current US App Store listing shows Free and does not list In-App Purchases |
+| Current price boundary | Free for one app and two releases; Pro is $6.99/month or $49.99/year | The current US App Store listing shows Free and does not list In-App Purchases |
 
 This isn't a feature score. Keelport exposes Apple records that LaunchBuddy does not claim to import. LaunchBuddy supplies an in-product AI and approval model that Keelport's public pages do not describe as an equivalent global queue.
 
@@ -120,7 +120,7 @@ Keelport also supports Markdown export. That is useful for backups or git archiv
 
 ## Device and price boundaries may decide the comparison early
 
-LaunchBuddy supports iPhone, iPad, and Mac. One Pro subscription covers those platforms, although its MCP server and menu-bar features are Mac-only. The free plan supports one app and two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro costs $2.99 monthly or $19.99 yearly and adds unlimited capacity, custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated writes. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the exact prerequisites and limits.
+LaunchBuddy supports iPhone, iPad, and Mac. One Pro subscription covers those platforms, although its MCP server and menu-bar features are Mac-only. The free plan supports one app and two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro costs $6.99 monthly or $49.99 yearly and adds unlimited capacity, custom checklists, App Store Connect features, AI, ASO experiments, and approval-gated writes. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the exact prerequisites and limits.
 
 Keelport supports those three platforms plus Apple Vision Pro. Its US listing currently shows **Free**, with no In-App Purchases section, and describes no subscription for hosting the roadmap. Treat that as a current storefront fact, not a permanent pricing promise.
 

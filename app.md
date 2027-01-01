@@ -14,7 +14,7 @@ Captured 2026-10-06 from the iTunes lookup API (`id=1615169630`, US storefront) 
 | Bundle ID | de.flowritesco.AppManager |
 | Seller | Florian Schweizer |
 | Price | Free, with LaunchBuddy Pro in-app purchases |
-| Pro plans used on the site | $2.99/month, $19.99/year (store also lists legacy lifetime, weekly, and tiered SKUs) |
+| Pro plans used on the site | $6.99/month, $49.99/year (store also lists legacy lifetime, weekly, and tiered SKUs) |
 | Genres | Developer Tools, Productivity |
 | Rating | 4.83 from 107 ratings (site shows 4.8 / 107) |
 | Version | 7.1.0, released 2026-08-23 |
@@ -94,7 +94,7 @@ Brand: system-blue (#2f7bff family) on a near-black site background, blueprint-g
 
 ## Features (listing + screenshots, checked against product-facts.yml)
 
-Free: release planning and taskboards, default App Store submission checklists, iCloud sync on iPhone/iPad/Mac, app portfolio (2 apps, 2 releases), app ideas, widgets (release status, taskboard, app overview), Mac menu bar release status, Shortcuts/Siri read actions, MCP read tools on Mac.
+Free: release planning and taskboards, default App Store submission checklists, iCloud sync on iPhone/iPad/Mac, app portfolio (1 app, 2 releases per app), app ideas, widgets (release status, taskboard, app overview), Mac menu bar release status, Shortcuts/Siri read actions, MCP read tools on Mac.
 
 Pro: unlimited apps/releases/notes, custom checklists, App Store Connect reviews inbox, analytics dashboard, release-notes upload, review-to-task, LaunchBuddy AI (app-aware chat, playbooks, review reply drafts, idea chat), ASO experiments, Shortcuts and MCP write actions through the approval queue. ASC features need an API key. AI has usage limits.
 
@@ -165,7 +165,7 @@ The blog already covers these intents, so they are upgraded in place rather than
 | Slot | Copy |
 | --- | --- |
 | `<title>` | LaunchBuddy — iOS App Release Manager for Indie Developers |
-| Meta description | Plan iOS releases, run App Store submission checklists, and reply to App Store reviews on iPhone, iPad, and Mac. Free for 2 apps, Pro from $2.99/mo. |
+| Meta description | Plan iOS releases, run App Store submission checklists, and reply to App Store reviews on iPhone, iPad, and Mac. Free for 1 app, Pro from $6.99/mo. |
 | H1 | Kicker "LaunchBuddy · iOS app release manager for indie developers" + "Ship your next release without the chaos." |
 | Hero sub | "Plan iOS app releases, run App Store submission checklists, reply to reviews, and ask AI that knows your apps." |
 | Screenshots H2 | LaunchBuddy on Mac: releases, reviews, AI, and ASO experiments (`src/lib/screenshots.ts`, also the `screenshot` list in SoftwareApplication) |

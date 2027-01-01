@@ -322,7 +322,7 @@ This is where a tracker adds value beyond a results dashboard: it keeps the reas
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy Pro can track icon, screenshot, and copy experiments with baseline and experiment metrics for each app on Mac, iPhone, and iPad. It costs $2.99 per month or $19.99 per year.
+LaunchBuddy Pro can track icon, screenshot, and copy experiments with baseline and experiment metrics for each app on Mac, iPhone, and iPad. It costs $6.99 per month or $49.99 per year.
 
 LaunchBuddy doesn't create or run Apple's Product Page Optimization tests, upload treatment assets, or reproduce Apple's confidence analysis. Use App Store Connect for native tests and official analysis. LaunchBuddy's separate App Store Connect analytics dashboard shows downloads, revenue, and subscription metrics and requires Pro plus App Store Connect API credentials.
 

@@ -2,11 +2,12 @@
 title: "LaunchBuddy Free vs Pro: Which Plan Should You Choose?"
 description: "Compare LaunchBuddy Free and Pro limits, pricing, checklists, App Store Connect tools, AI, and automation to choose the right plan for your release workflow."
 pubDate: 2026-08-11
+updatedDate: 2027-01-01
 ---
 
 **Choose LaunchBuddy Free if you manage one app with no more than two releases, can work within the project-note limit, and need only the default submission checklists. Choose Pro when you need unlimited apps, releases, or notes; custom checklists; review replies, full analytics, or release-note uploads; LaunchBuddy AI; ASO experiments; or supported write actions.**
 
-As of August 11, 2026, the [LaunchBuddy plan comparison](/#pricing) lists Pro at **$2.99 per month or $19.99 per year**. One subscription covers iPhone, iPad, and Mac, although some features are platform-specific.
+As of January 1, 2027, the [LaunchBuddy plan comparison](/#pricing) lists Pro at **$6.99 per month or $49.99 per year**. One subscription covers iPhone, iPad, and Mac, although some features are platform-specific.
 
 App Store Connect workflows require API credentials, AI has usage limits, and the local MCP server runs only on macOS. Upgrade when Free blocks work you need now, not because Pro might become useful later.
 
@@ -26,7 +27,7 @@ App Store Connect workflows require API credentials, AI has usage limits, and th
 | Widgets | Read app, task, and release views | Reads plus task completion |
 | Shortcuts and Siri | Read actions | Reads plus approval-gated write actions |
 | Local MCP server | Read tools on macOS | Reads plus approval-gated write proposals on macOS |
-| Price | $0 | $2.99 monthly or $19.99 yearly |
+| Price | $0 | $6.99 monthly or $49.99 yearly |
 
 Both plans use the same core model: apps, version-scoped tasks, releases, and default submission checks on iPhone, iPad, and Mac. Pro changes capacity and adds connected or write-capable workflows.
 
@@ -194,15 +195,15 @@ If every answer is no, stay on Free. If one answer is yes, test whether that blo
 
 ## Monthly or yearly Pro?
 
-At the prices listed on August 11, 2026:
+At the US prices listed on January 1, 2027:
 
 ```text
-Monthly for 12 months: 12 × $2.99 = $35.88
-Yearly:                         $19.99
-Difference:                     $15.89
+Monthly for 12 months: 12 × $6.99 = $83.88
+Yearly:                         $49.99
+Difference:                     $33.89
 ```
 
-The monthly option costs less upfront and suits a short evaluation. The yearly option saves $15.89 over 12 monthly payments at these prices. Pricing can change, so confirm the amount shown in the app or on the website before subscribing.
+The monthly option costs less upfront and suits a short evaluation. The yearly option saves $33.89 over 12 monthly payments at these prices. Pricing can change, so confirm the amount shown in the app or on the website before subscribing.
 
 One subscription covers iPhone, iPad, and Mac. That does not mean every capability runs everywhere: MCP hosting is macOS-only, while feature availability otherwise depends on the documented platform support.
 

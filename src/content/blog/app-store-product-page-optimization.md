@@ -294,7 +294,7 @@ Consider a timer app whose first screenshot shows many controls. The developer b
 
 Product Page Optimization tests are configured and analyzed in App Store Connect. LaunchBuddy doesn't administer those tests or upload screenshot sets.
 
-LaunchBuddy Pro separately tracks icon, screenshot, and copy experiments with baseline and experiment metrics for each app. Its App Store Connect analytics dashboard shows downloads, revenue, and subscription metrics; it doesn't reproduce Apple's full Product Page Optimization analysis. Pro costs $2.99 per month or $19.99 per year, and LaunchBuddy's App Store Connect integrations require Pro and App Store Connect API credentials.
+LaunchBuddy Pro separately tracks icon, screenshot, and copy experiments with baseline and experiment metrics for each app. Its App Store Connect analytics dashboard shows downloads, revenue, and subscription metrics; it doesn't reproduce Apple's full Product Page Optimization analysis. Pro costs $6.99 per month or $49.99 per year, and LaunchBuddy's App Store Connect integrations require Pro and App Store Connect API credentials.
 
 ## Product page optimization FAQ
 

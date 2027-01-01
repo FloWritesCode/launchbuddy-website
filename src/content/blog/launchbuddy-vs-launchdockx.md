@@ -22,7 +22,7 @@ This comparison was checked against LaunchBuddy's current product facts and Laun
 | Devices | Native workflow on iPhone, iPad, and Mac | Listed as “Only for iPhone” and designed for iPhone; Apple also lists Apple-silicon Mac and Vision compatibility |
 | Project storage | Private iCloud sync across the user's devices | Local device storage; no account, server, or cloud dependency |
 | External tools | Selected App Store Connect features, Shortcuts, Siri, and a local Mac MCP server | No App Store Connect, GitHub, GitLab, or other external-service connection documented |
-| Price | Free for one app and two releases; Pro is $2.99/month or $19.99/year | $0.99 one-time purchase in the US at the time checked; regional prices vary |
+| Price | Free for one app and two releases; Pro is $6.99/month or $49.99/year | $0.99 one-time purchase in the US at the time checked; regional prices vary |
 
 This isn't a feature score. LaunchDockx strips cloud and integration concerns from the workflow. LaunchBuddy connects the release plan across devices and, with Pro, to a selected slice of Apple's records. The right constraint depends on where your workflow currently breaks.
 
@@ -206,9 +206,9 @@ For this update, the better planner is the one that leaves a trustworthy receipt
 
 LaunchDockx was **$0.99 as a one-time US purchase** when checked. The listing says there is no subscription. Confirm the price in your storefront.
 
-LaunchBuddy Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply, and connected Apple features require API credentials. The [Free vs Pro guide](/blog/launchbuddy-free-vs-pro/) lists the exact boundaries.
+LaunchBuddy Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, widgets, and read actions. Pro is **$6.99 per month or $49.99 per year** and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply, and connected Apple features require API credentials. The [Free vs Pro guide](/blog/launchbuddy-free-vs-pro/) lists the exact boundaries.
 
-The purchase decision is therefore not “$0.99 versus $19.99.” Compare the first recurring problem each plan removes:
+The purchase decision is therefore not “$0.99 versus $49.99.” Compare the first recurring problem each plan removes:
 
 - Choose LaunchDockx for a small, local release pipeline and portable text export.
 - Stay on LaunchBuddy Free for cross-device planning, app backlogs, default checks, and one app with up to two releases.

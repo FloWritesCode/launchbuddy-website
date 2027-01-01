@@ -22,7 +22,7 @@ This comparison was checked against both products' first-party pages on December
 | App Store Connect scope | With API credentials: review reading and a 7-day analytics preview on Free; replies, full selected analytics, review-to-task, and approved release-note uploads on Pro | Direct version, release-text, build-matching, submission, and release operations with an App Manager API key |
 | Devices | iPhone, iPad, and Mac | Mac only; requires macOS 15.5 or later |
 | Project and credential storage | Project data in the user's private iCloud; App Store Connect features require credentials | API keys in the Mac Keychain; app information, versions, builds, and release notes move directly between the Mac and Apple |
-| Current price | Free for one app and two releases; Pro is $2.99/month or $19.99/year | Sample apps are free; 14-day non-renewing trial, then €34.99 one-time in Germany, with local prices shown by Apple |
+| Current price | Free for one app and two releases; Pro is $6.99/month or $49.99/year | Sample apps are free; 14-day non-renewing trial, then €34.99 one-time in Germany, with local prices shown by Apple |
 
 ## The tools begin at different points in the release
 
@@ -133,7 +133,7 @@ LaunchBuddy stores tasks, releases, and notes in the user's private iCloud accou
 
 Releaser's [privacy policy](https://apps.chbeer.de/releaser/privacy/) says it doesn't use analytics, advertising, or tracking. App information, versions, builds, and release notes are exchanged directly between the Mac and Apple's App Store Connect API, while account details and API keys remain in the Mac Keychain and aren't synced. On-device translation stays on the Mac; choosing DeepL sends the selected text to DeepL. Releaser is Mac-only and requires macOS 15.5 or later.
 
-LaunchBuddy Free supports one app, two releases per app, limited notes, default checklists, iCloud sync, and read tools. Pro removes the portfolio limits and adds custom checklists, connected App Store workflows, AI, ASO experiments, and supported approval-gated writes. It costs $2.99 monthly or $19.99 yearly; one subscription covers iPhone, iPad, and Mac, although features vary by platform. The [Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the current limits.
+LaunchBuddy Free supports one app, two releases per app, limited notes, default checklists, iCloud sync, and read tools. Pro removes the portfolio limits and adds custom checklists, connected App Store workflows, AI, ASO experiments, and supported approval-gated writes. It costs $6.99 monthly or $49.99 yearly; one subscription covers iPhone, iPad, and Mac, although features vary by platform. The [Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) lists the current limits.
 
 Releaser's sample apps are always free. Working with real apps requires its non-renewing 14-day trial or Releaser Pro. The current [trial and purchase page](https://apps.chbeer.de/releaser/help/trial-purchase/) lists a one-time €34.99 purchase in Germany, with Apple showing the local price elsewhere.
 

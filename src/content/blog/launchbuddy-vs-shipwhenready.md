@@ -22,7 +22,7 @@ This comparison was checked against LaunchBuddy's current product facts and Ship
 | Connected store context | Read reviews and see a seven-day analytics preview on Free; Pro adds review replies, full analytics, and approved release-note uploads. App Store Connect credentials are required. | Public pages document release planning, not store submission, reviews, or analytics integrations |
 | Access and storage | Native iPhone, iPad, and Mac apps; project data in the user's private iCloud account | Hosted account with GitHub sign-in; app data is stored in ShipWhenReady's Heroku-hosted database |
 | Free boundary | New installs: one app, two releases per app, limited project notes, default checklists, and iCloud sync | One active product with unlimited releases, checklists, and items |
-| Paid plan | $2.99/month or $19.99/year for unlimited capacity and Pro features | $5/month or $50/year for unlimited active products and reusable templates |
+| Paid plan | $6.99/month or $49.99/year for unlimited capacity and Pro features | $5/month or $50/year for unlimited active products and reusable templates |
 
 The practical tradeoff is focus versus context. ShipWhenReady's smaller surface is useful when the missing control is a finish-line checklist. LaunchBuddy's broader surface is useful when release scope and post-launch evidence need to stay attached to the app.
 
@@ -193,7 +193,7 @@ The better tool is the one that leaves this receipt clear with less duplicate st
 
 ShipWhenReady Free supports one active product with unlimited releases, checklists, and items. Archiving that product frees the slot. Pro is currently **$5 per month or $50 per year**, removes the active-product limit, and enables reusable checklist templates. Its [pricing page](https://shipwhenready.app/pricing) says existing records remain visible and editable after returning to Free, while adding another active product and saving or using templates are blocked.
 
-For new installs, LaunchBuddy Free supports **one app and up to two releases per app**, limited project notes, default submission checklists, iCloud sync, widgets, Shortcuts and Siri reads, and MCP reads on Mac. Pro is **$2.99 per month or $19.99 per year** and adds unlimited capacity, custom checklists, full analytics, review replies and release-note uploads with App Store Connect API credentials, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply.
+For new installs, LaunchBuddy Free supports **one app and up to two releases per app**, limited project notes, default submission checklists, iCloud sync, widgets, Shortcuts and Siri reads, and MCP reads on Mac. Pro is **$6.99 per month or $49.99 per year** and adds unlimited capacity, custom checklists, full analytics, review replies and release-note uploads with App Store Connect API credentials, AI, ASO experiments, and supported approval-gated writes. AI usage limits apply.
 
 The free plans therefore favor different tests:
 
