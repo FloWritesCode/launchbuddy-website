@@ -28,11 +28,45 @@ export interface ChangelogEntry {
   date: string;
   title: string;
   summary: string;
-  preview: ImageMetadata;
+  preview?: ImageMetadata;
   sections: ChangelogSection[];
 }
 
 export const changelog: ChangelogEntry[] = [
+  {
+    version: '7.5.0',
+    date: '2026-12-10',
+    title: 'LaunchBuddy redraws the Free plan',
+    summary:
+      'New users start on a smaller Free plan, and anyone who installed LaunchBuddy before 7.5.0 keeps the earlier one. Plus paused apps for when Pro ends, and App Store Connect errors that tell you what to fix.',
+    sections: [
+      {
+        heading: 'A new Free plan for new users',
+        body: 'From 7.5.0, Free covers 1 app with 2 releases, and you can still read your App Store reviews. Analytics shows a 7-day preview of your App Store numbers. Full analytics, review replies, and pushing release notes to App Store Connect are part of Pro.',
+        shots: [],
+      },
+      {
+        heading: 'Here before 7.5.0? You keep your plan',
+        body: 'If you installed LaunchBuddy before this version, you stay on the earlier free plan: 2 apps, full App Store Connect analytics, review replies, and release-note pushes, all still free. There is nothing to claim or switch on.',
+        shots: [],
+      },
+      {
+        heading: 'Apps pause, they don’t vanish',
+        body: 'If Pro ends and you have more apps than Free includes, you pick which ones stay active. The rest are paused: they stay in your list with a lock, keep their releases, tasks, and notes, and keep syncing. You can switch active apps once every 30 days, and everything comes back as soon as you upgrade again.',
+        shots: [],
+      },
+      {
+        heading: 'App Store Connect errors that explain themselves',
+        body: 'When analytics won’t load, LaunchBuddy now tells you why. Either your API key needs the Admin role, or your Account Holder has an agreement to accept. Setup asks for an Admin key from the start and warns you if the one you added can’t read analytics.',
+        shots: [],
+      },
+      {
+        heading: 'Bugfixes',
+        body: 'Pro no longer looks locked for a moment at launch or while you’re offline. Plus smaller fixes throughout the app.',
+        shots: [],
+      },
+    ],
+  },
   {
     version: '7.4.0',
     date: '2026-11-18',

@@ -1090,6 +1090,11 @@ p {
   }
 }
 
+.changelog-teaser--text {
+  grid-template-columns: 1fr;
+  padding: 1.5rem;
+}
+
 .changelog-teaser__shot {
   display: block;
   width: min(100%, 26rem);

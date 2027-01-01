@@ -53,14 +53,16 @@ const description =
                   {entry.title}
                 </a>
               </h2>
-              <p class="text-text-secondary mb-5">{entry.summary}</p>
-              <Image
-                src={entry.preview}
-                alt=""
-                widths={[480, 720]}
-                sizes="(min-width: 768px) 280px, 70vw"
-                class="changelog-shot changelog-preview"
-              />
+              <p class:list={['text-text-secondary', entry.preview && 'mb-5']}>{entry.summary}</p>
+              {entry.preview && (
+                <Image
+                  src={entry.preview}
+                  alt=""
+                  widths={[480, 720]}
+                  sizes="(min-width: 768px) 280px, 70vw"
+                  class="changelog-shot changelog-preview"
+                />
+              )}
             </article>
           </li>
         ))
