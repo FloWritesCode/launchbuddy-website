@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import ShipCTA from './ShipCTA.astro';
 import appIcon from '../assets/app-icon.png';
 import framebuddyIcon from '../assets/frames/framebuddy-icon.png';
-import { CHECKLIST_PATH, FRAMES_PATH } from '../lib/site';
+import { CHECKLIST_PATH, FRAMES_PATH, WALL_PATH } from '../lib/site';
 
 interface Props {
   currentPath?: string;
@@ -14,6 +14,8 @@ const { currentPath = '/' } = Astro.props;
 const links = [
   { href: '/#features', label: 'Features' },
   { href: '/#pricing', label: 'Pricing' },
+  // Doesn't fit next to the others on tablets; the footer links to it too.
+  { href: WALL_PATH, label: 'Wall of Apps', section: '/wall', wideOnly: true },
   { href: '/changelog/', label: 'Changelog', section: '/changelog' },
   { href: '/blog/', label: 'Blog', section: '/blog' },
 ];
@@ -37,7 +39,7 @@ const isToolPage = tools.some((tool) => currentPath.startsWith(tool.href));
       {
         links.map((link) => (
           <a
-            class="site-nav__link"
+            class:list={['site-nav__link', link.wideOnly && 'max-lg:hidden']}
             href={link.href}
             aria-current={link.section && currentPath.startsWith(link.section) ? 'page' : undefined}
           >

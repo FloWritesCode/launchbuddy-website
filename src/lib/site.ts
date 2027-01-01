@@ -110,6 +110,8 @@ export const CHECKLIST_FAQ = [
   },
 ] as const;
 
+export const WALL_PATH = '/wall/';
+
 export const FRAMES_PATH = '/frames/';
 export const FRAMEBUDDY_APP_STORE_ID = '1625346520';
 export const FRAMEBUDDY_APP_STORE_URL =

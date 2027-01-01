@@ -8,6 +8,7 @@ import {
   PRIVACY_POLICY_URL,
   SUPPORT_URL,
   TERMS_URL,
+  WALL_PATH,
   appStoreCampaignUrl,
   campaignForPath,
 } from '../lib/site';
@@ -32,6 +33,7 @@ const columns = [
   {
     heading: 'Resources',
     links: [
+      { href: WALL_PATH, label: 'Wall of Apps' },
       { href: '/changelog/', label: 'Changelog' },
       { href: '/blog/', label: 'Blog' },
       { href: CHECKLIST_PATH, label: 'Launch checklist' },

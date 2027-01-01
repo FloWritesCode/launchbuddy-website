@@ -1,0 +1,65 @@
+name: Sync Wall of Apps
+
+# Reads the apps submitted from LaunchBuddy (public CloudKit database), rebuilds src/data/wall.json and
+# deploys the site when it changed. See scripts/sync-wall.mjs.
+#
+# Setup: a CloudKit server-to-server key for the Production environment, with its key ID in the
+# CLOUDKIT_KEY_ID repository variable and the private key (PEM) in the CLOUDKIT_PRIVATE_KEY secret.
+# The job is skipped while the variable is missing.
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sync-wall
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: vars.CLOUDKIT_KEY_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rebuild the wall
+        run: node scripts/sync-wall.mjs
+        env:
+          CLOUDKIT_KEY_ID: ${{ vars.CLOUDKIT_KEY_ID }}
+          CLOUDKIT_PRIVATE_KEY: ${{ secrets.CLOUDKIT_PRIVATE_KEY }}
+
+      - name: Commit changes
+        id: commit
+        run: |
+          git add src/data/wall.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the Wall of Apps'
+          git pull --rebase origin master
+          git push origin HEAD:master
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN don't trigger other workflows, so the deploy is started explicitly.
+      - name: Deploy the site
+        if: steps.commit.outputs.pushed == 'true'
+        run: gh workflow run deploy.yml --ref master
+        env:
+          GH_TOKEN: ${{ github.token }}
