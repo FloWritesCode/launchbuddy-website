@@ -216,7 +216,7 @@ This isn't a promise that App Review will approve the build. It gives you a reco
 
 ## Where LaunchBuddy fits
 
-LaunchBuddy can hold the affected release, the activation-map tasks, a note of the corrected build number, reviewer-evidence work, and the final prevention check. The Free plan includes release planning, taskboards, and default App Store submission checklists within its one-app and two-release-per-app limits. Pro costs $2.99 per month or $19.99 per year and adds unlimited apps, releases, and project notes plus custom reusable checklists.
+LaunchBuddy can hold the affected release, the activation-map tasks, a note of the corrected build number, reviewer-evidence work, and the final prevention check. The Free plan includes release planning, taskboards, and default App Store submission checklists within its one-app and two-release-per-app limits. Pro costs $6.99 per month or $49.99 per year and adds unlimited apps, releases, and project notes plus custom reusable checklists.
 
 LaunchBuddy doesn't inspect your binary, source code, obfuscation, URL schemes, feature flags, remote configuration, entitlements, or server responses. It also doesn't read App Review messages, unresolved-issue packets, or App Store Connect submission status. It can't judge compliance, reply to App Review, submit a build, or guarantee approval. Release planning, tasks, and checklists don't require App Store Connect API credentials. Xcode, your configuration and test systems, App Store Connect, and App Review remain authoritative.
 

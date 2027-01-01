@@ -21,9 +21,9 @@ For a solo indie developer whose main problem is getting an iOS app from backlog
 | Automation | Read actions on Free; supported writes require Pro and approval | Rules, scheduled and due-date automations, plus card and board buttons |
 | Platforms | iPhone, iPad, and Mac | Cloud-only service on web, desktop, iOS, and Android |
 | Free plan | 1 app and up to 2 releases, limited project notes, default checklists | Up to 10 open boards and 10 collaborators per Workspace |
-| Paid entry price | Pro: $2.99/month or $19.99/year | Standard: $5/user/month annually or $6/user/month monthly |
+| Paid entry price | Pro: $6.99/month or $49.99/year | Standard: $5/user/month annually or $6/user/month monthly |
 
-Prices and plan limits above were checked on August 29, 2026. Confirm current amounts before subscribing.
+Prices and plan limits above were checked on August 29, 2026; LaunchBuddy's price was updated on January 1, 2027. Confirm current amounts before subscribing.
 
 ## The deciding difference: built-in meaning or configurable cards
 
@@ -196,7 +196,7 @@ Because no direct integration is documented, this boundary is a working conventi
 
 ## Pricing changes the decision differently
 
-LaunchBuddy Free supports one app and up to two releases, limited project notes, default submission checklists, taskboards, and iCloud sync. Pro is currently $2.99 monthly or $19.99 yearly and adds unlimited apps and releases, custom checklists, App Store Connect features, LaunchBuddy AI, and ASO experiments. AI usage limits and feature-specific prerequisites still apply. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) covers those boundaries.
+LaunchBuddy Free supports one app and up to two releases, limited project notes, default submission checklists, taskboards, and iCloud sync. Pro is currently $6.99 monthly or $49.99 yearly and adds unlimited apps and releases, custom checklists, App Store Connect features, LaunchBuddy AI, and ASO experiments. AI usage limits and feature-specific prerequisites still apply. The [LaunchBuddy Free vs Pro comparison](/blog/launchbuddy-free-vs-pro/) covers those boundaries.
 
 Trello Free currently supports up to 10 boards and 10 collaborators per Workspace. Standard is $5 per user each month when billed annually, or $6 monthly; it currently includes AI, unlimited boards, custom fields, advanced checklists, and 1,000 monthly command runs. Premium is $10 per user each month annually, or $12.50 monthly. Trello bills each upgraded Workspace by its billable users, while one LaunchBuddy subscription covers iPhone, iPad, and Mac for the subscriber.
 

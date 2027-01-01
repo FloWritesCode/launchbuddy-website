@@ -215,7 +215,7 @@ If a group is too small, Apple suggests choosing a different category group. Do 
 
 Apple's Benchmarks dashboard remains the source of truth for peer groups, percentile lines, and official metric definitions. LaunchBuddy does not replace that benchmark view.
 
-LaunchBuddy Pro costs $2.99 per month or $19.99 per year. Its App Store Connect integration requires an API key and provides a focused analytics dashboard for downloads, revenue, and subscription metrics. Apple's benchmark percentiles are outside that documented scope. Pro also includes ASO experiment tracking. Release planning and taskboards are available in both Free and Pro.
+LaunchBuddy Pro costs $6.99 per month or $49.99 per year. Its App Store Connect integration requires an API key and provides a focused analytics dashboard for downloads, revenue, and subscription metrics. Apple's benchmark percentiles are outside that documented scope. Pro also includes ASO experiment tracking. Release planning and taskboards are available in both Free and Pro.
 
 A clean division of work is:
 

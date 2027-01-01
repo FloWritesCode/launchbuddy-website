@@ -190,7 +190,7 @@ For a custom page, fill in the entry path and page-level segments. For Product P
 
 App Store Connect creates custom pages, runs Product Page Optimization, routes traffic, and provides the feature-specific analysis. LaunchBuddy doesn't create either feature, assign page keywords, upload screenshots, or reproduce Apple's custom-page or test results.
 
-LaunchBuddy Pro can separately track icon, screenshot, and copy tests with baseline and experiment metrics for each app. It costs $2.99 per month or $19.99 per year. With App Store Connect API credentials, its dashboard can show downloads, revenue, and subscription metrics. Use App Store Connect Analytics for custom-page segmentation, Product Page Optimization confidence, and official metric definitions, and use Payments and Financial Reports for reconciliation.
+LaunchBuddy Pro can separately track icon, screenshot, and copy tests with baseline and experiment metrics for each app. It costs $6.99 per month or $49.99 per year. With App Store Connect API credentials, its dashboard can show downloads, revenue, and subscription metrics. Use App Store Connect Analytics for custom-page segmentation, Product Page Optimization confidence, and official metric definitions, and use Payments and Financial Reports for reconciliation.
 
 ## Frequently asked questions
 

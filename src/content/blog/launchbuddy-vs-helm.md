@@ -21,7 +21,7 @@ This comparison was checked against both products' first-party pages on October 
 | Reviews | Free inbox; Pro replies, AI drafts, and review-to-task | Inbox, filters, templates, translation, AI help, quote cards, CSV export, and CLI replies |
 | Automation | macOS-only local MCP server; reads are free and Pro writes create approval proposals | Pro `helm-asc` CLI for direct App Store Connect workflows from a Mac |
 | Devices | iPhone, iPad, and Mac | Mac workstation and iPhone companion |
-| Current paid plan | $2.99/month or $19.99/year | $9.99/month |
+| Current paid plan | $6.99/month or $49.99/year | $9.99/month |
 
 The shortest decision test is this:
 
@@ -101,7 +101,7 @@ Read the [LaunchBuddy MCP server guide](/blog/launchbuddy-mcp-server/) before gr
 
 ## Plans, credentials, and platform limits
 
-As of LaunchBuddy 7.5, LaunchBuddy Free supports one app and two releases, limited project notes, default checklists, iCloud sync, and read tools. Pro costs **$2.99 per month or $19.99 per year** and adds unlimited apps, releases, and notes; custom checklists; selected App Store Connect features; AI; ASO experiments; and supported approval-gated writes. AI usage limits apply. App Store Connect features require API credentials. One subscription covers iPhone, iPad, and Mac, although MCP and menu-bar features are Mac-only.
+As of LaunchBuddy 7.5, LaunchBuddy Free supports one app and two releases, limited project notes, default checklists, iCloud sync, and read tools. Pro costs **$6.99 per month or $49.99 per year** and adds unlimited apps, releases, and notes; custom checklists; selected App Store Connect features; AI; ASO experiments; and supported approval-gated writes. AI usage limits apply. App Store Connect features require API credentials. One subscription covers iPhone, iPad, and Mac, although MCP and menu-bar features are Mac-only.
 
 Helm's current [pricing page](https://helm-app.com/helm-pro-pricing/) lists **$9.99 per month**. Free includes six App Store submissions per year, four TestFlight submissions per app per month, one account, one release template, one review template, and limited feedback integrations. Pro removes the documented submission limits and adds multiple accounts, unlimited templates, localization and text tools, deeper review features, and the CLI.
 

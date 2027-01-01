@@ -22,7 +22,7 @@ This comparison was checked against LaunchBuddy's product facts and website plus
 | Simulator and build | Not supported | Simulator interaction plus build and signing workflows; Xcode is still required |
 | Platforms | iPhone, iPad, and Mac; MCP hosting is Mac-only | Mac-only |
 | Project storage | Private iCloud for LaunchBuddy tasks, releases, and notes | Local project registry under `~/.blitz/projects` |
-| Price | Free for one app and two releases; Pro is $2.99/month or $19.99/year | Free and open source under Apache 2.0 |
+| Price | Free for one app and two releases; Pro is $6.99/month or $49.99/year | Free and open source under Apache 2.0 |
 
 The biggest difference is authority. LaunchBuddy keeps the agent inside a planning workspace and makes every supported write a proposal. Blitz gives an agent a wider execution surface, with approval behavior that the user can configure.
 
@@ -173,7 +173,7 @@ Localhost answers only the network-listening question. It doesn't limit what an 
 
 ## Price, platform, and maintenance
 
-LaunchBuddy runs on iPhone, iPad, and Mac. Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, and MCP reads on Mac. Pro costs $2.99 per month or $19.99 per year and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, and MCP write proposals. One subscription covers all three platforms, but MCP hosting remains Mac-only.
+LaunchBuddy runs on iPhone, iPad, and Mac. Free supports one app, two releases, limited project notes, default submission checklists, iCloud sync, and MCP reads on Mac. Pro costs $6.99 per month or $49.99 per year and adds unlimited capacity, custom checklists, selected App Store Connect features, AI, and MCP write proposals. One subscription covers all three platforms, but MCP hosting remains Mac-only.
 
 Blitz is Mac-only, free, and open source under Apache 2.0. That removes a subscription decision but adds a toolchain and authority decision. Its source-build requirements currently include macOS, Xcode, Node.js, Go, and a pinned App Store Connect helper. Release users still need to keep Blitz, Xcode, credentials, and agent configuration current.
 

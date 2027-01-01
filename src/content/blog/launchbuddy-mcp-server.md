@@ -31,7 +31,7 @@ Its write tools don't mutate LaunchBuddy data directly. They create proposals th
 | Which writes are supported? | Proposals for task updates, task completion, release creation, release-status changes, and changelog updates |
 | What requires Pro? | MCP write tools and the creation of write-action proposals |
 
-MCP read tools are available without Pro. MCP write tools require Pro, currently $2.99 per month or $19.99 per year. Separately, the free portfolio is limited to one app and two releases.
+MCP read tools are available without Pro. MCP write tools require Pro, currently $6.99 per month or $49.99 per year. Separately, the free portfolio is limited to one app and two releases.
 
 ## What kind of MCP server is this?
 

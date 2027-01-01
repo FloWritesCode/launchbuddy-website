@@ -23,7 +23,7 @@ This comparison was checked against both products' first-party information on Oc
 | Automation | Shortcuts and Siri on supported devices; local MCP server on Mac with approval-gated Pro writes | Pro feature table lists release automation, but the public page does not define its triggers or authority |
 | Devices | iPhone, iPad, and Mac | Native macOS app |
 | Current free boundary | One app, two releases, limited project notes, default checklists, iCloud sync, and read actions | One app with the documented core metadata, screenshot, version, analytics, and publish workflow |
-| Paid boundary | $2.99/month or $19.99/year; one subscription covers iPhone, iPad, and Mac | Site lists $12.99/month or $99/year for Pro; linked source and release pages were unavailable during this review |
+| Paid boundary | $6.99/month or $49.99/year; one subscription covers iPhone, iPad, and Mac | Site lists $12.99/month or $99/year for Pro; linked source and release pages were unavailable during this review |
 
 The quick test is simple: if a release fails because its scope and checks are scattered, start with LaunchBuddy. If the plan is clear but App Store Connect editing creates repeated browser work, start with AppConsul.
 
@@ -107,7 +107,7 @@ Use least privilege with either product. Apple's [API access documentation](http
 
 ## Compare the free and paid boundaries, not just the labels
 
-LaunchBuddy Free supports one app and two releases, limited project notes, default checklists, iCloud sync, widgets, and supported read actions. Pro is **$2.99 per month or $19.99 per year** and adds unlimited apps, releases, and notes; custom checklists; selected App Store Connect features; AI; ASO experiments; and supported approval-gated writes. AI usage limits apply.
+LaunchBuddy Free supports one app and two releases, limited project notes, default checklists, iCloud sync, widgets, and supported read actions. Pro is **$6.99 per month or $49.99 per year** and adds unlimited apps, releases, and notes; custom checklists; selected App Store Connect features; AI; ASO experiments; and supported approval-gated writes. AI usage limits apply.
 
 AppConsul's current public table says Free supports one app and includes its core metadata, screenshot, version, app-details, analytics, publish, Guided Flows, and command-palette features. Its site lists Pro at **$12.99 per month or $99 per year**, adding unlimited apps, store-asset generation, AI captions and translation, custom product pages, in-app purchase management, territories and pricing, release automation, and priority support.
 

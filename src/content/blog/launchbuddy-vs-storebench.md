@@ -23,7 +23,7 @@ This comparison was checked against both products' first-party information on Ja
 | Change control | AI, Shortcut, and MCP writes use LaunchBuddy's proposal and approval queue | Local drafts stay separate from Apple; a prepared review shows exact operations and receives one-time approval before sending |
 | Devices | iPhone, iPad, and Mac | Mac only; macOS 14 or later on Apple silicon and Intel |
 | Storage | Project data in the user's private iCloud account | Metadata, drafts, reports, and media in an encrypted local workspace; backups are separate and encrypted |
-| Current payment boundary | Free for one app and two releases; Pro is $2.99/month or $19.99/year | Personal and other non-commercial use is free; business use needs a per-person subscription or another commercial license |
+| Current payment boundary | Free for one app and two releases; Pro is $6.99/month or $49.99/year | Personal and other non-commercial use is free; business use needs a per-person subscription or another commercial license |
 
 Use this decision rule:
 
@@ -138,7 +138,7 @@ Choose by the continuity you need:
 
 ## Compare licensing and plan limits before price
 
-LaunchBuddy Free supports one app, two releases per app, limited project notes, default submission checklists, iCloud sync, and supported reads. Pro costs **$2.99 per month or $19.99 per year** and adds unlimited apps, releases, and notes; custom checklists; AI; ASO experiments; selected App Store Connect actions; and supported approval-gated writes. AI usage limits apply. One subscription covers iPhone, iPad, and Mac, although features such as MCP are Mac-only.
+LaunchBuddy Free supports one app, two releases per app, limited project notes, default submission checklists, iCloud sync, and supported reads. Pro costs **$6.99 per month or $49.99 per year** and adds unlimited apps, releases, and notes; custom checklists; AI; ASO experiments; selected App Store Connect actions; and supported approval-gated writes. AI usage limits apply. One subscription covers iPhone, iPad, and Mac, although features such as MCP are Mac-only.
 
 Storebench is source-available. Its [current license](https://github.com/compilererrors/Storebench/blob/main/LICENSE) permits personal and other non-commercial use for free. Business use requires an active authorized subscription for **each person** using Storebench or another commercial license. The public product page and repository don't state a subscription amount, so verify the current price in the authorized purchase channel instead of relying on an unsourced figure.
 

@@ -164,7 +164,7 @@ For the rest of the submission surface, use the [App Store Connect release check
 
 LaunchBuddy can organize the work around the questionnaire. Create a release, assign audit tasks, record the evidence-review decision in a task or project note, and add a submission-checklist item requiring another review after a relevant feature changes.
 
-Release planning, taskboards, and default App Store submission checklists are available in the free plan. Custom reusable checklists require LaunchBuddy Pro, currently $2.99 per month or $19.99 per year.
+Release planning, taskboards, and default App Store submission checklists are available in the free plan. Custom reusable checklists require LaunchBuddy Pro, currently $6.99 per month or $49.99 per year.
 
 LaunchBuddy can't inspect the binary, classify its content, determine the correct answers, edit the age rating, or submit the questionnaire. Those decisions and the official record stay in App Store Connect. The useful boundary is:
 

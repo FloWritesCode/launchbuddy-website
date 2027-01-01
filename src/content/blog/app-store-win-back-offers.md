@@ -230,6 +230,6 @@ App Store Connect configures the offer, determines eligibility, creates its rede
 
 LaunchBuddy can organize the surrounding release work: the hypothesis, StoreKit tests, storefront QA, launch checks, support review, and decision date can stay with the relevant app and release. Release planning, taskboards, default submission checklists, and iCloud sync are available on the Free plan within its one-app, two-release, and project-note limits.
 
-With App Store Connect API credentials, LaunchBuddy Pro adds selected downloads, revenue, and subscription metrics. It doesn't reproduce Apple's Win-Back Offers dashboard, so use App Store Connect for offer-level eligibility and analysis. Pro is $2.99 per month or $19.99 per year, and one subscription covers iPhone, iPad, and Mac with feature availability varying by platform.
+With App Store Connect API credentials, LaunchBuddy Pro adds selected downloads, revenue, and subscription metrics. It doesn't reproduce Apple's Win-Back Offers dashboard, so use App Store Connect for offer-level eligibility and analysis. Pro is $6.99 per month or $49.99 per year, and one subscription covers iPhone, iPad, and Mac with feature availability varying by platform.
 
 If a win-back campaign is part of an upcoming app update, <a href="https://apple.co/3iFcjjW">download LaunchBuddy and keep its test, launch, and review tasks attached to the release</a>.

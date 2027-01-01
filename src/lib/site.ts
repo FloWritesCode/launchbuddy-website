@@ -44,8 +44,8 @@ export const PRIVACY_POLICY_URL = 'https://flowritesco.de/launchbuddy/privacy-po
 export const TERMS_URL = 'https://flowritesco.de/launchbuddy/tos.html';
 export const SUPPORT_URL = 'https://twitter.com/FloWritesCode';
 
-export const PRO_MONTHLY_PRICE = '$2.99';
-export const PRO_YEARLY_PRICE = '$19.99';
+export const PRO_MONTHLY_PRICE = '$6.99';
+export const PRO_YEARLY_PRICE = '$49.99';
 export const APP_STORE_RATING = '4.8';
 export const APP_STORE_REVIEW_COUNT = 107;
 export const USER_COUNT = '20,000+';
@@ -67,7 +67,7 @@ export const SECONDARY_CTA_LABEL = 'Download on the App Store';
 
 export const DEFAULT_TITLE = 'LaunchBuddy — iOS App Release Manager for Indie Developers';
 export const DEFAULT_DESCRIPTION =
-  'Plan iOS releases, run App Store submission checklists, and reply to App Store reviews on iPhone, iPad, and Mac. Free for 1 app, Pro from $2.99/mo.';
+  'Plan iOS releases, run App Store submission checklists, and reply to App Store reviews on iPhone, iPad, and Mac. Free for 1 app, Pro from $6.99/mo.';
 export const DEFAULT_OG_IMAGE = {
   src: '/images/preview.png',
   width: 1200,

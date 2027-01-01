@@ -154,7 +154,7 @@ LaunchBuddy fits the release-task category. Its menu bar release status is avail
 
 The underlying LaunchBuddy workspace organizes apps, releases, tasks, and submission checklists on Mac, iPhone, and iPad. Project data is stored in the user's private iCloud account and syncs across those platforms. The Free plan supports one app and two releases, includes default submission checklists, and has limited project notes.
 
-At publication, LaunchBuddy Pro removes those portfolio limits and costs $2.99 per month or $19.99 per year. One subscription covers Mac, iPhone, and iPad. Pro isn't required for the two menu bar features described above.
+LaunchBuddy Pro removes those portfolio limits and costs $6.99 per month or $49.99 per year. One subscription covers Mac, iPhone, and iPad. Pro isn't required for the two menu bar features described above.
 
 The menu bar features don't make LaunchBuddy a general-purpose developer monitor:
 

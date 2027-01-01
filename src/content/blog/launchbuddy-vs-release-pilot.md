@@ -24,7 +24,7 @@ This comparison was checked against both products' first-party pages on November
 | Devices | Native iPhone, iPad, and Mac workflow | Designed for iPhone; the listing requires iOS 17 or later |
 | Project storage | Tasks, releases, and notes live in the user's private iCloud account | Responses are cached in local SQLite; published credential claims conflict with the official source, so verify the push setup before connecting a key |
 | Free boundary | One app, two releases, limited notes, default checklists, iCloud sync, and read actions | One App Store Connect account, one tracked app, three checklist runs weekly, two review replies monthly, and no revenue data |
-| Paid plan | $2.99/month or $19.99/year | $4.99/month or $39.99/year; the current listing and terms document a 7-day trial |
+| Paid plan | $6.99/month or $49.99/year | $4.99/month or $39.99/year; the current listing and terms document a 7-day trial |
 
 This table isn't a feature score. A live status card cannot explain why a feature belongs in version 2.4. A complete taskboard cannot prove which build Apple has in review. The better tool is the one that owns the record you keep losing.
 
@@ -152,7 +152,7 @@ LaunchBuddy Free and Release Pilot Free both support a meaningful trial, but the
 
 Choose **LaunchBuddy Free** to test one app project and two releases with taskboards, default submission checklists, iCloud sync, widgets, and read-only Shortcuts or macOS MCP actions. Choose **Release Pilot Free** to track one app and one App Store Connect account, run up to three pre-submit checks per week, send up to two review replies per month, and use its Today view without RevenueCat data.
 
-LaunchBuddy Pro costs $2.99 monthly or $19.99 yearly. It removes app and release limits and adds custom checklists, connected App Store features, AI, ASO experiments, and supported approval-gated writes. Release Pilot Pro costs $4.99 monthly or $39.99 yearly. It documents unlimited apps and App Store Connect accounts, push notifications, Live Activities, RevenueCat data, and unlimited preflight checks and review replies.
+LaunchBuddy Pro costs $6.99 monthly or $49.99 yearly. It removes app and release limits and adds custom checklists, connected App Store features, AI, ASO experiments, and supported approval-gated writes. Release Pilot Pro costs $4.99 monthly or $39.99 yearly. It documents unlimited apps and App Store Connect accounts, push notifications, Live Activities, RevenueCat data, and unlimited preflight checks and review replies.
 
 The [LaunchBuddy Free vs Pro guide](/blog/launchbuddy-free-vs-pro/) lists LaunchBuddy's exact feature prerequisites. For Release Pilot, use the current App Store purchase sheet as the final price and trial check because its marketing page currently conflicts with its listing and terms.
 
