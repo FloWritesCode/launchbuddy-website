@@ -2,14 +2,14 @@
 
 Snapshot of the App Store listing plus the keyword research and placement map behind launchbuddy.app. Product claims on the site must still pass `product-facts.yml`; this file records what the store says and where each keyword lives.
 
-Captured 2026-10-06 from the iTunes lookup API (`id=1615169630`, US storefront) and the public App Store page.
+Captured 2026-10-06 from the iTunes lookup API (`id=1615169630`, US storefront) and the public App Store page. Name, subtitle, and description updated for 7.5.2.
 
 ## Identity
 
 | Field | Value |
 | --- | --- |
-| Store name | LaunchBuddy: App Planner |
-| Subtitle | Ship & Grow Your iOS Apps |
+| Store name | LaunchBuddy: App Developer Hub |
+| Subtitle | Analytics, Reviews & Releases |
 | App ID | 1615169630 |
 | Bundle ID | de.flowritesco.AppManager |
 | Seller | Florian Schweizer |
@@ -23,45 +23,52 @@ Captured 2026-10-06 from the iTunes lookup API (`id=1615169630`, US storefront) 
 | Age rating | 4+ |
 | Languages | English |
 | Google Play | None (`play.google.com/store/apps/details?id=de.flowritesco.AppManager` returns 404) |
-| Store URL | https://apps.apple.com/us/app/launchbuddy-app-planner/id1615169630 |
+| Store URL | https://apps.apple.com/us/app/launchbuddy-app-developer-hub/id1615169630 |
 | Short link used in CTAs | https://apple.co/3iFcjjW |
 
 ## Store description (verbatim)
 
-> Ship and grow your iOS apps — without the wrong tools.
+> See how your apps are doing, answer your reviews, and plan the next release, all in one place.
 >
-> LaunchBuddy is the release manager built for indie iOS developers. Plan each version, write release notes, stay on top of App Store Connect work, and keep ASO and analytics in the loop from first build to ship day.
+> LaunchBuddy is the hub for indie app developers. It brings App Store analytics, customer reviews, and release planning together on iPhone, iPad, and Mac.
 >
-> BUILT FOR INDIE DEVELOPERS
+> APP STORE ANALYTICS
+> See downloads, revenue, and subscription metrics from App Store Connect. Follow the funnel from impressions to paying subscribers, and connect RevenueCat to see MRR, trials, and conversions next to your App Store numbers.
 >
-> Apps Dashboard
-> Every app you ship, one place. Track status, platforms, store links, and the work that still blocks release.
+> CUSTOMER REVIEWS
+> Read your App Store reviews and send replies without opening a browser. Turn useful feedback into a task for your next release.
 >
-> Release Planning
-> Create a release, set a target date, and break down what has to happen before review. Changelogs and checklists live with the version — not in a generic productivity app.
+> RELEASE PLANNING
+> Give every version a target date, a taskboard, and a submission checklist, so you can see what's left before you submit.
 >
-> Release Notes & Changelog
-> Draft what’s new as you build. Keep a clean history for App Store submissions and your users.
+> RELEASE NOTES
+> Draft what's new as you build. When the text is ready, push it to App Store Connect.
 >
-> App Store Connect Ready
-> Stay oriented around submission, metadata, and the steps that matter for indie releases.
+> LAUNCHBUDDY AI
+> Ask questions about your apps, releases, reviews, and analytics. Get drafts for changelogs and review replies. LaunchBuddy AI asks for your approval before it changes anything.
 >
-> ASO & Growth Context
-> Keep keywords, positioning, and growth work next to the release you’re actually shipping.
+> WIDGETS, SHORTCUTS, AND MCP
+> Keep your release status on the Home Screen or in the Mac menu bar. Use Siri and Shortcuts, or connect your coding agent to the local MCP server on your Mac.
 >
-> GENEROUS FREE TIER
-> Use LaunchBuddy with up to 2 apps, free forever. No time limits on the basics.
+> FREE PLAN
+> - 1 app with up to 2 releases
+> - Taskboards and default submission checklists
+> - App Store reviews
+> - A 7-day preview of your App Store analytics
+> - iCloud sync and widgets
 >
-> UPGRADE TO PRO
-> - Unlimited apps
-> - Custom checklists for every release
-> - Dashboard filters
-> - Priority support and early access
+> LAUNCHBUDDY PRO
+> - Unlimited apps, releases, and project notes
+> - Full analytics: every time range, charts, conversion funnel, and RevenueCat revenue
+> - Review replies
+> - Release notes sent to App Store Connect
+> - LaunchBuddy AI (usage limits apply)
+> - Custom checklists and ASO experiments
+> - One subscription for iPhone, iPad, and Mac
 >
-> Whether you’re preparing a first App Store submission or shipping updates across a portfolio, LaunchBuddy keeps release work focused on shipping and growing.
+> Your project data is stored in your private iCloud account. App Store Connect features require an App Store Connect API key.
 >
-> AVAILABLE ON MAC
-> Works on iPhone, iPad, and Mac. Plan on the go, then sit down and ship.
+> Terms of Use: https://flowritesco.de/launchbuddy/tos.html
 
 Release notes for 7.1.0 add LaunchBuddy AI playbooks (feedback to tasks, PPP pricing for IAPs, ASC analytics interpretation, codebase audit) and a reworked iOS navigation.
 
@@ -178,7 +185,5 @@ The blog already covers these intents, so they are upgraded in place rather than
 ## ASO notes
 
 - The store screenshots still show the 2022–2024 iPhone UI at 5.5" and none of the Pro features the site sells (reviews inbox, AI playbooks, ASC analytics, MCP). Refreshing them with the Mac screenshots above, plus 6.9" iPhone shots, is the largest conversion gap.
-- The store's Pro list ("Dashboard filters, Priority support and early access") doesn't match the site's Pro list. Align the description with `product-facts.yml`.
-- Subtitle "Ship & Grow Your iOS Apps" spends characters on "Your" and "Apps" (already in the name). Candidates that add indexable terms: "iOS Release & Task Manager", "Release Checklist & Planner".
 - Keyword field: don't repeat words already in the name or subtitle (app, planner, ship, grow, iOS). Use commas without spaces. Candidates: release, checklist, testflight, changelog, submission, xcode, indie, developer, roadmap, kanban, tracker, reviews, version, aso.
 - 107 ratings is the conversion blocker. The "Congrats! You shipped another release" sheet is the right moment for `requestReview`: the user just got value. iOS allows about three prompts a year, so don't spend them during onboarding.
