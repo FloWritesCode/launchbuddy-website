@@ -3,6 +3,7 @@ import { Image } from 'astro:assets';
 import { changelog, changelogPath, formatChangelogDate } from '../../lib/changelog';
 
 const latest = changelog[0];
+const shot = latest.sections[0].shots[0];
 ---
 
 <section id="changelog" class="section-block max-w-6xl mx-auto px-6" aria-labelledby="changelog-title">
@@ -14,14 +15,20 @@ const latest = changelog[0];
     <a class="guides__all" href="/changelog/" data-reveal>All releases →</a>
   </div>
 
-  <a class="changelog-teaser glass-card glass-card--interactive spotlight" href={changelogPath(latest)} data-reveal>
-    <Image
-      src={latest.sections[0].shots[0].image}
-      alt=""
-      widths={[720, 1100]}
-      sizes="(min-width: 900px) 46vw, 100vw"
-      class="changelog-teaser__shot"
-    />
+  <a
+    class:list={['changelog-teaser glass-card glass-card--interactive spotlight', !shot && 'changelog-teaser--text']}
+    href={changelogPath(latest)}
+    data-reveal
+  >
+    {shot && (
+      <Image
+        src={shot.image}
+        alt=""
+        widths={[720, 1100]}
+        sizes="(min-width: 900px) 46vw, 100vw"
+        class="changelog-teaser__shot"
+      />
+    )}
     <div>
       <p class="font-mono text-sm text-text-muted mb-2">
         <time datetime={latest.date}>{formatChangelogDate(latest.date)}</time>
